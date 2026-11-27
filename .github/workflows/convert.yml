@@ -31,7 +31,7 @@ jobs:
         run: |
           cmake -S liblcf_src -B liblcf_src/build -DBUILD_SHARED_LIBS=OFF -DLIBLCF_ENABLE_TOOLS=ON
           cmake --build liblcf_src/build --target lcf2xml -j$(nproc)
-          sudo cp liblcf_src/build/tools/lcf2xml /usr/local/bin/
+          sudo cp liblcf_src/build/lcf2xml /usr/local/bin/
           rm -rf liblcf_src
 
       - name: 모든 폴더의 .ldb를 .edb로 변환, 한글(UTF-8) 처리 및 원본 삭제
