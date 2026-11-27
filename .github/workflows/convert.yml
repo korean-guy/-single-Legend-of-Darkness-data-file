@@ -48,9 +48,12 @@ jobs:
 
           # 1. 새로 업로드된 .ldb 파일이 있으면 .edb로 변환 후 항목별 XML로 분할
           if ldb_files:
-              target_ldb = ldb_files
-              subprocess.run(["lcf2xml", target_ldb], check=True)
-              edb_path = target_ldb[:-4] + ".edb"
+              target_ldb = ldb_files[0]
+              ldb_dir = os.path.dirname(target_ldb) or "."
+              ldb_name = os.path.basename(target_ldb)
+
+              subprocess.run(["lcf2xml", ldb_name], cwd=ldb_dir, check=True)
+              edb_path = os.path.join(ldb_dir, ldb_name[:-4] + ".edb")
 
               with open(edb_path, "rb") as f:
                   raw = f.read()
@@ -60,24 +63,21 @@ jobs:
                   os.remove(old)
 
               root = ET.fromstring(utf8_text)
-              # <LDB><Database> 구조일 경우 <Database> 내부의 실제 항목들을 대상으로 삼음
               container = root.find("Database") if root.find("Database") is not None else root
 
               order = []
-              MAX_BYTES = 70 * 1024 * 1024  # 70MB 초과 시 자동 추가 분할 (100MB 제한 방지)
+              MAX_BYTES = 70 * 1024 * 1024  # 70MB 초과 시 자동 추가 분할
 
               for idx, child in enumerate(container):
                   elem_str = ET.tostring(child, encoding="unicode")
                   encoded_size = len(elem_str.encode("utf-8"))
 
-                  # 단일 항목이 70MB 이하인 경우 그대로 1개 파일로 저장
                   if encoded_size <= MAX_BYTES or len(child) == 0:
                       fname = f"{idx:02d}_{child.tag}.xml"
                       order.append(fname)
                       with open(os.path.join("db_parts", fname), "w", encoding="utf-8") as out:
                           out.write('<?xml version="1.0" encoding="UTF-8"?>\n' + elem_str)
                   else:
-                      # 70MB가 넘는 초대형 항목(예: CommonEvents)은 하위 아이템 단위로 자동 분할
                       part_num = 1
                       current_chunk = ET.Element(child.tag, child.attrib)
                       current_size = 0
@@ -122,7 +122,6 @@ jobs:
                   fpath = os.path.join("db_parts", fname)
                   if os.path.exists(fpath):
                       part_root = ET.parse(fpath).getroot()
-                      # _part01 등으로 쪼개졌던 동일 태그는 하나로 다시 합침
                       if "_part" in fname:
                           if part_root.tag not in merged_tags:
                               merged_tags[part_root.tag] = part_root
@@ -140,7 +139,7 @@ jobs:
               with open(merged_edb, "wb") as out:
                   out.write(cp949_bytes)
 
-              subprocess.run(["lcf2xml", merged_edb], check=True)
+              subprocess.run(["lcf2xml", "RPG_RT.edb"], cwd="release_out", check=True)
               if os.path.exists(merged_edb):
                   os.remove(merged_edb)
           EOF
