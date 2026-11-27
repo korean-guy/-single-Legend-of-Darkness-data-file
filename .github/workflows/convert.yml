@@ -28,16 +28,18 @@ jobs:
           cmake --build /tmp/liblcf/build --target lcf2xml -j$(nproc)
           sudo cp /tmp/liblcf/build/tools/lcf2xml /usr/local/bin/
 
-      - name: .ldb 파일을 .edb로 변환, 한글(UTF-8) 처리 및 원본 삭제
+      - name: 모든 폴더의 .ldb를 .edb로 변환, 한글(UTF-8) 처리 및 원본 삭제
         run: |
-          for file in *.ldb; do
-            if [ -f "$file" ]; then
-              lcf2xml "$file"
-              edb_file="${file%.ldb}.edb"
-              if [ -f "$edb_file" ]; then
-                iconv -f CP949 -t UTF-8 "$edb_file" > "${edb_file}.tmp" && mv "${edb_file}.tmp" "$edb_file"
-                rm "$file"
-              fi
+          find . -type f -name "*.ldb" | while read -r file; do
+            dir=$(dirname "$file")
+            base=$(basename "$file" .ldb)
+            
+            (cd "$dir" && lcf2xml "${base}.ldb")
+            
+            edb_file="${dir}/${base}.edb"
+            if [ -f "$edb_file" ]; then
+              iconv -f CP949 -t UTF-8 "$edb_file" > "${edb_file}.tmp" && mv "${edb_file}.tmp" "$edb_file"
+              rm "$file"
             fi
           done
 
