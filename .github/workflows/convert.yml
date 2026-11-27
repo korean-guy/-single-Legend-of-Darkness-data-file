@@ -46,7 +46,7 @@ jobs:
 
           ldb_files = glob.glob("**/*.ldb", recursive=True)
 
-          # 1. 새로 업로드된 .ldb 파일이 있으면 --encoding 949로 변환 후 400KB 이하로 분할
+          # 1. 새로 업로드된 .ldb 파일이 있으면 --encoding 949로 변환 후 10MB 단위로 분할
           if ldb_files:
               target_ldb = ldb_files[0]
               ldb_dir = os.path.dirname(target_ldb) or "."
@@ -65,16 +65,16 @@ jobs:
               container = root.find("Database") if root.find("Database") is not None else root
 
               order = []
-              MAX_BYTES = 400 * 1024  # 모바일 웹 뷰어 한계(약 500KB) 대응
+              MAX_BYTES = 10 * 1024 * 1024  # 10MB 단위로 분할 (파일 개수 대폭 축소)
 
               def save_xml(elem, filename):
-                  ET.indent(elem, space="  ")
+                  ET.indent(elem, space="")
                   xml_str = '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(elem, encoding="unicode")
                   with open(os.path.join("db_parts", filename), "w", encoding="utf-8") as out:
                       out.write(xml_str)
 
               for idx, child in enumerate(container):
-                  ET.indent(child, space="  ")
+                  ET.indent(child, space="")
                   elem_str = ET.tostring(child, encoding="unicode")
                   encoded_size = len(elem_str.encode("utf-8"))
 
@@ -87,11 +87,11 @@ jobs:
                       current_chunk = ET.Element(child.tag, child.attrib)
                       current_size = 0
                       for sub in child:
-                          ET.indent(sub, space="  ")
+                          ET.indent(sub, space="")
                           sub_str = ET.tostring(sub, encoding="unicode")
                           sub_size = len(sub_str.encode("utf-8"))
                           if current_size + sub_size > MAX_BYTES and len(current_chunk) > 0:
-                              fname = f"{idx:02d}_{child.tag}_part{part_num:03d}.xml"
+                              fname = f"{idx:02d}_{child.tag}_part{part_num:02d}.xml"
                               order.append(fname)
                               save_xml(current_chunk, fname)
                               part_num += 1
@@ -101,7 +101,7 @@ jobs:
                           current_size += sub_size
 
                       if len(current_chunk) > 0:
-                          fname = f"{idx:02d}_{child.tag}_part{part_num:03d}.xml"
+                          fname = f"{idx:02d}_{child.tag}_part{part_num:02d}.xml"
                           order.append(fname)
                           save_xml(current_chunk, fname)
 
@@ -136,7 +136,7 @@ jobs:
                       else:
                           db_node.append(part_root)
 
-              ET.indent(new_root, space="  ")
+              ET.indent(new_root, space="")
               merged_xml = '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(new_root, encoding="unicode")
 
               merged_edb = "release_out/RPG_RT.edb"
@@ -150,7 +150,7 @@ jobs:
 
       - name: 항목별 분할 XML 파일 커밋 및 푸시
         run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.email "github-actions[bot]@://github.com"
           git config --local user.name "github-actions[bot]"
           git add -A
           git diff --quiet && git diff --staged --quiet || (git commit -m "Update split EDB database parts (UTF-8)" && git push)
