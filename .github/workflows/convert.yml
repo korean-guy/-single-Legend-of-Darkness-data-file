@@ -1,15 +1,16 @@
-name: Convert LDB to EDB
+name: Split EDB and Release LDB
 
 on:
   push:
     paths:
       - '**.ldb'
+      - 'db_parts/**.xml'
 
 permissions:
   contents: write
 
 jobs:
-  convert:
+  process_database:
     runs-on: ubuntu-latest
 
     steps:
@@ -25,7 +26,7 @@ jobs:
       - name: 빌드 도구 및 필수 패키지 설치
         run: |
           sudo apt-get update
-          sudo apt-get install -y cmake g++ libicu-dev libexpat1-dev libinih-dev
+          sudo apt-get install -y cmake g++ libicu-dev libexpat1-dev libinih-dev python3
 
       - name: lcf2xml 빌드 및 설치
         run: |
@@ -34,24 +35,84 @@ jobs:
           sudo cp liblcf_src/build/lcf2xml /usr/local/bin/
           rm -rf liblcf_src
 
-      - name: 모든 폴더의 .ldb를 .edb로 변환, 한글(UTF-8) 처리 및 원본 삭제
+      - name: LDB 변환, 항목별 분할 및 Releases용 LDB 조립
         run: |
-          find . -type f -name "*.ldb" | while read -r file; do
-            dir=$(dirname "$file")
-            base=$(basename "$file" .ldb)
-            
-            (cd "$dir" && lcf2xml "${base}.ldb")
-            
-            edb_file="${dir}/${base}.edb"
-            if [ -f "$edb_file" ]; then
-              iconv -f CP949 -t UTF-8 "$edb_file" > "${edb_file}.tmp" && mv "${edb_file}.tmp" "$edb_file"
-              rm "$file"
-            fi
-          done
+          python3 - << 'EOF'
+          import os, glob, subprocess, shutil
+          import xml.etree.ElementTree as ET
 
-      - name: 변환된 .edb 파일 반영 및 삭제된 .ldb 커밋
+          os.makedirs("db_parts", exist_ok=True)
+          os.makedirs("release_out", exist_ok=True)
+
+          ldb_files = glob.glob("**/*.ldb", recursive=True)
+
+          # 1. 새로 업로드된 .ldb 파일이 있으면 .edb로 변환 후 항목별 XML로 분할
+          if ldb_files:
+              target_ldb = ldb_files[0]
+              subprocess.run(["lcf2xml", target_ldb], check=True)
+              edb_path = target_ldb[:-4] + ".edb"
+
+              with open(edb_path, "rb") as f:
+                  raw = f.read()
+              utf8_text = raw.decode("cp949", errors="replace")
+
+              # 기존 분할 파일 정리
+              for old in glob.glob("db_parts/*.xml"):
+                  os.remove(old)
+
+              root = ET.fromstring(utf8_text)
+              order = []
+              for idx, child in enumerate(root):
+                  fname = f"{idx:02d}_{child.tag}.xml"
+                  order.append(fname)
+                  elem_str = ET.tostring(child, encoding="unicode")
+                  with open(os.path.join("db_parts", fname), "w", encoding="utf-8") as out:
+                      out.write('<?xml version="1.0" encoding="UTF-8"?>\n' + elem_str)
+
+              with open("db_parts/manifest.txt", "w", encoding="utf-8") as mf:
+                  mf.write("\n".join(order))
+
+              # 원본 .ldb 및 임시 .edb 삭제 (저장소 용량 보호)
+              for f in ldb_files:
+                  os.remove(f)
+              if os.path.exists(edb_path):
+                  os.remove(edb_path)
+
+          # 2. db_parts 폴더의 분할 XML들을 다시 하나로 합쳐 Releases용 RPG_RT.ldb 생성
+          if os.path.exists("db_parts/manifest.txt"):
+              with open("db_parts/manifest.txt", "r", encoding="utf-8") as mf:
+                  order = [line.strip() for line in mf if line.strip()]
+
+              new_root = ET.Element("LDB")
+              for fname in order:
+                  fpath = os.path.join("db_parts", fname)
+                  if os.path.exists(fpath):
+                      part_root = ET.parse(fpath).getroot()
+                      new_root.append(part_root)
+
+              merged_xml = '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(new_root, encoding="unicode")
+              cp949_bytes = merged_xml.encode("cp949", errors="replace")
+
+              merged_edb = "release_out/RPG_RT.edb"
+              with open(merged_edb, "wb") as out:
+                  out.write(cp949_bytes)
+
+              subprocess.run(["lcf2xml", merged_edb], check=True)
+              if os.path.exists(merged_edb):
+                  os.remove(merged_edb)
+          EOF
+
+      - name: 항목별 분할 XML 파일 커밋 및 푸시
         run: |
           git config --local user.email "github-actions[bot]@://github.com"
           git config --local user.name "github-actions[bot]"
           git add -A
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-convert LDB to EDB (UTF-8) and remove LDB" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update split EDB database parts" && git push)
+
+      - name: 완성된 RPG_RT.ldb를 GitHub Releases(latest)에 자동 업로드
+        if: hashFiles('release_out/RPG_RT.ldb') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release delete latest --yes || true
+          gh release create latest release_out/RPG_RT.ldb --title "Latest RPG_RT.ldb" --notes "자동 조립 및 변환된 최신 데이터베이스 파일입니다."
