@@ -25,7 +25,7 @@ jobs:
       - name: 빌드 도구 및 필수 패키지 설치
         run: |
           sudo apt-get update
-          sudo apt-get install -y cmake g++ libicu-dev libexpat1-dev
+          sudo apt-get install -y cmake g++ libicu-dev libexpat1-dev libinih-dev
 
       - name: lcf2xml 빌드 및 설치
         run: |
@@ -51,7 +51,7 @@ jobs:
 
       - name: 변환된 .edb 파일 반영 및 삭제된 .ldb 커밋
         run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.email "github-actions[bot]@://github.com"
           git config --local user.name "github-actions[bot]"
           git add -A
           git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-convert LDB to EDB (UTF-8) and remove LDB" && git push)
