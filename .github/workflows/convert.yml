@@ -16,18 +16,23 @@ jobs:
       - name: 저장소 코드 체크아웃
         uses: actions/checkout@v4
 
+      - name: EasyRPG liblcf 소스 다운로드
+        uses: actions/checkout@v4
+        with:
+          repository: EasyRPG/liblcf
+          path: liblcf_src
+
       - name: 빌드 도구 및 필수 패키지 설치
         run: |
           sudo apt-get update
-          sudo apt-get install -y cmake g++ libicu-dev libexpat1-dev git
+          sudo apt-get install -y cmake g++ libicu-dev libexpat1-dev
 
-      - name: EasyRPG liblcf 및 lcf2xml 빌드
+      - name: lcf2xml 빌드 및 설치
         run: |
-          REPO_URL="https://github.com"
-          git clone --depth 1 "$REPO_URL" /tmp/liblcf
-          cmake -S /tmp/liblcf -B /tmp/liblcf/build -DBUILD_SHARED_LIBS=OFF -DLIBLCF_ENABLE_TOOLS=ON
-          cmake --build /tmp/liblcf/build --target lcf2xml -j$(nproc)
-          sudo cp /tmp/liblcf/build/tools/lcf2xml /usr/local/bin/
+          cmake -S liblcf_src -B liblcf_src/build -DBUILD_SHARED_LIBS=OFF -DLIBLCF_ENABLE_TOOLS=ON
+          cmake --build liblcf_src/build --target lcf2xml -j$(nproc)
+          sudo cp liblcf_src/build/tools/lcf2xml /usr/local/bin/
+          rm -rf liblcf_src
 
       - name: 모든 폴더의 .ldb를 .edb로 변환, 한글(UTF-8) 처리 및 원본 삭제
         run: |
@@ -46,7 +51,7 @@ jobs:
 
       - name: 변환된 .edb 파일 반영 및 삭제된 .ldb 커밋
         run: |
-          git config --local user.email "github-actions[bot]@://github.com"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add -A
           git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-convert LDB to EDB (UTF-8) and remove LDB" && git push)
