@@ -38,7 +38,7 @@ jobs:
       - name: LDB 변환, 항목별 분할 및 Releases용 LDB 조립
         run: |
           python3 - << 'EOF'
-          import os, glob, subprocess, shutil
+          import os, glob, subprocess
           import xml.etree.ElementTree as ET
 
           os.makedirs("db_parts", exist_ok=True)
@@ -48,7 +48,7 @@ jobs:
 
           # 1. 새로 업로드된 .ldb 파일이 있으면 .edb로 변환 후 항목별 XML로 분할
           if ldb_files:
-              target_ldb = ldb_files[0]
+              target_ldb = ldb_files
               subprocess.run(["lcf2xml", target_ldb], check=True)
               edb_path = target_ldb[:-4] + ".edb"
 
@@ -56,23 +56,54 @@ jobs:
                   raw = f.read()
               utf8_text = raw.decode("cp949", errors="replace")
 
-              # 기존 분할 파일 정리
               for old in glob.glob("db_parts/*.xml"):
                   os.remove(old)
 
               root = ET.fromstring(utf8_text)
+              # <LDB><Database> 구조일 경우 <Database> 내부의 실제 항목들을 대상으로 삼음
+              container = root.find("Database") if root.find("Database") is not None else root
+
               order = []
-              for idx, child in enumerate(root):
-                  fname = f"{idx:02d}_{child.tag}.xml"
-                  order.append(fname)
+              MAX_BYTES = 70 * 1024 * 1024  # 70MB 초과 시 자동 추가 분할 (100MB 제한 방지)
+
+              for idx, child in enumerate(container):
                   elem_str = ET.tostring(child, encoding="unicode")
-                  with open(os.path.join("db_parts", fname), "w", encoding="utf-8") as out:
-                      out.write('<?xml version="1.0" encoding="UTF-8"?>\n' + elem_str)
+                  encoded_size = len(elem_str.encode("utf-8"))
+
+                  # 단일 항목이 70MB 이하인 경우 그대로 1개 파일로 저장
+                  if encoded_size <= MAX_BYTES or len(child) == 0:
+                      fname = f"{idx:02d}_{child.tag}.xml"
+                      order.append(fname)
+                      with open(os.path.join("db_parts", fname), "w", encoding="utf-8") as out:
+                          out.write('<?xml version="1.0" encoding="UTF-8"?>\n' + elem_str)
+                  else:
+                      # 70MB가 넘는 초대형 항목(예: CommonEvents)은 하위 아이템 단위로 자동 분할
+                      part_num = 1
+                      current_chunk = ET.Element(child.tag, child.attrib)
+                      current_size = 0
+                      for sub in child:
+                          sub_str = ET.tostring(sub, encoding="unicode")
+                          sub_size = len(sub_str.encode("utf-8"))
+                          if current_size + sub_size > MAX_BYTES and len(current_chunk) > 0:
+                              fname = f"{idx:02d}_{child.tag}_part{part_num:02d}.xml"
+                              order.append(fname)
+                              with open(os.path.join("db_parts", fname), "w", encoding="utf-8") as out:
+                                  out.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(current_chunk, encoding="unicode"))
+                              part_num += 1
+                              current_chunk = ET.Element(child.tag, child.attrib)
+                              current_size = 0
+                          current_chunk.append(sub)
+                          current_size += sub_size
+
+                      if len(current_chunk) > 0:
+                          fname = f"{idx:02d}_{child.tag}_part{part_num:02d}.xml"
+                          order.append(fname)
+                          with open(os.path.join("db_parts", fname), "w", encoding="utf-8") as out:
+                              out.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(current_chunk, encoding="unicode"))
 
               with open("db_parts/manifest.txt", "w", encoding="utf-8") as mf:
                   mf.write("\n".join(order))
 
-              # 원본 .ldb 및 임시 .edb 삭제 (저장소 용량 보호)
               for f in ldb_files:
                   os.remove(f)
               if os.path.exists(edb_path):
@@ -84,11 +115,23 @@ jobs:
                   order = [line.strip() for line in mf if line.strip()]
 
               new_root = ET.Element("LDB")
+              db_node = ET.SubElement(new_root, "Database")
+              merged_tags = {}
+
               for fname in order:
                   fpath = os.path.join("db_parts", fname)
                   if os.path.exists(fpath):
                       part_root = ET.parse(fpath).getroot()
-                      new_root.append(part_root)
+                      # _part01 등으로 쪼개졌던 동일 태그는 하나로 다시 합침
+                      if "_part" in fname:
+                          if part_root.tag not in merged_tags:
+                              merged_tags[part_root.tag] = part_root
+                              db_node.append(part_root)
+                          else:
+                              for sub in part_root:
+                                  merged_tags[part_root.tag].append(sub)
+                      else:
+                          db_node.append(part_root)
 
               merged_xml = '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(new_root, encoding="unicode")
               cp949_bytes = merged_xml.encode("cp949", errors="replace")
