@@ -23,7 +23,8 @@ jobs:
 
       - name: EasyRPG liblcf 및 lcf2xml 빌드
         run: |
-          git clone https://github.com /tmp/liblcf
+          REPO_URL="https://github.com"
+          git clone --depth 1 "$REPO_URL" /tmp/liblcf
           cmake -S /tmp/liblcf -B /tmp/liblcf/build -DBUILD_SHARED_LIBS=OFF -DLIBLCF_ENABLE_TOOLS=ON
           cmake --build /tmp/liblcf/build --target lcf2xml -j$(nproc)
           sudo cp /tmp/liblcf/build/tools/lcf2xml /usr/local/bin/
