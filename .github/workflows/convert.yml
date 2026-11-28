@@ -51,7 +51,7 @@ jobs:
               except Exception:
                   pass
 
-          ldb_files = glob.glob("**/*.ldb", recursive=True)
+          ldb_files = sorted(glob.glob("**/*.ldb", recursive=True))
           summary = []
 
           if ldb_files:
@@ -59,7 +59,8 @@ jobs:
               d, name = os.path.dirname(target) or ".", os.path.basename(target)
               subprocess.run(["lcf2xml", "--encoding", "949", name], cwd=d, check=True)
               edb = os.path.join(d, name[:-4] + ".edb")
-              utf8_text = open(edb, "r", encoding="utf-8").read()
+              with open(edb, "r", encoding="utf-8") as f:
+                  utf8_text = f.read()
 
               shutil.rmtree("db_parts", ignore_errors=True)
               os.makedirs("db_parts", exist_ok=True)
@@ -105,20 +106,24 @@ jobs:
                           rel = f"{fld}/{ch.tag}_{b*CHUNK+1:04d}_{(b+1)*CHUNK:04d}.xml"
                           order.append(rel); save_xml(c_el, rel)
 
-              open("db_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
+              with open("db_parts/manifest.txt", "w", encoding="utf-8") as mf:
+                  mf.write("\n".join(order))
               msg = "Update database parts (UTF-8)\n\n"
               if summary:
                   msg += "변경 요약:\n" + "\n".join(summary[:30])
                   if len(summary) > 30: msg += f"\n...외 {len(summary)-30}건"
-              open("commit_msg.txt", "w", encoding="utf-8").write(msg)
+              with open("commit_msg.txt", "w", encoding="utf-8") as cm:
+                  cm.write(msg)
 
               for f in ldb_files: os.remove(f)
               if os.path.exists(edb): os.remove(edb)
           else:
-              open("commit_msg.txt", "w", encoding="utf-8").write("Rebuild RPG_RT.ldb from merged XML")
+              with open("commit_msg.txt", "w", encoding="utf-8") as cm:
+                  cm.write("Rebuild RPG_RT.ldb from merged XML")
 
           if os.path.exists("db_parts/manifest.txt"):
-              order = [l.strip() for l in open("db_parts/manifest.txt", encoding="utf-8") if l.strip()]
+              with open("db_parts/manifest.txt", "r", encoding="utf-8") as mf:
+                  order = [l.strip() for l in mf if l.strip()]
               n_root = ET.Element("LDB")
               db_node = ET.SubElement(n_root, "Database")
               merged = {}
