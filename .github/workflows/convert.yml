@@ -197,8 +197,16 @@ jobs:
               if os.path.exists(emu): os.remove(emu)
 
           if uploaded_any:
+              raw_msg = subprocess.run(["git", "log", "-1", "--pretty=%B"], capture_output=True, text=True, encoding="utf-8").stdout.strip()
+              lines = [l.strip() for l in raw_msg.splitlines() if l.strip()]
+              if lines and lines[0].lower().startswith(("add files via upload", "update ", "upload ")):
+                  lines = lines[1:]
+              user_note = "\n".join(lines).strip()
+              body_parts = ["\n".join(summary)]
+              if user_note:
+                  body_parts.append(f"\n[편집자 메모]\n{user_note}")
               open("has_upload.flag", "w").close()
-              open("commit_msg.txt", "w", encoding="utf-8").write("Update RPG Maker data (UTF-8)\n\n" + "\n".join(summary))
+              open("commit_msg.txt", "w", encoding="utf-8").write("Update RPG Maker data (UTF-8)\n\n" + "\n".join(body_parts))
           else:
               open("commit_msg.txt", "w", encoding="utf-8").write("Rebuild binary files from merged XML")
 
