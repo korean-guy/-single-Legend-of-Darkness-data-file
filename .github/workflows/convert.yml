@@ -1,18 +1,24 @@
-name: Auto PR & Release LDB
+name: Auto PR & Release (LDB, LMT, LMU)
 
 on:
   push:
     paths:
       - '**.ldb'
       - '**.LDB'
+      - '**.lmt'
+      - '**.LMT'
+      - '**.lmu'
+      - '**.LMU'
       - 'db_parts/**'
+      - 'lmt_parts/**'
+      - 'map_parts/**'
 
 permissions:
   contents: write
   pull-requests: write
 
 jobs:
-  process_database:
+  process_all:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -32,72 +38,46 @@ jobs:
           sudo cp liblcf_src/build/lcf2xml /usr/local/bin/
           rm -rf liblcf_src
 
-      - name: Convert, Split & Build LDB
+      - name: Convert, Split & Rebuild All (LDB/LMT/LMU)
         run: |
           python3 - << 'EOF'
           import os, glob, shutil, subprocess
           import xml.etree.ElementTree as ET
 
-          os.makedirs("db_parts", exist_ok=True)
           os.makedirs("release_out", exist_ok=True)
-
-          old_items = {}
-          for p in glob.glob("db_parts/**/*.xml", recursive=True):
-              try:
-                  r = ET.parse(p).getroot()
-                  for it in r:
-                      iid = it.attrib.get("id", "")
-                      if iid:
-                          old_items[(r.tag, iid)] = (it.findtext("name") or "", ET.tostring(it, encoding="unicode"))
-              except Exception:
-                  pass
-
-          ldb_files = sorted(p for p in glob.glob("**/*", recursive=True) if p.lower().endswith(".ldb") and os.path.isfile(p))
           summary = []
+          uploaded_any = False
 
+          def save_xml(el, fp):
+              os.makedirs(os.path.dirname(fp), exist_ok=True)
+              ET.indent(el, space="  ")
+              with open(fp, "w", encoding="utf-8") as o:
+                  o.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(el, encoding="unicode"))
+
+          all_files = sorted(p for p in glob.glob("**/*", recursive=True) if os.path.isfile(p) and not p.startswith(("db_parts/", "lmt_parts/", "map_parts/", "release_out/", ".git/")))
+          ldb_files = [p for p in all_files if p.lower().endswith(".ldb")]
+          lmt_files = [p for p in all_files if p.lower().endswith(".lmt")]
+          lmu_files = [p for p in all_files if p.lower().endswith(".lmu")]
+
+          # 1. LDB 처리
           if ldb_files:
+              uploaded_any = True
               target = next(iter(ldb_files))
               d, name = os.path.dirname(target) or ".", os.path.basename(target)
               subprocess.run(["lcf2xml", "--encoding", "949", name], cwd=d, check=True)
               edb = os.path.join(d, os.path.splitext(name)[0] + ".edb")
-              with open(edb, "r", encoding="utf-8") as f:
-                  utf8_text = f.read()
+              root = ET.fromstring(open(edb, "r", encoding="utf-8").read())
+              cont = root.find("Database") if root.find("Database") is not None else root
 
               shutil.rmtree("db_parts", ignore_errors=True)
               os.makedirs("db_parts", exist_ok=True)
-
-              root = ET.fromstring(utf8_text)
-              cont = root.find("Database") if root.find("Database") is not None else root
-
-              new_items = {}
-              for ch in cont:
-                  for it in ch:
-                      iid = it.attrib.get("id", "")
-                      if iid:
-                          new_items[(ch.tag, iid)] = (it.findtext("name") or "", ET.tostring(it, encoding="unicode"))
-              if old_items:
-                  for k, (nm, xml) in new_items.items():
-                      tag, iid = k
-                      if k not in old_items: summary.append(f"+ [{tag} #{iid}] {nm}")
-                      elif old_items.get(k)[1] != xml: summary.append(f"* [{tag} #{iid}] {nm}")
-                  for k, (nm, _) in old_items.items():
-                      tag, iid = k
-                      if k not in new_items: summary.append(f"- [{tag} #{iid}] {nm}")
-
               order, CHUNK = [], 50
-              def save_xml(el, rel):
-                  fp = os.path.join("db_parts", rel)
-                  os.makedirs(os.path.dirname(fp), exist_ok=True)
-                  ET.indent(el, space="  ")
-                  with open(fp, "w", encoding="utf-8") as o:
-                      o.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(el, encoding="unicode"))
-
               for idx, ch in enumerate(cont):
                   fld = f"{idx:02d}_{ch.tag}"
                   items = list(ch)
                   if not (items and all("id" in e.attrib for e in items)) or len(items) <= CHUNK:
                       rel = f"{fld}/{ch.tag}.xml"
-                      order.append(rel); save_xml(ch, rel)
+                      order.append(rel); save_xml(ch, os.path.join("db_parts", rel))
                   else:
                       buckets = {}
                       for e in items:
@@ -105,72 +85,142 @@ jobs:
                           buckets.setdefault(b, []).append(e)
                       for b in sorted(buckets):
                           c_el = ET.Element(ch.tag, ch.attrib)
-                          for e in buckets.get(b, []): c_el.append(e)
+                          for e in buckets[b]: c_el.append(e)
                           rel = f"{fld}/{ch.tag}_{b*CHUNK+1:04d}_{(b+1)*CHUNK:04d}.xml"
-                          order.append(rel); save_xml(c_el, rel)
-
-              with open("db_parts/manifest.txt", "w", encoding="utf-8") as mf:
-                  mf.write("\n".join(order))
-              msg = "Update database parts (UTF-8)\n\n"
-              if summary:
-                  msg += "변경 요약:\n" + "\n".join(summary[:30])
-                  if len(summary) > 30: msg += f"\n...외 {len(summary)-30}건"
-              with open("commit_msg.txt", "w", encoding="utf-8") as cm:
-                  cm.write(msg)
-
+                          order.append(rel); save_xml(c_el, os.path.join("db_parts", rel))
+              open("db_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
+              summary.append(f"* LDB 갱신 ({os.path.basename(target)})")
               for f in ldb_files: os.remove(f)
               if os.path.exists(edb): os.remove(edb)
-              open("has_ldb.flag", "w").close()
+
+          # 2. LMT 처리
+          if lmt_files:
+              uploaded_any = True
+              target = next(iter(lmt_files))
+              d, name = os.path.dirname(target) or ".", os.path.basename(target)
+              subprocess.run(["lcf2xml", "--encoding", "949", name], cwd=d, check=True)
+              emt = os.path.join(d, os.path.splitext(name)[0] + ".emt")
+              root = ET.fromstring(open(emt, "r", encoding="utf-8").read())
+              cont = root.find("TreeMap") if root.find("TreeMap") is not None else root
+
+              shutil.rmtree("lmt_parts", ignore_errors=True)
+              os.makedirs("lmt_parts", exist_ok=True)
+              order = []
+              for idx, ch in enumerate(cont):
+                  rel = f"{idx:02d}_{ch.tag}.xml"
+                  order.append(rel); save_xml(ch, os.path.join("lmt_parts", rel))
+              open("lmt_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
+              summary.append(f"* LMT 맵 트리 갱신 ({os.path.basename(target)})")
+              for f in lmt_files: os.remove(f)
+              if os.path.exists(emt): os.remove(emt)
+          # 3. LMU (맵 파일) 처리
+          for target in lmu_files:
+              uploaded_any = True
+              d, name = os.path.dirname(target) or ".", os.path.basename(target)
+              map_key = os.path.splitext(name)[0]
+              subprocess.run(["lcf2xml", "--encoding", "949", name], cwd=d, check=True)
+              emu = os.path.join(d, map_key + ".emu")
+              root = ET.fromstring(open(emu, "r", encoding="utf-8").read())
+              cont = root.find("Map") if root.find("Map") is not None else root
+
+              m_dir = os.path.join("map_parts", map_key)
+              shutil.rmtree(m_dir, ignore_errors=True)
+              os.makedirs(m_dir, exist_ok=True)
+              order = []
+              for idx, ch in enumerate(cont):
+                  if ch.tag == "events" and len(ch) > 0:
+                      for ev in ch:
+                          eid = int(ev.attrib.get("id", "0"))
+                          rel = f"{idx:02d}_events/event_{eid:04d}.xml"
+                          order.append(rel); save_xml(ev, os.path.join(m_dir, rel))
+                  else:
+                      rel = f"{idx:02d}_{ch.tag}.xml"
+                      order.append(rel); save_xml(ch, os.path.join(m_dir, rel))
+              open(os.path.join(m_dir, "manifest.txt"), "w", encoding="utf-8").write("\n".join(order))
+              summary.append(f"* 맵 수정/추가: {name}")
+              os.remove(target)
+              if os.path.exists(emu): os.remove(emu)
+
+          if uploaded_any:
+              open("has_upload.flag", "w").close()
+              open("commit_msg.txt", "w", encoding="utf-8").write("Update RPG Maker data (UTF-8)\n\n" + "\n".join(summary))
           else:
-              with open("commit_msg.txt", "w", encoding="utf-8") as cm:
-                  cm.write("Rebuild RPG_RT.ldb from merged XML")
-              if os.path.exists("db_parts/manifest.txt"):
-                  with open("db_parts/manifest.txt", "r", encoding="utf-8") as mf:
-                      order = [l.strip() for l in mf if l.strip()]
-                  n_root = ET.Element("LDB")
-                  db_node = ET.SubElement(n_root, "Database")
-                  merged = {}
+              open("commit_msg.txt", "w", encoding="utf-8").write("Rebuild binary files from merged XML")
+
+          # 4. Releases용 원본 바이너리(.ldb / .lmt / .lmu) 자동 재조립
+          if os.path.exists("db_parts/manifest.txt"):
+              order = [l.strip() for l in open("db_parts/manifest.txt", encoding="utf-8") if l.strip()]
+              n_root = ET.Element("LDB"); db_node = ET.SubElement(n_root, "Database"); merged = {}
+              for rel in order:
+                  fp = os.path.join("db_parts", rel)
+                  if os.path.exists(fp):
+                      pr = ET.parse(fp).getroot()
+                      if os.path.basename(rel) != f"{pr.tag}.xml":
+                          if pr.tag not in merged: merged[pr.tag] = pr; db_node.append(pr)
+                          else:
+                              for s in pr: merged[pr.tag].append(s)
+                      else: db_node.append(pr)
+              ET.indent(n_root, space="  ")
+              open("release_out/RPG_RT.edb", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
+              subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.edb"], cwd="release_out", check=True)
+              os.remove("release_out/RPG_RT.edb")
+
+          if os.path.exists("lmt_parts/manifest.txt"):
+              order = [l.strip() for l in open("lmt_parts/manifest.txt", encoding="utf-8") if l.strip()]
+              n_root = ET.Element("LMT"); tm_node = ET.SubElement(n_root, "TreeMap")
+              for rel in order:
+                  fp = os.path.join("lmt_parts", rel)
+                  if os.path.exists(fp): tm_node.append(ET.parse(fp).getroot())
+              ET.indent(n_root, space="  ")
+              open("release_out/RPG_RT.emt", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
+              subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.emt"], cwd="release_out", check=True)
+              os.remove("release_out/RPG_RT.emt")
+
+          for m_dir in sorted(glob.glob("map_parts/*")):
+              mf = os.path.join(m_dir, "manifest.txt")
+              if os.path.exists(mf):
+                  map_key = os.path.basename(m_dir)
+                  order = [l.strip() for l in open(mf, encoding="utf-8") if l.strip()]
+                  n_root = ET.Element("LMU"); map_node = ET.SubElement(n_root, "Map"); ev_parent = None
                   for rel in order:
-                      fp = os.path.join("db_parts", rel)
+                      fp = os.path.join(m_dir, rel)
                       if os.path.exists(fp):
                           pr = ET.parse(fp).getroot()
-                          if os.path.basename(rel) != f"{pr.tag}.xml":
-                              if pr.tag not in merged:
-                                  merged[pr.tag] = pr; db_node.append(pr)
-                              else:
-                                  for s in pr: merged.get(pr.tag).append(s)
-                          else:
-                              db_node.append(pr)
+                          if "_events/" in rel:
+                              if ev_parent is None: ev_parent = ET.SubElement(map_node, "events")
+                              ev_parent.append(pr)
+                          else: map_node.append(pr)
                   ET.indent(n_root, space="  ")
-                  with open("release_out/RPG_RT.edb", "w", encoding="utf-8") as o:
-                      o.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
-                  subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.edb"], cwd="release_out", check=True)
-                  os.remove("release_out/RPG_RT.edb")
+                  emu_name = f"{map_key}.emu"
+                  open(os.path.join("release_out", emu_name), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
+                  subprocess.run(["lcf2xml", "--encoding", "949", emu_name], cwd="release_out", check=True)
+                  os.remove(os.path.join("release_out", emu_name))
           EOF
 
-      - name: Commit, Auto PR & Release
+      - name: Commit, Auto PR & Release All
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BR: ${{ github.ref_name }}
         run: |
           git config --local user.email "github-actions[bot]@://github.com"
           git config --local user.name "github-actions[bot]"
-          if [ -f "has_ldb.flag" ]; then
-            rm -f has_ldb.flag
-            git add db_parts && git add -u
+          if [ -f "has_upload.flag" ]; then
+            rm -f has_upload.flag
+            git add db_parts lmt_parts map_parts 2>/dev/null || true
+            git add -u
             if ! git diff --quiet || ! git diff --staged --quiet; then
               if [ "$BR" = "main" ]; then
-                NEW_BR="auto-db-$(date +%Y%m%d-%H%M%S)"
+                NEW_BR="auto-rpg-$(date +%Y%m%d-%H%M%S)"
                 git checkout -b "$NEW_BR"
                 git commit -F commit_msg.txt
                 git push -u origin "$NEW_BR"
-                gh pr create --base main --head "$NEW_BR" --title "DB 수정 반영 요청 ($NEW_BR)" --body-file commit_msg.txt || true
+                gh pr create --base main --head "$NEW_BR" --title "RPG 데이터 수정 반영 ($NEW_BR)" --body-file commit_msg.txt || true
               else
                 git commit -F commit_msg.txt && git push
-                gh pr create --base main --head "$BR" --title "DB 수정 반영 요청 ($BR)" --body-file commit_msg.txt || true
+                gh pr create --base main --head "$BR" --title "RPG 데이터 수정 반영 ($BR)" --body-file commit_msg.txt || true
               fi
             fi
-          elif [ "$BR" = "main" ] && [ -f "release_out/RPG_RT.ldb" ]; then
+          elif [ "$BR" = "main" ] && [ -n "$(ls -A release_out 2>/dev/null)" ]; then
             gh release delete latest --yes || true
-            gh release create latest release_out/RPG_RT.ldb --title "Latest RPG_RT.ldb" --notes "PR 병합이 완료된 최신 데이터베이스"
+            gh release create latest release_out/* --title "Latest RPG Maker Data" --notes "PR 병합이 완료된 최신 LDB, LMT, LMU 파일 목록입니다."
           fi
