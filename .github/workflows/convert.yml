@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '**.ldb'
+      - '**.LDB'
       - 'db_parts/**'
 
 permissions:
@@ -51,14 +52,14 @@ jobs:
               except Exception:
                   pass
 
-          ldb_files = sorted(glob.glob("**/*.ldb", recursive=True))
+          ldb_files = sorted(p for p in glob.glob("**/*", recursive=True) if p.lower().endswith(".ldb") and os.path.isfile(p))
           summary = []
 
           if ldb_files:
-              target = ldb_files[0]
+              target = next(iter(ldb_files))
               d, name = os.path.dirname(target) or ".", os.path.basename(target)
               subprocess.run(["lcf2xml", "--encoding", "949", name], cwd=d, check=True)
-              edb = os.path.join(d, name[:-4] + ".edb")
+              edb = os.path.join(d, os.path.splitext(name)[0] + ".edb")
               with open(edb, "r", encoding="utf-8") as f:
                   utf8_text = f.read()
 
@@ -76,10 +77,12 @@ jobs:
                           new_items[(ch.tag, iid)] = (it.findtext("name") or "", ET.tostring(it, encoding="unicode"))
               if old_items:
                   for k, (nm, xml) in new_items.items():
-                      if k not in old_items: summary.append(f"+ [{k[0]} #{k[1]}] {nm}")
-                      elif old_items[k][1] != xml: summary.append(f"* [{k[0]} #{k[1]}] {nm}")
+                      tag, iid = k
+                      if k not in old_items: summary.append(f"+ [{tag} #{iid}] {nm}")
+                      elif old_items.get(k)[1] != xml: summary.append(f"* [{tag} #{iid}] {nm}")
                   for k, (nm, _) in old_items.items():
-                      if k not in new_items: summary.append(f"- [{k[0]} #{k[1]}] {nm}")
+                      tag, iid = k
+                      if k not in new_items: summary.append(f"- [{tag} #{iid}] {nm}")
 
               order, CHUNK = [], 50
               def save_xml(el, rel):
@@ -98,11 +101,11 @@ jobs:
                   else:
                       buckets = {}
                       for e in items:
-                          b = (max(1, int(e.attrib["id"])) - 1) // CHUNK
+                          b = (max(1, int(e.attrib.get("id", "1"))) - 1) // CHUNK
                           buckets.setdefault(b, []).append(e)
                       for b in sorted(buckets):
                           c_el = ET.Element(ch.tag, ch.attrib)
-                          for e in buckets[b]: c_el.append(e)
+                          for e in buckets.get(b, []): c_el.append(e)
                           rel = f"{fld}/{ch.tag}_{b*CHUNK+1:04d}_{(b+1)*CHUNK:04d}.xml"
                           order.append(rel); save_xml(c_el, rel)
 
@@ -117,32 +120,32 @@ jobs:
 
               for f in ldb_files: os.remove(f)
               if os.path.exists(edb): os.remove(edb)
+              open("has_ldb.flag", "w").close()
           else:
               with open("commit_msg.txt", "w", encoding="utf-8") as cm:
                   cm.write("Rebuild RPG_RT.ldb from merged XML")
-
-          if os.path.exists("db_parts/manifest.txt"):
-              with open("db_parts/manifest.txt", "r", encoding="utf-8") as mf:
-                  order = [l.strip() for l in mf if l.strip()]
-              n_root = ET.Element("LDB")
-              db_node = ET.SubElement(n_root, "Database")
-              merged = {}
-              for rel in order:
-                  fp = os.path.join("db_parts", rel)
-                  if os.path.exists(fp):
-                      pr = ET.parse(fp).getroot()
-                      if os.path.basename(rel) != f"{pr.tag}.xml":
-                          if pr.tag not in merged:
-                              merged[pr.tag] = pr; db_node.append(pr)
+              if os.path.exists("db_parts/manifest.txt"):
+                  with open("db_parts/manifest.txt", "r", encoding="utf-8") as mf:
+                      order = [l.strip() for l in mf if l.strip()]
+                  n_root = ET.Element("LDB")
+                  db_node = ET.SubElement(n_root, "Database")
+                  merged = {}
+                  for rel in order:
+                      fp = os.path.join("db_parts", rel)
+                      if os.path.exists(fp):
+                          pr = ET.parse(fp).getroot()
+                          if os.path.basename(rel) != f"{pr.tag}.xml":
+                              if pr.tag not in merged:
+                                  merged[pr.tag] = pr; db_node.append(pr)
+                              else:
+                                  for s in pr: merged.get(pr.tag).append(s)
                           else:
-                              for s in pr: merged[pr.tag].append(s)
-                      else:
-                          db_node.append(pr)
-              ET.indent(n_root, space="  ")
-              with open("release_out/RPG_RT.edb", "w", encoding="utf-8") as o:
-                  o.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
-              subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.edb"], cwd="release_out", check=True)
-              os.remove("release_out/RPG_RT.edb")
+                              db_node.append(pr)
+                  ET.indent(n_root, space="  ")
+                  with open("release_out/RPG_RT.edb", "w", encoding="utf-8") as o:
+                      o.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
+                  subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.edb"], cwd="release_out", check=True)
+                  os.remove("release_out/RPG_RT.edb")
           EOF
 
       - name: Commit, Auto PR & Release
@@ -152,20 +155,22 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@://github.com"
           git config --local user.name "github-actions[bot]"
-          git add db_parts && git add -u
-          if ! git diff --quiet || ! git diff --staged --quiet; then
-            if [ "$BR" = "main" ]; then
-              NEW_BR="auto-db-$(date +%Y%m%d-%H%M%S)"
-              git checkout -b "$NEW_BR"
-              git commit -F commit_msg.txt
-              git push -u origin "$NEW_BR"
-              gh pr create --base main --head "$NEW_BR" --title "DB 수정 반영 요청 ($NEW_BR)" --body-file commit_msg.txt || true
-            else
-              git commit -F commit_msg.txt && git push
-              gh pr create --base main --head "$BR" --title "DB 수정 반영 요청 ($BR)" --body-file commit_msg.txt || true
+          if [ -f "has_ldb.flag" ]; then
+            rm -f has_ldb.flag
+            git add db_parts && git add -u
+            if ! git diff --quiet || ! git diff --staged --quiet; then
+              if [ "$BR" = "main" ]; then
+                NEW_BR="auto-db-$(date +%Y%m%d-%H%M%S)"
+                git checkout -b "$NEW_BR"
+                git commit -F commit_msg.txt
+                git push -u origin "$NEW_BR"
+                gh pr create --base main --head "$NEW_BR" --title "DB 수정 반영 요청 ($NEW_BR)" --body-file commit_msg.txt || true
+              else
+                git commit -F commit_msg.txt && git push
+                gh pr create --base main --head "$BR" --title "DB 수정 반영 요청 ($BR)" --body-file commit_msg.txt || true
+              fi
             fi
-          fi
-          if [ "$BR" = "main" ] && [ -f "release_out/RPG_RT.ldb" ]; then
+          elif [ "$BR" = "main" ] && [ -f "release_out/RPG_RT.ldb" ]; then
             gh release delete latest --yes || true
-            gh release create latest release_out/RPG_RT.ldb --title "Latest RPG_RT.ldb" --notes "최신 병합 데이터베이스"
+            gh release create latest release_out/RPG_RT.ldb --title "Latest RPG_RT.ldb" --notes "PR 병합이 완료된 최신 데이터베이스"
           fi
