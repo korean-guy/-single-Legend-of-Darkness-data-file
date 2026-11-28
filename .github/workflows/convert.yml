@@ -1,4 +1,4 @@
-name: Auto PR & Release (LDB, LMT, LMU)
+name: Auto PR, Release & Issue Notify
 
 on:
   push:
@@ -12,13 +12,47 @@ on:
       - 'db_parts/**'
       - 'lmt_parts/**'
       - 'map_parts/**'
+  issues:
+    types: [opened]
 
 permissions:
   contents: write
   pull-requests: write
+  issues: read
 
 jobs:
+  issue_notify:
+    if: github.event_name == 'issues'
+    runs-on: ubuntu-latest
+    env:
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+      ISSUE_TITLE: ${{ github.event.issue.title }}
+      ISSUE_USER: ${{ github.event.issue.user.login }}
+      ISSUE_URL: ${{ github.event.issue.html_url }}
+    steps:
+      - name: Send Discord Issue Alert
+        run: |
+          if [ -n "$DISCORD_WEBHOOK_URL" ]; then
+            python3 - << 'PYEOF' || true
+          import json, os, urllib.request
+          msg = (
+              f"[RPG Maker] 새 이슈가 등록되었습니다.\n"
+              f"- 제목: {os.environ.get('ISSUE_TITLE', '')}\n"
+              f"- 작성자: {os.environ.get('ISSUE_USER', '')}\n"
+              f"- 링크: {os.environ.get('ISSUE_URL', '')}"
+          )
+          payload = json.dumps({"content": msg}).encode("utf-8")
+          req = urllib.request.Request(
+              os.environ["DISCORD_WEBHOOK_URL"],
+              data=payload,
+              headers={"Content-Type": "application/json", "User-Agent": "GitHub-Actions"}
+          )
+          urllib.request.urlopen(req, timeout=10)
+          PYEOF
+          fi
+
   process_all:
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
