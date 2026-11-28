@@ -1,4 +1,4 @@
-name: Split EDB by Folder and Release LDB
+name: Auto PR & Release LDB
 
 on:
   push:
@@ -8,34 +8,30 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   process_database:
     runs-on: ubuntu-latest
-
     steps:
-      - name: 저장소 코드 체크아웃
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: EasyRPG liblcf 소스 다운로드
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           repository: EasyRPG/liblcf
           path: liblcf_src
 
-      - name: 빌드 도구 및 필수 패키지 설치
+      - name: Install & Build lcf2xml
         run: |
-          sudo apt-get update
-          sudo apt-get install -y cmake g++ libicu-dev libexpat1-dev libinih-dev python3
-
-      - name: lcf2xml 빌드 및 설치
-        run: |
+          sudo apt-get update && sudo apt-get install -y cmake g++ libicu-dev libexpat1-dev libinih-dev python3
           cmake -S liblcf_src -B liblcf_src/build -DBUILD_SHARED_LIBS=OFF -DLIBLCF_ENABLE_TOOLS=ON
           cmake --build liblcf_src/build --target lcf2xml -j$(nproc)
           sudo cp liblcf_src/build/lcf2xml /usr/local/bin/
           rm -rf liblcf_src
 
-      - name: LDB 변환, 항목별 폴더 분할 및 Releases용 LDB 조립
+      - name: Convert, Split & Build LDB
         run: |
           python3 - << 'EOF'
           import os, glob, shutil, subprocess
@@ -44,172 +40,127 @@ jobs:
           os.makedirs("db_parts", exist_ok=True)
           os.makedirs("release_out", exist_ok=True)
 
-          # 이전 데이터 수집 (커밋 메시지용 변경 요약 추출)
           old_items = {}
-          try:
-              for old_xml in glob.glob("db_parts/**/*.xml", recursive=True):
-                  r = ET.parse(old_xml).getroot()
-                  for item in r:
-                      item_id = item.attrib.get("id", "")
-                      if item_id:
-                          name_el = item.find("name")
-                          name_txt = name_el.text if (name_el is not None and name_el.text) else ""
-                          old_items[(r.tag, item_id)] = (name_txt, ET.tostring(item, encoding="unicode"))
-          except Exception:
-              old_items = {}
+          for p in glob.glob("db_parts/**/*.xml", recursive=True):
+              try:
+                  r = ET.parse(p).getroot()
+                  for it in r:
+                      iid = it.attrib.get("id", "")
+                      if iid:
+                          old_items[(r.tag, iid)] = (it.findtext("name") or "", ET.tostring(it, encoding="unicode"))
+              except Exception:
+                  pass
 
           ldb_files = glob.glob("**/*.ldb", recursive=True)
-          summary_lines = []
+          summary = []
 
-          # 1. 새로 업로드된 .ldb 파일이 있으면 변환 후 항목별 하위 폴더에 450KB 단위로 분할
           if ldb_files:
-              target_ldb = ldb_files[0]
-              ldb_dir = os.path.dirname(target_ldb) or "."
-              ldb_name = os.path.basename(target_ldb)
-
-              subprocess.run(["lcf2xml", "--encoding", "949", ldb_name], cwd=ldb_dir, check=True)
-              edb_path = os.path.join(ldb_dir, ldb_name[:-4] + ".edb")
-
-              with open(edb_path, "r", encoding="utf-8") as f:
-                  utf8_text = f.read()
+              target = ldb_files[0]
+              d, name = os.path.dirname(target) or ".", os.path.basename(target)
+              subprocess.run(["lcf2xml", "--encoding", "949", name], cwd=d, check=True)
+              edb = os.path.join(d, name[:-4] + ".edb")
+              utf8_text = open(edb, "r", encoding="utf-8").read()
 
               shutil.rmtree("db_parts", ignore_errors=True)
               os.makedirs("db_parts", exist_ok=True)
 
               root = ET.fromstring(utf8_text)
-              container = root.find("Database") if root.find("Database") is not None else root
+              cont = root.find("Database") if root.find("Database") is not None else root
 
-              # 변경 내역 요약 생성
-              try:
-                  new_items = {}
-                  for child in container:
-                      for item in child:
-                          item_id = item.attrib.get("id", "")
-                          if item_id:
-                              name_el = item.find("name")
-                              name_txt = name_el.text if (name_el is not None and name_el.text) else ""
-                              new_items[(child.tag, item_id)] = (name_txt, ET.tostring(item, encoding="unicode"))
-                  if old_items:
-                      for key, (n_name, n_xml) in new_items.items():
-                          if key not in old_items:
-                              summary_lines.append(f"+ [{key[0]} #{key[1]}] {n_name}")
-                          elif old_items[key][1] != n_xml:
-                              summary_lines.append(f"* [{key[0]} #{key[1]}] {n_name}")
-                      for key, (o_name, _) in old_items.items():
-                          if key not in new_items:
-                              summary_lines.append(f"- [{key[0]} #{key[1]}] {o_name}")
-              except Exception:
-                  summary_lines = []
+              new_items = {}
+              for ch in cont:
+                  for it in ch:
+                      iid = it.attrib.get("id", "")
+                      if iid:
+                          new_items[(ch.tag, iid)] = (it.findtext("name") or "", ET.tostring(it, encoding="unicode"))
+              if old_items:
+                  for k, (nm, xml) in new_items.items():
+                      if k not in old_items: summary.append(f"+ [{k[0]} #{k[1]}] {nm}")
+                      elif old_items[k][1] != xml: summary.append(f"* [{k[0]} #{k[1]}] {nm}")
+                  for k, (nm, _) in old_items.items():
+                      if k not in new_items: summary.append(f"- [{k[0]} #{k[1]}] {nm}")
 
-              order = []
-              MAX_BYTES = 450 * 1024  # 모바일 깃허브 웹 뷰어 및 Diff 즉시 표시 한계(450KB)
+              order, CHUNK = [], 50
+              def save_xml(el, rel):
+                  fp = os.path.join("db_parts", rel)
+                  os.makedirs(os.path.dirname(fp), exist_ok=True)
+                  ET.indent(el, space="  ")
+                  with open(fp, "w", encoding="utf-8") as o:
+                      o.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(el, encoding="unicode"))
 
-              def save_xml(elem, rel_path):
-                  full_path = os.path.join("db_parts", rel_path)
-                  os.makedirs(os.path.dirname(full_path), exist_ok=True)
-                  ET.indent(elem, space="  ")
-                  xml_str = '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(elem, encoding="unicode")
-                  with open(full_path, "w", encoding="utf-8") as out:
-                      out.write(xml_str)
-
-              for idx, child in enumerate(container):
-                  folder_name = f"{idx:02d}_{child.tag}"
-                  ET.indent(child, space="  ")
-                  elem_str = ET.tostring(child, encoding="unicode")
-                  encoded_size = len(elem_str.encode("utf-8"))
-
-                  if encoded_size <= MAX_BYTES or len(child) == 0:
-                      rel_path = f"{folder_name}/{child.tag}.xml"
-                      order.append(rel_path)
-                      save_xml(child, rel_path)
+              for idx, ch in enumerate(cont):
+                  fld = f"{idx:02d}_{ch.tag}"
+                  items = list(ch)
+                  if not (items and all("id" in e.attrib for e in items)) or len(items) <= CHUNK:
+                      rel = f"{fld}/{ch.tag}.xml"
+                      order.append(rel); save_xml(ch, rel)
                   else:
-                      part_num = 1
-                      current_chunk = ET.Element(child.tag, child.attrib)
-                      current_size = 0
-                      for sub in child:
-                          ET.indent(sub, space="  ")
-                          sub_str = ET.tostring(sub, encoding="unicode")
-                          sub_size = len(sub_str.encode("utf-8"))
-                          if current_size + sub_size > MAX_BYTES and len(current_chunk) > 0:
-                              rel_path = f"{folder_name}/{child.tag}_part{part_num:03d}.xml"
-                              order.append(rel_path)
-                              save_xml(current_chunk, rel_path)
-                              part_num += 1
-                              current_chunk = ET.Element(child.tag, child.attrib)
-                              current_size = 0
-                          current_chunk.append(sub)
-                          current_size += sub_size
+                      buckets = {}
+                      for e in items:
+                          b = (max(1, int(e.attrib["id"])) - 1) // CHUNK
+                          buckets.setdefault(b, []).append(e)
+                      for b in sorted(buckets):
+                          c_el = ET.Element(ch.tag, ch.attrib)
+                          for e in buckets[b]: c_el.append(e)
+                          rel = f"{fld}/{ch.tag}_{b*CHUNK+1:04d}_{(b+1)*CHUNK:04d}.xml"
+                          order.append(rel); save_xml(c_el, rel)
 
-                      if len(current_chunk) > 0:
-                          rel_path = f"{folder_name}/{child.tag}_part{part_num:03d}.xml"
-                          order.append(rel_path)
-                          save_xml(current_chunk, rel_path)
+              open("db_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
+              msg = "Update database parts (UTF-8)\n\n"
+              if summary:
+                  msg += "변경 요약:\n" + "\n".join(summary[:30])
+                  if len(summary) > 30: msg += f"\n...외 {len(summary)-30}건"
+              open("commit_msg.txt", "w", encoding="utf-8").write(msg)
 
-              with open("db_parts/manifest.txt", "w", encoding="utf-8") as mf:
-                  mf.write("\n".join(order))
-
-              with open("commit_msg.txt", "w", encoding="utf-8") as cm:
-                  cm.write("Update database parts (UTF-8)\n\n")
-                  if summary_lines:
-                      cm.write("변경 요약 (최대 30건):\n" + "\n".join(summary_lines[:30]))
-                      if len(summary_lines) > 30:
-                          cm.write(f"\n...외 {len(summary_lines) - 30}건 수정됨")
-
-              for f in ldb_files:
-                  os.remove(f)
-              if os.path.exists(edb_path):
-                  os.remove(edb_path)
+              for f in ldb_files: os.remove(f)
+              if os.path.exists(edb): os.remove(edb)
           else:
-              with open("commit_msg.txt", "w", encoding="utf-8") as cm:
-                  cm.write("Rebuild RPG_RT.ldb from edited XML parts")
+              open("commit_msg.txt", "w", encoding="utf-8").write("Rebuild RPG_RT.ldb from merged XML")
 
-          # 2. db_parts 하위 폴더의 XML들을 다시 하나로 합쳐 Releases용 RPG_RT.ldb 생성
           if os.path.exists("db_parts/manifest.txt"):
-              with open("db_parts/manifest.txt", "r", encoding="utf-8") as mf:
-                  order = [line.strip() for line in mf if line.strip()]
-
-              new_root = ET.Element("LDB")
-              db_node = ET.SubElement(new_root, "Database")
-              merged_tags = {}
-
-              for rel_path in order:
-                  fpath = os.path.join("db_parts", rel_path)
-                  if os.path.exists(fpath):
-                      part_root = ET.parse(fpath).getroot()
-                      if "_part" in os.path.basename(rel_path):
-                          if part_root.tag not in merged_tags:
-                              merged_tags[part_root.tag] = part_root
-                              db_node.append(part_root)
+              order = [l.strip() for l in open("db_parts/manifest.txt", encoding="utf-8") if l.strip()]
+              n_root = ET.Element("LDB")
+              db_node = ET.SubElement(n_root, "Database")
+              merged = {}
+              for rel in order:
+                  fp = os.path.join("db_parts", rel)
+                  if os.path.exists(fp):
+                      pr = ET.parse(fp).getroot()
+                      if os.path.basename(rel) != f"{pr.tag}.xml":
+                          if pr.tag not in merged:
+                              merged[pr.tag] = pr; db_node.append(pr)
                           else:
-                              for sub in part_root:
-                                  merged_tags[part_root.tag].append(sub)
+                              for s in pr: merged[pr.tag].append(s)
                       else:
-                          db_node.append(part_root)
-
-              ET.indent(new_root, space="  ")
-              merged_xml = '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(new_root, encoding="unicode")
-
-              merged_edb = "release_out/RPG_RT.edb"
-              with open(merged_edb, "w", encoding="utf-8") as out:
-                  out.write(merged_xml)
-
+                          db_node.append(pr)
+              ET.indent(n_root, space="  ")
+              with open("release_out/RPG_RT.edb", "w", encoding="utf-8") as o:
+                  o.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
               subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.edb"], cwd="release_out", check=True)
-              if os.path.exists(merged_edb):
-                  os.remove(merged_edb)
+              os.remove("release_out/RPG_RT.edb")
           EOF
 
-      - name: 항목별 폴더 XML 커밋 및 푸시
+      - name: Commit, Auto PR & Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BR: ${{ github.ref_name }}
         run: |
           git config --local user.email "github-actions[bot]@://github.com"
           git config --local user.name "github-actions[bot]"
-          git add db_parts
-          git add -u
-          git diff --quiet && git diff --staged --quiet || (git commit -F commit_msg.txt && git push)
-
-      - name: 완성된 RPG_RT.ldb를 GitHub Releases(latest)에 자동 업로드
-        if: hashFiles('release_out/RPG_RT.ldb') != ''
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh release delete latest --yes || true
-          gh release create latest release_out/RPG_RT.ldb --title "Latest RPG_RT.ldb" --notes "자동 조립 및 변환된 최신 데이터베이스 파일입니다."
+          git add db_parts && git add -u
+          if ! git diff --quiet || ! git diff --staged --quiet; then
+            if [ "$BR" = "main" ]; then
+              NEW_BR="auto-db-$(date +%Y%m%d-%H%M%S)"
+              git checkout -b "$NEW_BR"
+              git commit -F commit_msg.txt
+              git push -u origin "$NEW_BR"
+              gh pr create --base main --head "$NEW_BR" --title "DB 수정 반영 요청 ($NEW_BR)" --body-file commit_msg.txt || true
+            else
+              git commit -F commit_msg.txt && git push
+              gh pr create --base main --head "$BR" --title "DB 수정 반영 요청 ($BR)" --body-file commit_msg.txt || true
+            fi
+          fi
+          if [ "$BR" = "main" ] && [ -f "release_out/RPG_RT.ldb" ]; then
+            gh release delete latest --yes || true
+            gh release create latest release_out/RPG_RT.ldb --title "Latest RPG_RT.ldb" --notes "최신 병합 데이터베이스"
+          fi
