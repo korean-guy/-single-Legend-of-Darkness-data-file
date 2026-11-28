@@ -320,6 +320,15 @@ jobs:
             MSG_REL="[RPG Maker] 메인(main) 병합 완료! 최신 릴리스(latest) 파일이 갱신되었습니다.
           - 다운로드: $REPO_URL/releases/tag/latest"
             send_discord "$MSG_REL"
+
+            sleep 5
+            CONFLICT_LIST=$(gh pr list --state open --json number,title,mergeable,url --jq '.[] | select(.mergeable == "CONFLICTING") | "- #" + (.number|tostring) + " " + .title + " (" + .url + ")"' 2>/dev/null || true)
+            if [ -n "$CONFLICT_LIST" ]; then
+              MSG_CONF="[RPG Maker] ⚠️ 병합 충돌(Conflict) 감지!
+          방금 main 병합으로 인해 아래 PR에서 충돌이 발생했습니다. 최신 Releases 파일을 받아 다시 합쳐 주세요.
+          $CONFLICT_LIST"
+              send_discord "$MSG_CONF"
+            fi
           fi
 
       - name: Notify Discord on Failure
