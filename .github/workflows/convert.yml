@@ -100,6 +100,7 @@ jobs:
           os.makedirs("release_out", exist_ok=True)
           summary = []
           uploaded_any = False
+          type_tags = []
 
           def save_xml(el, fp):
               os.makedirs(os.path.dirname(fp), exist_ok=True)
@@ -114,6 +115,7 @@ jobs:
 
           if ldb_files:
               uploaded_any = True
+              type_tags.append("DB")
               target = next(iter(ldb_files))
               d, name = os.path.dirname(target) or ".", os.path.basename(target)
               subprocess.run(["lcf2xml", "--encoding", "949", name], cwd=d, check=True)
@@ -149,6 +151,7 @@ jobs:
 
           if lmt_files:
               uploaded_any = True
+              type_tags.append("MapTree")
               target = next(iter(lmt_files))
               d, name = os.path.dirname(target) or ".", os.path.basename(target)
               subprocess.run(["lcf2xml", "--encoding", "949", name], cwd=d, check=True)
@@ -168,6 +171,9 @@ jobs:
                   summary.append(f"* 안내: LMT {len(lmt_files)}개 중 첫 번째({os.path.basename(target)})만 반영됨")
               for f in lmt_files: os.remove(f)
               if os.path.exists(emt): os.remove(emt)
+
+          if lmu_files:
+              type_tags.append("MAP")
 
           for target in lmu_files:
               uploaded_any = True
@@ -206,6 +212,7 @@ jobs:
               if user_note:
                   body_parts.append(f"\n[편집자 메모]\n{user_note}")
               open("has_upload.flag", "w").close()
+              open("branch_prefix.txt", "w", encoding="utf-8").write("update-" + "-".join(type_tags) if type_tags else "update")
               open("commit_msg.txt", "w", encoding="utf-8").write("Update RPG Maker data (UTF-8)\n\n" + "\n".join(body_parts))
           else:
               open("commit_msg.txt", "w", encoding="utf-8").write("Rebuild binary files from merged XML")
@@ -289,11 +296,17 @@ jobs:
           fi
           if [ -f "has_upload.flag" ]; then
             rm -f has_upload.flag
+            BR_PREFIX="update"
+            if [ -f "branch_prefix.txt" ]; then
+              BR_PREFIX=$(cat branch_prefix.txt)
+              rm -f branch_prefix.txt
+            fi
             git add db_parts lmt_parts map_parts 2>/dev/null || true
             git add -u
             if ! git diff --quiet || ! git diff --staged --quiet; then
               if [ "$BR" = "main" ]; then
-                NEW_BR="auto-rpg-$(date +%Y%m%d-%H%M%S)"
+                KST_NOW=$(TZ='Asia/Seoul' date +%Y%m%d-%H%M%S)
+                NEW_BR="${BR_PREFIX}-${KST_NOW}"
                 git checkout -b "$NEW_BR"
                 git commit -F commit_msg.txt
                 git push -u origin "$NEW_BR"
