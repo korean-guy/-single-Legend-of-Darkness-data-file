@@ -122,6 +122,8 @@ jobs:
           import xml.etree.ElementTree as ET
 
           os.makedirs("release_out", exist_ok=True)
+          os.makedirs("release_assets", exist_ok=True)
+          os.makedirs("release_maps", exist_ok=True)
           os.makedirs("source code", exist_ok=True)
           os.makedirs("game data", exist_ok=True)
           os.makedirs("upload", exist_ok=True)
@@ -159,7 +161,7 @@ jobs:
           protected_prefixes = (
               "source code/", "data/",
               "game data/", "image/",
-              "upload/", "release_out/",
+              "upload/", "release_out/", "release_assets/", "release_maps/",
               "_unzip_tmp/", "_pkg_tmp/",
               ".git/", ".github/"
           )
@@ -363,9 +365,11 @@ jobs:
               subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.emt"], cwd="release_out", check=True)
               os.remove("release_out/RPG_RT.emt")
 
+          has_maps = False
           for m_dir in sorted(glob.glob("source code/map_parts/*")):
               mf = os.path.join(m_dir, "manifest.txt")
               if os.path.exists(mf):
+                  has_maps = True
                   map_key = os.path.basename(m_dir)
                   order = [l.strip() for l in open(mf, encoding="utf-8") if l.strip()]
                   n_root = ET.Element("LMU"); map_node = ET.SubElement(n_root, "Map"); ev_parent = None
@@ -379,11 +383,20 @@ jobs:
                           else: map_node.append(pr)
                   ET.indent(n_root, space="  ")
                   emu_name = f"{map_key}.emu"
-                  open(os.path.join("release_out", emu_name), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
-                  subprocess.run(["lcf2xml", "--encoding", "949", emu_name], cwd="release_out", check=True)
-                  os.remove(os.path.join("release_out", emu_name))
+                  open(os.path.join("release_maps", emu_name), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
+                  subprocess.run(["lcf2xml", "--encoding", "949", emu_name], cwd="release_maps", check=True)
+                  os.remove(os.path.join("release_maps", emu_name))
 
-          # game data 폴더를 압축하되, ldb/lmt/lmu 원본 파일도 함께 포함(lmu는 압축 형태가 아닌 원본 파일로 수록)
+          # 릴리스용 개별 파일 및 maps.zip 준비
+          for bin_name in ("RPG_RT.ldb", "RPG_RT.lmt"):
+              bin_src = os.path.join("release_out", bin_name)
+              if os.path.exists(bin_src):
+                  shutil.copy2(bin_src, os.path.join("release_assets", bin_name))
+
+          if has_maps:
+              shutil.make_archive("release_assets/maps", "zip", "release_maps")
+
+          # Legend of Darkness.zip 준비: game data 폴더 + ldb/lmt + 원본 .lmu 파일 포함
           for p in glob.glob("game data/**/*", recursive=True):
               if os.path.isfile(p):
                   rel_p = os.path.relpath(p, "game data")
@@ -396,11 +409,11 @@ jobs:
               if os.path.exists(bin_src):
                   shutil.copy2(bin_src, os.path.join("_pkg_tmp", bin_name))
 
-          for lmu_src in sorted(glob.glob("release_out/*.lmu")):
+          for lmu_src in sorted(glob.glob("release_maps/*.lmu")):
               shutil.copy2(lmu_src, os.path.join("_pkg_tmp", os.path.basename(lmu_src)))
 
           if any(os.path.isfile(p) for p in glob.glob("_pkg_tmp/**/*", recursive=True)):
-              shutil.make_archive("release_out/Legend of Darkness", "zip", "_pkg_tmp")
+              shutil.make_archive("release_assets/Legend of Darkness", "zip", "_pkg_tmp")
           EOF
 
       - name: Commit, Auto PR & Release All
@@ -464,19 +477,9 @@ jobs:
                 send_discord "$MSG_UPD"
               fi
             fi
-          elif [ "$BR" = "main" ] && [ -n "$(ls -A release_out 2>/dev/null)" ]; then
+          elif [ "$BR" = "main" ] && [ -n "$(ls -A release_assets 2>/dev/null)" ]; then
             gh release delete latest --yes || true
-            gh release create latest --title "Latest RPG Maker Data" --notes "PR 병합이 완료된 최신 데이터입니다. (RPG_RT.ldb, RPG_RT.lmt, 원본 .lmu 파일 및 Legend of Darkness.zip 압축파일)"
-            for asset in release_out/*; do
-              [ -f "$asset" ] || continue
-              for attempt in 1 2 3; do
-                if gh release upload latest "$asset" --clobber; then
-                  break
-                fi
-                sleep 3
-              done
-              sleep 0.4
-            done
+            gh release create latest release_assets/* --title "Latest RPG Maker Data" --notes "PR 병합이 완료된 최신 데이터입니다. (RPG_RT.ldb, RPG_RT.lmt, maps.zip 및 원본 .lmu가 포함된 Legend of Darkness.zip)"
             MSG_REL="[RPG Maker] 메인(main) 병합 완료! 최신 릴리스(latest) 파일이 갱신되었습니다.
           - 다운로드: $REPO_URL/releases/tag/latest"
             send_discord "$MSG_REL"
@@ -494,7 +497,7 @@ jobs:
       - name: Clean upload folder on failure or completion
         if: always()
         run: |
-          rm -rf upload _unzip_tmp _pkg_tmp
+          rm -rf upload release_out release_assets release_maps _unzip_tmp _pkg_tmp
           mkdir -p upload "upload/game data"
 
       - name: Notify Discord on Failure
