@@ -101,6 +101,7 @@ jobs:
           import xml.etree.ElementTree as ET
 
           os.makedirs("release_out", exist_ok=True)
+          os.makedirs("release_maps", exist_ok=True)
           os.makedirs("data", exist_ok=True)
           os.makedirs("upload", exist_ok=True)
           os.makedirs("_unzip_tmp", exist_ok=True)
@@ -131,7 +132,7 @@ jobs:
           base_files = [
               p for p in glob.glob("**/*", recursive=True)
               if os.path.isfile(p)
-              and not p.startswith(("data/db_parts/", "data/lmt_parts/", "data/map_parts/", "db_parts/", "lmt_parts/", "map_parts/", "release_out/", "_unzip_tmp/", ".git/"))
+              and not p.startswith(("data/db_parts/", "data/lmt_parts/", "data/map_parts/", "db_parts/", "lmt_parts/", "map_parts/", "release_out/", "release_maps/", "_unzip_tmp/", ".git/"))
           ]
 
           zip_files = [p for p in base_files if p.lower().endswith(".zip")]
@@ -300,9 +301,11 @@ jobs:
               subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.emt"], cwd="release_out", check=True)
               os.remove("release_out/RPG_RT.emt")
 
+          has_maps = False
           for m_dir in sorted(glob.glob("data/map_parts/*")):
               mf = os.path.join(m_dir, "manifest.txt")
               if os.path.exists(mf):
+                  has_maps = True
                   map_key = os.path.basename(m_dir)
                   order = [l.strip() for l in open(mf, encoding="utf-8") if l.strip()]
                   n_root = ET.Element("LMU"); map_node = ET.SubElement(n_root, "Map"); ev_parent = None
@@ -316,9 +319,12 @@ jobs:
                           else: map_node.append(pr)
                   ET.indent(n_root, space="  ")
                   emu_name = f"{map_key}.emu"
-                  open(os.path.join("release_out", emu_name), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
-                  subprocess.run(["lcf2xml", "--encoding", "949", emu_name], cwd="release_out", check=True)
-                  os.remove(os.path.join("release_out", emu_name))
+                  open(os.path.join("release_maps", emu_name), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
+                  subprocess.run(["lcf2xml", "--encoding", "949", emu_name], cwd="release_maps", check=True)
+                  os.remove(os.path.join("release_maps", emu_name))
+
+          if has_maps:
+              shutil.make_archive("release_out/maps", "zip", "release_maps")
           EOF
 
       - name: Commit, Auto PR & Release All
@@ -384,7 +390,7 @@ jobs:
             fi
           elif [ "$BR" = "main" ] && [ -n "$(ls -A release_out 2>/dev/null)" ]; then
             gh release delete latest --yes || true
-            gh release create latest release_out/* --title "Latest RPG Maker Data" --notes "PR 병합이 완료된 최신 LDB, LMT, LMU 파일 목록입니다."
+            gh release create latest release_out/* --title "Latest RPG Maker Data" --notes "PR 병합이 완료된 최신 데이터입니다. (RPG_RT.ldb, RPG_RT.lmt 개별 파일 및 maps.zip 압축파일)"
             MSG_REL="[RPG Maker] 메인(main) 병합 완료! 최신 릴리스(latest) 파일이 갱신되었습니다.
           - 다운로드: $REPO_URL/releases/tag/latest"
             send_discord "$MSG_REL"
@@ -402,7 +408,7 @@ jobs:
       - name: Clean upload folder on failure or completion
         if: always()
         run: |
-          rm -rf upload _unzip_tmp
+          rm -rf upload release_maps _unzip_tmp
           mkdir -p upload
 
       - name: Notify Discord on Failure
