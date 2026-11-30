@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0014">
   <name>EV0014</name>
-  <x>15</x>
-  <y>19</y>
+  <x>3</x>
+  <y>12</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -29,17 +29,17 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 칩셋17</character_name>
-      <character_index>6</character_index>
-      <character_direction>0</character_direction>
-      <character_pattern>0</character_pattern>
+      <character_name />
+      <character_index>0</character_index>
+      <character_direction>2</character_direction>
+      <character_pattern>1</character_pattern>
       <translucent>F</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
-      <trigger>0</trigger>
-      <layer>2</layer>
+      <trigger>1</trigger>
+      <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>4</animation_type>
+      <animation_type>0</animation_type>
       <move_speed>3</move_speed>
       <move_route>
         <MoveRoute>
@@ -48,7 +48,92 @@
           <skippable>F</skippable>
         </MoveRoute>
       </move_route>
-      <event_commands />
+      <event_commands>
+        <EventCommand>
+          <code>10110</code>
+          <indent>0</indent>
+          <string>- '몬스터도감소'로 가시겠습니까? -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>0</indent>
+          <string>예, 아니오, 몬스터도감소 소개</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>0</indent>
+          <string>예</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10810</code>
+          <indent>1</indent>
+          <string />
+          <parameters>104 12 35 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>0</indent>
+          <string>아니오</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11330</code>
+          <indent>1</indent>
+          <string />
+          <parameters>10001 8 0 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>0</indent>
+          <string>몬스터도감소 소개</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>몬스터 도감소는 싱글 어둠의 전설 모든 몬스터들의 체력 정보와</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>취약속성, 드랍 아이템이 정리되어 있는 특별한 장소 입니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11330</code>
+          <indent>1</indent>
+          <string />
+          <parameters>10001 8 0 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+      </event_commands>
     </EventPage>
   </pages>
 </Event>

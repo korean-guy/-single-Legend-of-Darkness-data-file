@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0003">
-  <name>세이아[npc]</name>
+  <name>세이아</name>
   <x>13</x>
   <y>19</y>
   <pages>
@@ -459,17 +459,17 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 에인트</character_name>
+      <character_name />
       <character_index>0</character_index>
-      <character_direction>1</character_direction>
+      <character_direction>3</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>0</trigger>
-      <layer>1</layer>
+      <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>1</animation_type>
+      <animation_type>0</animation_type>
       <move_speed>3</move_speed>
       <move_route>
         <MoveRoute>
@@ -478,80 +478,7 @@
           <skippable>F</skippable>
         </MoveRoute>
       </move_route>
-      <event_commands>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>\c[9][살아남은 에인트]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>제발.. 제발 아퀴네이트님을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>원래대로 되돌려주세요.. </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>부탁이에요.. 흐흑..</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11210</code>
-          <indent>0</indent>
-          <string />
-          <parameters>244 10001 1 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10810</code>
-          <indent>0</indent>
-          <string />
-          <parameters>444 57 33 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>\c[4]- 카파마을로 워프했다. 상황을 보아</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>하니 아직 아퀴네이트가 마을까지 당도하진</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>않은 것 같다.. 카파 숲으로 달려가 아퀴네</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>이트를 막자..! -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>\c[4]- 결계석이 크게 요동치고 있다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>아퀴네이트의 영향 때문인가..?</string>
-          <parameters />
-        </EventCommand>
-      </event_commands>
+      <event_commands />
     </EventPage>
   </pages>
 </Event>

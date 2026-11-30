@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0149">
-  <name>스탯강화도우미[npc]</name>
-  <x>33</x>
+  <name>길렐노아</name>
+  <x>34</x>
   <y>42</y>
   <pages>
     <EventPage id="0001">
@@ -29,8 +29,8 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 NPC5</character_name>
-      <character_index>6</character_index>
+      <character_name>어둠의전설 NPC0</character_name>
+      <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
@@ -50,195 +50,189 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>11030</code>
+          <code>12010</code>
           <indent>0</indent>
+          <string />
+          <parameters>0 2507 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>- 악마의 모습으로 NPC들과 대화할 수 없습니다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
           <string />
           <parameters>40 40 40 40 10 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string>가-대화창</string>
-          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
-          <indent>0</indent>
-          <string>123. 바몬드_출력</string>
-          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
+          <indent>1</indent>
+          <string>21. 은행, 잡화</string>
+          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string />
-          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string />
           <parameters>1 2 1 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>0</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
+          <indent>1</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string>안녕하세요. 무엇을 도와드릴까요?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10140</code>
-          <indent>0</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>0</indent>
-          <string>\c[4]'스탯 강화'\c[0]란?</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
           <indent>1</indent>
-          <string />
-          <parameters>5</parameters>
+          <string>금전 맡기기/금전 찾기/수표환전/취소</string>
+          <parameters>4</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
           <indent>1</indent>
-          <string>스탯 강화 방법</string>
+          <string>금전 맡기기</string>
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
+          <string>\c[9][길렐노아]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>저는 당신 안에 잠든 가능성을 </string>
+          <string>제가 \v[0023]전을 맡고 있습니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>깨우는 의식을 도와드리고 </string>
+          <string>얼마를 맡기시렵니까?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10150</code>
+          <indent>2</indent>
+          <string />
+          <parameters>6 21</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 22 22 0 7 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>2</indent>
+          <string />
+          <parameters>1 21 1 22 2 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>3</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
+          <indent>3</indent>
+          <string>\v[0021]전을 맡기셨습니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10130</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10310</code>
+          <indent>3</indent>
+          <string />
+          <parameters>1 1 21</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 23 23 1 1 21 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
           <indent>2</indent>
-          <string>있습니다.</string>
+          <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>2</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
+          <indent>3</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>2</indent>
-          <string>이곳에서는 \c[4]자아의조각\c[0]을 바쳐, </string>
+          <indent>3</indent>
+          <string>가지고 있는 돈이 부족합니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>\c[4]힘·인트·콘·덱스\c[0]를 추가로 \c[2]강화\c[0]</string>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
+          <code>22011</code>
           <indent>2</indent>
-          <string>하실 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>2</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>\c[4]자아의조각\c[0]은 일부 퀘스트를 완료하거나, </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>보스레이드 \c[2]Hard\c[0] 난이도 이상의 강적을 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>처치했을 때 얻을 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>2</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>\c[4]자아의조각 10개\c[0]당 원하는 스탯을 \c[9]1\c[0] 증가 시킬 수 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>있으며, 힘, 인트, 콘, 덱스 각 \c[9]스탯을 최대 2000</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>까지 강화\c[0]가 가능하며, 그 이상은 불가능합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>2</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>또한, 스탯을 구매하는 동안엔 당신의 장비, 그룹,</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>세이브 링크, 버프 상태가 모두 해제됩니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>참고 바랍니다.</string>
+          <string />
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -250,67 +244,157 @@
         <EventCommand>
           <code>20140</code>
           <indent>1</indent>
-          <string>스탯 강화 조건</string>
+          <string>금전 찾기</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
+          <string>\c[9][길렐노아]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>스탯 강화를 하기 위해선 2가지 </string>
+          <string>제가 \v[0023]전을 맡고 있습니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>조건이 필요합니다.</string>
+          <string>얼마를 찾으시렵니까?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10150</code>
+          <indent>2</indent>
+          <string />
+          <parameters>6 24</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>2</indent>
+          <string />
+          <parameters>1 24 1 23 2 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 27 27 1 1 24 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 27 27 1 1 22 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>3</indent>
+          <string />
+          <parameters>3 999999 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>4</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>4</indent>
+          <string>가지고 계신 금액이 많아 금전찾기가</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>4</indent>
+          <string>불가능합니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>3</indent>
+          <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>2</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
+          <indent>4</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>2</indent>
-          <string>첫 째, 당신의 \c[4]순수 스탯 힘, 인트, 콘의 스탯\c[0]은 \c[2]500\c[0] 이상,</string>
+          <indent>4</indent>
+          <string>금전을 돌려드렸습니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
+          <code>10310</code>
+          <indent>4</indent>
+          <string />
+          <parameters>0 1 24</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>4</indent>
+          <string />
+          <parameters>0 23 23 2 1 24 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
           <indent>2</indent>
-          <string>\c[4]덱스\c[0]는 \c[2]999\c[0] 이상이어야만 가능합니다.</string>
+          <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>2</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
+          <indent>3</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>2</indent>
-          <string>둘 째, 반드시 한계돌파 - 발현 퀘스트를 완료</string>
+          <indent>3</indent>
+          <string>가지고 있는 돈이 부족합니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>하셔야 합니다. 이 조건들을 갖춘 분만이 자신의 </string>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
+          <code>22011</code>
           <indent>2</indent>
-          <string>한계를 넘어설 준비가 되었다고 볼 수 있습니다.</string>
+          <string />
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -322,2996 +406,482 @@
         <EventCommand>
           <code>20140</code>
           <indent>1</indent>
-          <string>취소</string>
+          <string>수표환전</string>
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10</code>
+          <code>10110</code>
           <indent>2</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>수표구입(999999전) 및 환전이 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>가능한 메뉴입니다. 환전 시 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>수수료는 5만Gold 입니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>2</indent>
+          <string>수표구입/수표환전/나가기</string>
+          <parameters>3</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>2</indent>
+          <string>수표구입</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>3</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>수표 구입을 원하십니까? 수표 단위 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>는 999999전이며, 환전메뉴를 통해 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>다시 금전으로 교환 가능합니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>3</indent>
+          <string>수표구입/나가기</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>3</indent>
+          <string>수표구입</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>4</indent>
+          <string />
+          <parameters>3 999999 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>999999전을 수표로 교환해드렸습니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10310</code>
+          <indent>5</indent>
+          <string />
+          <parameters>1 0 999999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>5</indent>
+          <string />
+          <parameters>0 0 118 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>수표 구입 금액이 모자랍니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>1</indent>
-          <string />
-          <parameters>4</parameters>
+          <indent>3</indent>
+          <string>나가기</string>
+          <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20141</code>
-          <indent>1</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>1</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>0</indent>
-          <string>\c[4]'스탯 강화'\c[0]를 진행 하겠습니다.</string>
+          <indent>2</indent>
+          <string>수표환전</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>1</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
+          <indent>3</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>1</indent>
-          <string>스탯 강화를 진행하기 전에 당신의 \c[4]장비, 버프,</string>
+          <indent>3</indent>
+          <string>수표 환전을 원하십니까? 수표는 현금</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>1</indent>
-          <string>그룹, 세이브링크\c[4]를 \c[4]모두 해제\c[0] 하겠습니다.</string>
+          <indent>3</indent>
+          <string>으로 교환해드리며, 교환 시 수수료</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>11210</code>
-          <indent>1</indent>
-          <string />
-          <parameters>421 10001 1 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12330</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 427 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11410</code>
-          <indent>1</indent>
-          <string />
-          <parameters>1 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12330</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 1641 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>1</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
+          <code>20110</code>
+          <indent>3</indent>
+          <string>5만 Gold가 차감됩니다.</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12330</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 1639 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11410</code>
-          <indent>1</indent>
-          <string />
-          <parameters>1 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12330</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 1622 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>1</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
+          <indent>3</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>1</indent>
-          <string>당신의 스탯 수치를 확인합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 410 410 0 5 1 6</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>1</indent>
-          <string />
-          <parameters>1 410 0 500 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 411 411 0 5 1 7</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>2</indent>
-          <string />
-          <parameters>1 411 0 500 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
           <indent>3</indent>
-          <string />
-          <parameters>0 412 412 0 5 1 8</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>3</indent>
-          <string />
-          <parameters>1 412 0 500 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>4</indent>
-          <string />
-          <parameters>0 413 413 0 5 1 9</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>4</indent>
-          <string />
-          <parameters>1 413 0 999 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
+          <string>소지 금전이 한도를 초과하지 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>5</indent>
-          <string>어떤 스탯을 추가로 올리겠습니까?</string>
+          <indent>3</indent>
+          <string>않도록 은행에 맡겨두세요.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10140</code>
-          <indent>5</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>힘(STR)</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 410 410 0 5 1 6</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>1 410 0 2000 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>당신은 더 이상 힘을 올릴 수 없습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>7</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>힘을 1 올린다.[자아의 조각 10개]</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 474 0 0 4 3159 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 474 0 10 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 0 3159 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 2507 1 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아즈락은 변신 상태에서만 스탯을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>강화할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 0 0 2 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>힘이 \c[4]1\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 0 0 2 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>10</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>힘이 \c[4]1\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자아의조각이 부족합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>힘을 10 올린다[자아의조각[완성형] 1개]</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>4 3160 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 0 3160 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 2507 1 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아즈락은 변신 상태에서만 스탯을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>강화할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 0 0 2 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>힘이 \c[4]10\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 0 0 2 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>10</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>힘이 \c[4]10\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자아의조각[완성형]이 부족합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>힘을 100 올린다[자아의조각[완성형] 10개]</string>
+          <indent>3</indent>
+          <string>수표환전/나가기</string>
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10220</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 475 0 0 4 3160 0 0</parameters>
+          <code>20140</code>
+          <indent>3</indent>
+          <string>수표환전</string>
+          <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>8</indent>
+          <indent>4</indent>
           <string />
-          <parameters>1 475 0 10 1 1</parameters>
+          <parameters>4 118 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>5</indent>
+          <string />
+          <parameters>1 26 0 999999 2 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>6</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>수표를 금전으로 교환해드렸습니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>수수료 5만 Gold가 차감됩니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10310</code>
+          <indent>6</indent>
+          <string />
+          <parameters>0 0 949999</parameters>
         </EventCommand>
         <EventCommand>
           <code>10320</code>
-          <indent>9</indent>
+          <indent>6</indent>
           <string />
-          <parameters>1 0 3160 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 2507 1 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아즈락은 변신 상태에서만 스탯을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>강화할 수 있습니다.</string>
-          <parameters />
+          <parameters>1 0 118 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>11</indent>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>10</indent>
+          <indent>5</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10430</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 0 0 2 0 100</parameters>
-        </EventCommand>
-        <EventCommand>
           <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
+          <indent>6</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>11</indent>
-          <string>힘이 \c[4]100\c[0] 올랐습니다.</string>
+          <indent>6</indent>
+          <string>가지고 계신 금액이 많아 환전이</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>불가능합니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>11</indent>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22011</code>
-          <indent>10</indent>
+          <indent>5</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>10</indent>
+          <indent>5</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 0 0 2 0 100</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>10</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>힘이 \c[4]100\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
+          <indent>5</indent>
+          <string>\c[9][길렐노아]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>9</indent>
-          <string>자아의조각[완성형]이 부족합니다.</string>
+          <indent>5</indent>
+          <string>환전하실 수표가 없습니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>9</indent>
+          <indent>5</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22011</code>
-          <indent>8</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>8</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>7</indent>
+          <indent>3</indent>
+          <string>나가기</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>2</indent>
+          <string>나가기</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
           <string>취소</string>
           <parameters>3</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>인트(INT)</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 412 412 0 5 1 8</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>1 412 0 2000 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>당신은 더 이상 인트를 올릴 수 없습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>7</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>인트를 1 올린다.[자아의 조각 10개]</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 474 0 0 4 3159 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 474 0 10 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 0 3159 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 2507 1 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아즈락은 변신 상태에서만 스탯을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>강화할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 0 0 4 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>인트가 \c[4]1\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 0 0 4 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>10</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>인트가 \c[4]1\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자아의조각이 부족합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>인트를 10 올린다[자아의조각[완성형] 1개]</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>4 3160 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 0 3160 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 2507 1 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아즈락은 변신 상태에서만 스탯을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>강화할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 0 0 4 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>인트가 \c[4]10\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 0 0 4 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>10</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>인트가 \c[4]10\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자아의조각[완성형]이 부족합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>인트를 100 올린다[자아의조각[완성형] 10개]</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 475 0 0 4 3160 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 475 0 10 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 0 3160 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 2507 1 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아즈락은 변신 상태에서만 스탯을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>강화할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 0 0 4 0 100</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>인트가 \c[4]100\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 0 0 4 0 100</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>10</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>인트가 \c[4]100\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자아의조각[완성형]이 부족합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>취소</string>
-          <parameters>3</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>콘(CON)</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 411 411 0 5 1 7</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>1 411 0 2000 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>당신은 더 이상 콘을 올릴 수 없습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>7</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>콘을 1 올린다.[자아의 조각 10개]</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 474 0 0 4 3159 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 474 0 10 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 0 3159 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 2507 1 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아즈락은 변신 상태에서만 스탯을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>강화할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 0 0 3 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>콘이 \c[4]1\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 0 0 3 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>10</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>콘이 \c[4]1\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자아의조각이 부족합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>콘을 10 올린다[자아의조각[완성형] 1개]</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>4 3160 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 0 3160 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 2507 1 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아즈락은 변신 상태에서만 스탯을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>강화할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 0 0 3 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>콘이 \c[4]10\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 0 0 3 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>10</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>콘이 \c[4]10\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자아의조각[완성형]이 부족합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>콘을 100 올린다[자아의조각[완성형] 10개]</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 475 0 0 4 3160 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 475 0 10 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 0 3160 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 2507 1 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아즈락은 변신 상태에서만 스탯을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>강화할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 0 0 3 0 100</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>콘이 \c[4]100\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 0 0 3 0 100</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>10</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>콘이 \c[4]100\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자아의조각[완성형]이 부족합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>취소</string>
-          <parameters>3</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>덱스(DEX)</string>
-          <parameters>3</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 413 413 0 5 1 9</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>1 413 0 2000 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>당신은 더 이상 덱스를 올릴 수 없습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>7</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>덱스를 1 올린다.[자아의 조각 10개]</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 474 0 0 4 3159 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 474 0 10 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 0 3159 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 2507 1 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아즈락은 변신 상태에서만 스탯을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>강화할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 0 0 5 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>덱스가 \c[4]1\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 0 0 5 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>10</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>덱스가 \c[4]1\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자아의조각이 부족합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>덱스를 10 올린다[자아의조각[완성형] 1개]</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>4 3160 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 0 3160 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 2507 1 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아즈락은 변신 상태에서만 스탯을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>강화할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 0 0 5 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>덱스가 \c[4]10\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 0 0 5 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>10</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>덱스가 \c[4]10\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자아의조각[완성형]이 부족합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>덱스를 100 올린다[자아의조각[완성형] 10개]</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 475 0 0 4 3160 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 475 0 10 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 0 3160 0 10</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 2507 1 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아즈락은 변신 상태에서만 스탯을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>강화할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 0 0 5 0 100</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>덱스가 \c[4]100\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10430</code>
-          <indent>10</indent>
-          <string />
-          <parameters>0 0 0 5 0 100</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>10</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>덱스가 \c[4]100\c[0] 올랐습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자아의조각[완성형]이 부족합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string>취소</string>
-          <parameters>3</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>7</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>당신의 순수 덱스가 999를 넘지 못 해</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>추가 스탯 강화를 진행할 수 없습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>4</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>4</indent>
-          <string>당신의 순수 인트가 500을 넘지 못 해</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>4</indent>
-          <string>추가 스탯 강화를 진행할 수 없습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
           <indent>2</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>당신의 순수 콘이 500을 넘지 못 해</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>추가 스탯 강화를 진행할 수 없습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
+          <code>20141</code>
           <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>2</indent>
-          <string>\c[9][스탯강화도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>당신의 순수 힘이 500을 넘지 못 해</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>추가 스탯 강화를 진행할 수 없습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>0</indent>
-          <string>취소</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>0</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>0</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10120</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string />
           <parameters>0 2 1 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string />
-          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string />
           <parameters>100 100 100 100 5 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11410</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string />
           <parameters>5 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string />
-          <parameters>19999</parameters>
+          <parameters>5</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>6</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
           <indent>0</indent>
           <string />
-          <parameters>20000</parameters>
+          <parameters />
         </EventCommand>
       </event_commands>
     </EventPage>
