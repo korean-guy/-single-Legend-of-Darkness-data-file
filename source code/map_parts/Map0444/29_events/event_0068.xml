@@ -1,0 +1,2140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Event id="0068">
+  <name>인어치유사[npc]</name>
+  <x>9</x>
+  <y>11</y>
+  <pages>
+    <EventPage id="0001">
+      <condition>
+        <EventPageCondition>
+          <flags>
+            <EventPageCondition_Flags>
+              <switch_a>F</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <item>F</item>
+              <actor>F</actor>
+              <timer>F</timer>
+              <timer2>F</timer2>
+            </EventPageCondition_Flags>
+          </flags>
+          <switch_a_id>1</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <item_id>1</item_id>
+          <actor_id>1</actor_id>
+          <timer_sec>0</timer_sec>
+          <timer2_sec>0</timer2_sec>
+          <compare_operator>1</compare_operator>
+        </EventPageCondition>
+      </condition>
+      <character_name>어둠의전설 NPC16</character_name>
+      <character_index>7</character_index>
+      <character_direction>2</character_direction>
+      <character_pattern>1</character_pattern>
+      <translucent>F</translucent>
+      <move_type>0</move_type>
+      <move_frequency>3</move_frequency>
+      <trigger>0</trigger>
+      <layer>1</layer>
+      <overlap_forbidden>F</overlap_forbidden>
+      <animation_type>1</animation_type>
+      <move_speed>3</move_speed>
+      <move_route>
+        <MoveRoute>
+          <move_commands />
+          <repeat>T</repeat>
+          <skippable>F</skippable>
+        </MoveRoute>
+      </move_route>
+      <event_commands>
+        <EventCommand>
+          <code>12010</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 2507 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>- 악마 모습으로 NPC들과 대화할 수 없습니다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>40 40 40 40 10 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>가-대화창</string>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>105. 인어치유사</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 23 0 0 96 0 0 0 0 164800148 64 2147483647 0 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>이럴수가.. 그 위험한 숲을</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>뚫고 여기까지 오시다니..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>마이소시아에 굉장히 강력한</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>모험가분들이 많이 계시다는</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>이야기를 전해 들었는데..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>이곳까지 오느라 얼마나 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>험난 하셨나요.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11210</code>
+          <indent>1</indent>
+          <string />
+          <parameters>117 10001 1 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10490</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>당신의 상처입은 몸을 말끔히 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>회복시켜 드렸습니다. </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>혹시 저에게 다른 볼 일이</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>있으신가요?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>1</indent>
+          <string>카파 숲 독의 정체에 대해.., 청해의 고장, 취소</string>
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>카파 숲 독의 정체에 대해..</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>카파마을에 퍼진 이 강력한</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>독은 인공적으로 만들어졌기</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>때문에,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>자연독만을 해제할 수 있는</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>디베노모, 디베노뭄, 리베라토로는</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>절대 해제가 불가능 합니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그 독을 막을 방법은 있지만</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>현재 재료가 부족하여 해독제도,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>장비도 만들 수 없는 상황이랍니다..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>청해의 고장</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>정식으로 소개를 해야겠군요.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>청해의 고장, 저희 카파 마을에</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>오신것을 진심으로 환영합니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>전 이곳 카파마을의 입구에서</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>상처 입은 자들을 치유해주고 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>있는 인어치유사 입니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>저희 카파 마을은 엔다리온 지방</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>남쪽에 위치한 지역으로,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>독의 기운이 가득한 숲과는</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>다르게 마을은 굉장히 맑고</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>청렴한 곳 입니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>본래 카파 숲 역시 우리 마을처럼</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>굉장히 청렴하고 깨끗한 장소 였</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>습니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>하지만 오래 전 테네즈의 잔당들이</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>응용하여 만들어 낸 씨든의 검은피</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>로 만든 양산형 독극연기로 인해</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>정글 일대가 회복이 불가능 할</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>정도로 아수라장이 되어 버렸습</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>다행히 당시 루딘과 미샤에 의해</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>테네즈의 잔당들은 모두 소탕되었</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>지만</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그 독극 연기의 잔재로 인해</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>동식물들이 모두 타락하고,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>신체 전체가 맹독으로 퍼져 돌이킬</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>수 없는 괴물로 변해 버렸습니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그래도 다행히 당시 우리 마을은</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>독의 영향에서 벗어날 수 있었습</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>저희 머메이드 종족들과 친밀하게</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>지냈던 에인트 종족들의 여왕,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>\c[4]'아퀴네이트'\c[0]님 덕에 마을만큼은</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>독으로 부터 보호받을 수 있었습</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>카파 숲이 독으로 퍼졌을 무렵,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>루딘과 미샤를 도와 테네즈 잔당</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>들을 물리치고,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>에인트들 대부분을 파노숲으로 이주까지</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>시켰으니, 그 노고는 정말 말로 표현</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>할 수 없을 정도로 힘드셨을 겁니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>하지만 정작 본인은 독을 이기지 못한</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>탓인지 독에 중독되어 오랜시간 모습을</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>감추신것으로 보아..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>어느 누구도 현재 생사를 알 수</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>없다고 합니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>또한 우리 마을 역시도 현재</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그 결계가 느슨해지고 있으니..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>정말 큰 문제에요..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>결계가 무너지면 마을은 물론이고,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>메데니아 남서쪽이 모두 어둠의</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>세력에게 지배당할 수도 있어요..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>저희 마을의 수장 \c[4]'퀸머메이드'\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>님을 한번 찾아가 보세요.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>이 사태를 함께 해결해 줄 강인한</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>용사를 찾고 계십니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>2</indent>
+          <string>10효과선택</string>
+          <parameters>100 100 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 2234 2234 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>취소</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>1</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+      </event_commands>
+    </EventPage>
+    <EventPage id="0002">
+      <condition>
+        <EventPageCondition>
+          <flags>
+            <EventPageCondition_Flags>
+              <switch_a>T</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <item>F</item>
+              <actor>F</actor>
+              <timer>F</timer>
+              <timer2>F</timer2>
+            </EventPageCondition_Flags>
+          </flags>
+          <switch_a_id>2234</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <item_id>1</item_id>
+          <actor_id>1</actor_id>
+          <timer_sec>0</timer_sec>
+          <timer2_sec>0</timer2_sec>
+          <compare_operator>1</compare_operator>
+        </EventPageCondition>
+      </condition>
+      <character_name>어둠의전설 NPC16</character_name>
+      <character_index>7</character_index>
+      <character_direction>2</character_direction>
+      <character_pattern>1</character_pattern>
+      <translucent>F</translucent>
+      <move_type>0</move_type>
+      <move_frequency>3</move_frequency>
+      <trigger>0</trigger>
+      <layer>1</layer>
+      <overlap_forbidden>F</overlap_forbidden>
+      <animation_type>1</animation_type>
+      <move_speed>3</move_speed>
+      <move_route>
+        <MoveRoute>
+          <move_commands />
+          <repeat>T</repeat>
+          <skippable>F</skippable>
+        </MoveRoute>
+      </move_route>
+      <event_commands>
+        <EventCommand>
+          <code>12010</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 2507 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>- 악마 모습으로 NPC들과 대화할 수 없습니다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>40 40 40 40 10 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>가-대화창</string>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>105. 인어치유사</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 23 0 0 96 0 0 0 0 164800148 64 2147483647 0 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>험난한 숲의 여정을 시작하셨나</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>보군요..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11210</code>
+          <indent>1</indent>
+          <string />
+          <parameters>117 10001 1 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10490</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>당신의 상처입은 몸을 말끔히 회복시켜</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>드렸습니다. 뭔가 궁금한 점 이라도</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>있으신가요?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>1</indent>
+          <string>카파 숲 독의 정체에 대해.., 청해의 고장, 취소</string>
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>카파 숲 독의 정체에 대해..</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>카파마을에 퍼진 이 강력한</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>독은 인공적으로 만들어졌기</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>때문에,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>자연독만을 해제할 수 있는</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>디베노모, 디베노뭄, 리베라토로는</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>절대 해제가 불가능 합니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그 독을 막을 방법은 있지만</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>현재 재료가 부족하여 해독제도,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>장비도 만들 수 없는 상황이랍니다..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>청해의 고장</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>저희 마을의 수장 \c[4]'퀸머메이드'\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>님을 한번 찾아가 보세요.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>이 사태를 함께 해결해 줄 강인한</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>용사를 찾고 계십니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>취소</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>1</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+      </event_commands>
+    </EventPage>
+    <EventPage id="0003">
+      <condition>
+        <EventPageCondition>
+          <flags>
+            <EventPageCondition_Flags>
+              <switch_a>T</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <item>F</item>
+              <actor>F</actor>
+              <timer>F</timer>
+              <timer2>F</timer2>
+            </EventPageCondition_Flags>
+          </flags>
+          <switch_a_id>2238</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <item_id>1</item_id>
+          <actor_id>1</actor_id>
+          <timer_sec>0</timer_sec>
+          <timer2_sec>0</timer2_sec>
+          <compare_operator>1</compare_operator>
+        </EventPageCondition>
+      </condition>
+      <character_name>어둠의전설 NPC16</character_name>
+      <character_index>7</character_index>
+      <character_direction>2</character_direction>
+      <character_pattern>1</character_pattern>
+      <translucent>F</translucent>
+      <move_type>0</move_type>
+      <move_frequency>3</move_frequency>
+      <trigger>0</trigger>
+      <layer>1</layer>
+      <overlap_forbidden>F</overlap_forbidden>
+      <animation_type>1</animation_type>
+      <move_speed>3</move_speed>
+      <move_route>
+        <MoveRoute>
+          <move_commands />
+          <repeat>T</repeat>
+          <skippable>F</skippable>
+        </MoveRoute>
+      </move_route>
+      <event_commands>
+        <EventCommand>
+          <code>12010</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 2507 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>- 악마 모습으로 NPC들과 대화할 수 없습니다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>40 40 40 40 10 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>가-대화창</string>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>105. 인어치유사</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 23 0 0 96 0 0 0 0 164800148 64 2147483647 0 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>험난한 숲의 여정을 시작하셨나</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>보군요..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11210</code>
+          <indent>1</indent>
+          <string />
+          <parameters>117 10001 1 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10490</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>당신의 상처입은 몸을 말끔히 회복시켜</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>드렸습니다. 뭔가 궁금한 점 이라도</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>있으신가요?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>1</indent>
+          <string>카파 숲 독의 정체에 대해.., 취소</string>
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>카파 숲 독의 정체에 대해..</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>카파마을에 퍼진 이 강력한</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>독은 인공적으로 만들어졌기</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>때문에,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>자연독만을 해제할 수 있는</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>디베노모, 디베노뭄, 리베라토로는</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>절대 해제가 불가능 합니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그 독을 막을 방법은 있지만</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>현재 재료가 부족하여 해독제도,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>장비도 만들 수 없는 상황이랍니다..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>취소</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>1</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+      </event_commands>
+    </EventPage>
+    <EventPage id="0004">
+      <condition>
+        <EventPageCondition>
+          <flags>
+            <EventPageCondition_Flags>
+              <switch_a>T</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <item>F</item>
+              <actor>F</actor>
+              <timer>F</timer>
+              <timer2>F</timer2>
+            </EventPageCondition_Flags>
+          </flags>
+          <switch_a_id>2247</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <item_id>1</item_id>
+          <actor_id>1</actor_id>
+          <timer_sec>0</timer_sec>
+          <timer2_sec>0</timer2_sec>
+          <compare_operator>1</compare_operator>
+        </EventPageCondition>
+      </condition>
+      <character_name>어둠의전설 NPC16</character_name>
+      <character_index>7</character_index>
+      <character_direction>2</character_direction>
+      <character_pattern>1</character_pattern>
+      <translucent>F</translucent>
+      <move_type>0</move_type>
+      <move_frequency>3</move_frequency>
+      <trigger>0</trigger>
+      <layer>1</layer>
+      <overlap_forbidden>F</overlap_forbidden>
+      <animation_type>1</animation_type>
+      <move_speed>3</move_speed>
+      <move_route>
+        <MoveRoute>
+          <move_commands />
+          <repeat>T</repeat>
+          <skippable>F</skippable>
+        </MoveRoute>
+      </move_route>
+      <event_commands>
+        <EventCommand>
+          <code>12010</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 2507 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>- 악마 모습으로 NPC들과 대화할 수 없습니다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>40 40 40 40 10 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>가-대화창</string>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>105. 인어치유사</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 23 0 0 96 0 0 0 0 164800148 64 2147483647 0 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>뭔가 마을에 다가오고</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>있어요..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>1</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+      </event_commands>
+    </EventPage>
+    <EventPage id="0005">
+      <condition>
+        <EventPageCondition>
+          <flags>
+            <EventPageCondition_Flags>
+              <switch_a>T</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <item>F</item>
+              <actor>F</actor>
+              <timer>F</timer>
+              <timer2>F</timer2>
+            </EventPageCondition_Flags>
+          </flags>
+          <switch_a_id>2254</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <item_id>1</item_id>
+          <actor_id>1</actor_id>
+          <timer_sec>0</timer_sec>
+          <timer2_sec>0</timer2_sec>
+          <compare_operator>1</compare_operator>
+        </EventPageCondition>
+      </condition>
+      <character_name>어둠의전설 NPC16</character_name>
+      <character_index>7</character_index>
+      <character_direction>2</character_direction>
+      <character_pattern>1</character_pattern>
+      <translucent>F</translucent>
+      <move_type>0</move_type>
+      <move_frequency>3</move_frequency>
+      <trigger>0</trigger>
+      <layer>1</layer>
+      <overlap_forbidden>F</overlap_forbidden>
+      <animation_type>1</animation_type>
+      <move_speed>3</move_speed>
+      <move_route>
+        <MoveRoute>
+          <move_commands />
+          <repeat>T</repeat>
+          <skippable>F</skippable>
+        </MoveRoute>
+      </move_route>
+      <event_commands>
+        <EventCommand>
+          <code>12010</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 2507 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>- 악마 모습으로 NPC들과 대화할 수 없습니다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>40 40 40 40 10 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>가-대화창</string>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>105. 인어치유사</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 23 0 0 96 0 0 0 0 164800148 64 2147483647 0 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>험난한 숲의 여정을 시작하셨나</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>보군요..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11210</code>
+          <indent>1</indent>
+          <string />
+          <parameters>117 10001 1 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10490</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>당신의 상처입은 몸을 말끔히 회복시켜</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>드렸습니다. 뭔가 궁금한 점 이라도</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>있으신가요?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>1</indent>
+          <string>카파 숲 독의 정체에 대해.., 취소</string>
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>카파 숲 독의 정체에 대해..</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>카파마을에 퍼진 이 강력한</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>독은 인공적으로 만들어졌기</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>때문에,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>자연독만을 해제할 수 있는</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>디베노모, 디베노뭄, 리베라토로는</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>절대 해제가 불가능 합니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그 독을 막을 방법은 몬스터들을</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>처치하여 얻은 독의 잔해를</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][인어치유사]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>마을 남쪽 약초재배지에 들고가면</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>전용 해독약초를 만들 수 있다고</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>합니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>취소</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>1</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+      </event_commands>
+    </EventPage>
+  </pages>
+</Event>
+   

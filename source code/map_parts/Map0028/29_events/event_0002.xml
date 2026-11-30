@@ -1,0 +1,1189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Event id="0002">
+  <name>기술교육관[npc]</name>
+  <x>2</x>
+  <y>12</y>
+  <pages>
+    <EventPage id="0001">
+      <condition>
+        <EventPageCondition>
+          <flags>
+            <EventPageCondition_Flags>
+              <switch_a>F</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <item>F</item>
+              <actor>F</actor>
+              <timer>F</timer>
+              <timer2>F</timer2>
+            </EventPageCondition_Flags>
+          </flags>
+          <switch_a_id>1</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <item_id>1</item_id>
+          <actor_id>1</actor_id>
+          <timer_sec>0</timer_sec>
+          <timer2_sec>0</timer2_sec>
+          <compare_operator>1</compare_operator>
+        </EventPageCondition>
+      </condition>
+      <character_name>어둠의전설 NPC5</character_name>
+      <character_index>4</character_index>
+      <character_direction>2</character_direction>
+      <character_pattern>1</character_pattern>
+      <translucent>F</translucent>
+      <move_type>0</move_type>
+      <move_frequency>3</move_frequency>
+      <trigger>0</trigger>
+      <layer>1</layer>
+      <overlap_forbidden>F</overlap_forbidden>
+      <animation_type>0</animation_type>
+      <move_speed>3</move_speed>
+      <move_route>
+        <MoveRoute>
+          <move_commands />
+          <repeat>T</repeat>
+          <skippable>F</skippable>
+        </MoveRoute>
+      </move_route>
+      <event_commands>
+        <EventCommand>
+          <code>12010</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 2507 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>- 악마의 모습으론 NPC들과 대화를 할 수 없습니다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>40 40 40 40 10 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>가-대화창</string>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>32. 특수기술사범</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 4072 0 0 0 0 0 0 0 0 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>나는 \c[4]'기술'\c[0]교육관이라네. 기술에 대해</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>기본적인 지식에 대해 알려주려 하지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>1</indent>
+          <string />
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>기술(스킬)이 무엇이죠?</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>기술(스킬)이란 격수 직업군(전사, 도적, 무도가)</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>이 주로 사용하는 특수 능력이지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>기술이란 총 2가지 분류로 나뉜다네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>적절한 마나를 소비하여 적의 행동에 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>제약을 걸거나 상태 이상을 시전, 또는 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>기본적인 데미지를 입히는 \c[4]'일반기술'\c[0]. </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그리고 너의 체력에 비례해 대량의 마나를</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>소비하여 적에게 강력한 상해를 입히는 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>\c[4]'체력기반'\c[0]의 필살기 기술이 있지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>일반기술은 1~4써클때 피에트 마을의</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>여러 \c[4]'전투기술사범'\c[0]이나 \c[4]'특수기술사범'\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>들을 통해 습득할 수 있고,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>필살기 기술은 5써클(Lv 99)때 전사와 도적이</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>라면 특수한 퀘스트를 완료한 뒤에 터득할 수 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>있고, 무도가는 금전을 지급하고 터득할 수 있지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>전사의 최강 기술 \c[4]'크래셔'\c[0] 역시 특수한</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>퀘스트를 완료한 뒤 피에트 기술사범에게</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>금전을 지급하고 배울 수 있으니 참고하게.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>일반기술에 대해 알려주세요.</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>일반 기술은 소량의 마나를 소비하여 적에게</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>데미지를 입히거나, 또는 적에게 상태이상을</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>유발하여 움직임의 제약을 거는 분류로 나뉘지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>데미지는 체력기반의 기술보단 약하지만, Lv이 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>올라갈수록 더욱 강력한 스킬을 터득할 경우 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그에 버금가는 위력을 발휘하는 기술도 많다네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>상태이상 기술 역시 적의 움직임을 봉쇄하는 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>'마비', 적이 일정 턴 동안 기본공격만 하게 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>만드는 '혼란' 기술이 대표적이지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>체력기반의 기술에 대해 알려주세요.</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>체력기반 기술이란 너의 체력에 비례하여</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>데미지가 상승되는 필살기 스킬을 일컫는다네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그 위력 또한 정말 강력하지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>다만 대량의 마나를 소비하기 때문에 한번</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>사용하고 나면 그룹원 중 누군가 마나를 채워</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>주지 않는 한 위험에 처할 수 있지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>따라서 적을 일격에 쓰러뜨릴 상황이거나,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>너의 마나를 회복 시켜 줄 성직자 직업군이</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>있을때만 사용하는 것을 추천한다네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>더 이상 궁금한 것이 없습니다.</string>
+          <parameters>3</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>수업을 듣느라 고생 많았네. 이제 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>이 건물 밖으로 나가서 마지막 관문인 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>\c[4]'시험장'\c[0]을 들리면 된다네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>\c[4]'시험장'\c[0]은 이 건물 바로 아래에 위치</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>하고 있으니 참고하게나.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>2</indent>
+          <string>10효과선택</string>
+          <parameters>90 100 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 2778 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>1</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+      </event_commands>
+    </EventPage>
+    <EventPage id="0002">
+      <condition>
+        <EventPageCondition>
+          <flags>
+            <EventPageCondition_Flags>
+              <switch_a>T</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <item>F</item>
+              <actor>F</actor>
+              <timer>F</timer>
+              <timer2>F</timer2>
+            </EventPageCondition_Flags>
+          </flags>
+          <switch_a_id>2778</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <item_id>1</item_id>
+          <actor_id>1</actor_id>
+          <timer_sec>0</timer_sec>
+          <timer2_sec>0</timer2_sec>
+          <compare_operator>1</compare_operator>
+        </EventPageCondition>
+      </condition>
+      <character_name>어둠의전설 NPC5</character_name>
+      <character_index>4</character_index>
+      <character_direction>2</character_direction>
+      <character_pattern>1</character_pattern>
+      <translucent>F</translucent>
+      <move_type>0</move_type>
+      <move_frequency>3</move_frequency>
+      <trigger>0</trigger>
+      <layer>1</layer>
+      <overlap_forbidden>F</overlap_forbidden>
+      <animation_type>0</animation_type>
+      <move_speed>3</move_speed>
+      <move_route>
+        <MoveRoute>
+          <move_commands />
+          <repeat>T</repeat>
+          <skippable>F</skippable>
+        </MoveRoute>
+      </move_route>
+      <event_commands>
+        <EventCommand>
+          <code>12010</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 2507 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>- 악마의 모습으론 NPC들과 대화를 할 수 없습니다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>40 40 40 40 10 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>가-대화창</string>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>32. 특수기술사범</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 4072 0 0 0 0 0 0 0 0 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][기술교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>나는 \c[4]'기술'\c[0]교육관이라네. 기술에 대해</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>기본적인 지식에 대해 알려주려 하지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>1</indent>
+          <string />
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>기술(스킬)이 무엇이죠?</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>기술(스킬)이란 격수 직업군(전사, 도적, 무도가)</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>이 주로 사용하는 특수 능력이지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>기술이란 총 2가지 분류로 나뉜다네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>적절한 마나를 소비하여 적의 행동에 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>제약을 걸거나 상태 이상을 시전, 또는 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>기본적인 데미지를 입히는 \c[4]'일반기술'\c[0]. </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그리고 너의 체력에 비례해 대량의 마나를</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>소비하여 적에게 강력한 상해를 입히는 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>\c[4]'체력기반'\c[0]의 필살기 기술이 있지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>일반기술은 1~4써클때 피에트 마을의</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>여러 \c[4]'전투기술사범'\c[0]이나 \c[4]'특수기술사범'\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>들을 통해 습득할 수 있고,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>필살기 기술은 5써클(Lv 99)때 전사와 도적이</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>라면 특수한 퀘스트를 완료한 뒤에 터득할 수 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>있고, 무도가는 금전을 지급하고 터득할 수 있지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>전사의 최강 기술 \c[4]'크래셔'\c[0] 역시 특수한</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>퀘스트를 완료한 뒤 피에트 기술사범에게</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>금전을 지급하고 배울 수 있으니 참고하게.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>일반기술에 대해 알려주세요.</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>일반 기술은 소량의 마나를 소비하여 적에게</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>데미지를 입히거나, 또는 적에게 상태이상을</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>유발하여 움직임의 제약을 거는 분류로 나뉘지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>데미지는 체력기반의 기술보단 약하지만, Lv이 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>올라갈수록 더욱 강력한 스킬을 터득할 경우 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그에 버금가는 위력을 발휘하는 기술도 많다네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>상태이상 기술 역시 적의 움직임을 봉쇄하는 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>'마비', 적이 일정 턴 동안 기본공격만 하게 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>만드는 '혼란' 기술이 대표적이지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>체력기반의 기술에 대해 알려주세요.</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>체력기반 기술이란 너의 체력에 비례하여</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>데미지가 상승되는 필살기 스킬을 일컫는다네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그 위력 또한 정말 강력하지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>다만 대량의 마나를 소비하기 때문에 한번</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>사용하고 나면 그룹원 중 누군가 마나를 채워</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>주지 않는 한 위험에 처할 수 있지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>따라서 적을 일격에 쓰러뜨릴 상황이거나,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>너의 마나를 회복 시켜 줄 성직자 직업군이</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>있을때만 사용하는 것을 추천한다네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>더 이상 궁금한 것이 없습니다.</string>
+          <parameters>3</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>이 건물 밖으로 나가서 마지막 관문인 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>\c[4]'시험장'\c[0]을 들리면 된다네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][마법교육관]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>\c[4]'시험장'\c[0]은 이 건물 바로 아래에 위치</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>하고 있으니 참고하게나.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>1</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+      </event_commands>
+    </EventPage>
+  </pages>
+</Event>
+   
