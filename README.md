@@ -39,7 +39,7 @@ RPG Maker 2003(CP949)의 핵심 데이터 파일(`.ldb`, `.lmt`, `.lmu`)과 게�
 3. **수동 PR 검토 및 병합:**
    * 실수나 잘못된 파일 반영을 막기 위해 `main` 브랜치 병합은 **수동 검토 후 `Merge pull request`**로 진행합니다.
 4. **최신 릴리스(`latest`) 갱신 및 다운로드:**
-   * `main` 병합이 완료되면 `Releases`의 `latest` 릴리스가 자동으로 갱신됩니다.
+   * `main` 병합이 완료되면 `Releases`의 `latest` 릴리스가 자동으로 갱신됩니다.(릴리스 생성 시간 4~8분 소요)
    * `RPG_RT.ldb`, `RPG_RT.lmt` 및 재조립된 **원본 `.lmu` 파일**이 릴리스에 포함됩니다.
    * `game data/` 폴더를 압축한 **`Legend of Darkness.zip`** 파일이 함께 올라가며, 이 압축파일 안에도 `RPG_RT.ldb`, `RPG_RT.lmt` 및 **원본 `.lmu` 파일**이 포함됩니다.
 5. **실패 및 충돌 알림:**
