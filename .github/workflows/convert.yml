@@ -23,11 +23,19 @@ on:
       - '**.GIF'
       - '**.webp'
       - '**.WEBP'
-      - 'image/**'
+      - '**.wav'
+      - '**.WAV'
+      - '**.mp3'
+      - '**.MP3'
+      - '**.ogg'
+      - '**.OGG'
+      - '**.mid'
+      - '**.MID'
+      - 'game data/**'
       - 'upload/**'
-      - 'data/db_parts/**'
-      - 'data/lmt_parts/**'
-      - 'data/map_parts/**'
+      - 'source code/db_parts/**'
+      - 'source code/lmt_parts/**'
+      - 'source code/map_parts/**'
   issues:
     types: [opened, closed]
 
@@ -107,24 +115,23 @@ jobs:
       - name: Clean liblcf source
         run: rm -rf liblcf_src
 
-      - name: Convert, Split & Rebuild All (ZIP/LDB/LMT/LMU/IMG)
+      - name: Convert, Split & Rebuild All (ZIP/LDB/LMT/LMU/GAME_DATA)
         run: |
           python3 - << 'EOF'
           import os, glob, shutil, subprocess, zipfile
           import xml.etree.ElementTree as ET
 
           os.makedirs("release_out", exist_ok=True)
-          os.makedirs("release_maps", exist_ok=True)
-          os.makedirs("data", exist_ok=True)
-          os.makedirs("image", exist_ok=True)
+          os.makedirs("source code", exist_ok=True)
+          os.makedirs("game data", exist_ok=True)
           os.makedirs("upload", exist_ok=True)
-          os.makedirs("upload/image", exist_ok=True)
+          os.makedirs("upload/game data", exist_ok=True)
           os.makedirs("_unzip_tmp", exist_ok=True)
+          os.makedirs("_pkg_tmp", exist_ok=True)
           summary = []
           uploaded_any = False
           type_tags = []
 
-          IMG_EXTS = (".png", ".jpg", ".jpeg", ".bmp", ".gif", ".webp")
           DATA_EXTS = (".ldb", ".lmt", ".lmu")
 
           def save_xml(el, fp):
@@ -149,24 +156,25 @@ jobs:
                   moved.append(dst)
               return sorted(moved)
 
+          protected_prefixes = (
+              "source code/", "data/",
+              "game data/", "image/",
+              "upload/", "release_out/",
+              "_unzip_tmp/", "_pkg_tmp/",
+              ".git/", ".github/"
+          )
+          protected_exact = {"README.md", ".gitignore"}
+
           base_files = [
               p for p in glob.glob("**/*", recursive=True)
               if os.path.isfile(p)
-              and not p.startswith((
-                  "data/db_parts/", "data/lmt_parts/", "data/map_parts/",
-                  "db_parts/", "lmt_parts/", "map_parts/",
-                  "image/", "upload/", "release_out/", "release_maps/", "_unzip_tmp/", ".git/"
-              ))
-          ]
-
-          image_folder_files = [
-              p for p in glob.glob("image/**/*", recursive=True)
-              if os.path.isfile(p) and p.lower().endswith(IMG_EXTS)
+              and not p.startswith(protected_prefixes)
+              and p not in protected_exact
           ]
 
           zip_files = [p for p in base_files if p.lower().endswith(".zip")]
           extracted_data_targets = []
-          extracted_img_targets = []
+          extracted_gamedata_targets = []
           for zp in zip_files:
               uploaded_any = True
               try:
@@ -175,17 +183,19 @@ jobs:
                           if info.is_dir():
                               continue
                           fname = os.path.basename(info.filename)
+                          if not fname:
+                              continue
                           low = fname.lower()
                           if low.endswith(DATA_EXTS):
                               out_path = os.path.join("_unzip_tmp", fname)
                               with zf.open(info) as src_f, open(out_path, "wb") as dst_f:
                                   shutil.copyfileobj(src_f, dst_f)
                               extracted_data_targets.append(out_path)
-                          elif low.endswith(IMG_EXTS):
+                          else:
                               out_path = os.path.join("_unzip_tmp", fname)
                               with zf.open(info) as src_f, open(out_path, "wb") as dst_f:
                                   shutil.copyfileobj(src_f, dst_f)
-                              extracted_img_targets.append(out_path)
+                              extracted_gamedata_targets.append(out_path)
               except zipfile.BadZipFile:
                   summary.append(f"* 주의: 손상된 ZIP 파일 건너뜀 ({os.path.basename(zp)})")
               if os.path.exists(zp):
@@ -196,13 +206,13 @@ jobs:
               if not p.lower().endswith(".zip") and p.lower().endswith(DATA_EXTS)
           ] + extracted_data_targets
 
-          raw_img_candidates = [
+          raw_gamedata_candidates = [
               p for p in base_files
-              if not p.lower().endswith(".zip") and p.lower().endswith(IMG_EXTS)
-          ] + extracted_img_targets
+              if not p.lower().endswith(".zip") and not p.lower().endswith(DATA_EXTS)
+          ] + extracted_gamedata_targets
 
           isolated_data_files = move_into_upload(raw_data_candidates)
-          isolated_img_files = move_into_upload(raw_img_candidates, "image")
+          isolated_gamedata_files = move_into_upload(raw_gamedata_candidates, "game data")
           shutil.rmtree("_unzip_tmp", ignore_errors=True)
 
           ldb_files = [p for p in isolated_data_files if p.lower().endswith(".ldb")]
@@ -219,15 +229,15 @@ jobs:
               root = ET.fromstring(open(edb, "r", encoding="utf-8").read())
               cont = root.find("Database") if root.find("Database") is not None else root
 
-              shutil.rmtree("data/db_parts", ignore_errors=True)
-              os.makedirs("data/db_parts", exist_ok=True)
+              shutil.rmtree("source code/db_parts", ignore_errors=True)
+              os.makedirs("source code/db_parts", exist_ok=True)
               order, CHUNK = [], 50
               for idx, ch in enumerate(cont):
                   fld = f"{idx:02d}_{ch.tag}"
                   items = list(ch)
                   if not (items and all("id" in e.attrib for e in items)) or len(items) <= CHUNK:
                       rel = f"{fld}/{ch.tag}.xml"
-                      order.append(rel); save_xml(ch, os.path.join("data/db_parts", rel))
+                      order.append(rel); save_xml(ch, os.path.join("source code/db_parts", rel))
                   else:
                       buckets = {}
                       for e in items:
@@ -237,8 +247,8 @@ jobs:
                           c_el = ET.Element(ch.tag, ch.attrib)
                           for e in buckets[b]: c_el.append(e)
                           rel = f"{fld}/{ch.tag}_{b*CHUNK+1:04d}_{(b+1)*CHUNK:04d}.xml"
-                          order.append(rel); save_xml(c_el, os.path.join("data/db_parts", rel))
-              open("data/db_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
+                          order.append(rel); save_xml(c_el, os.path.join("source code/db_parts", rel))
+              open("source code/db_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
               summary.append(f"* LDB 갱신 ({os.path.basename(target)})")
               if len(ldb_files) > 1:
                   summary.append(f"* 안내: LDB {len(ldb_files)}개 중 첫 번째({os.path.basename(target)})만 반영됨")
@@ -255,13 +265,13 @@ jobs:
               root = ET.fromstring(open(emt, "r", encoding="utf-8").read())
               cont = root.find("TreeMap") if root.find("TreeMap") is not None else root
 
-              shutil.rmtree("data/lmt_parts", ignore_errors=True)
-              os.makedirs("data/lmt_parts", exist_ok=True)
+              shutil.rmtree("source code/lmt_parts", ignore_errors=True)
+              os.makedirs("source code/lmt_parts", exist_ok=True)
               order = []
               for idx, ch in enumerate(cont):
                   rel = f"{idx:02d}_{ch.tag}.xml"
-                  order.append(rel); save_xml(ch, os.path.join("data/lmt_parts", rel))
-              open("data/lmt_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
+                  order.append(rel); save_xml(ch, os.path.join("source code/lmt_parts", rel))
+              open("source code/lmt_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
               summary.append(f"* LMT 맵 트리 갱신 ({os.path.basename(target)})")
               if len(lmt_files) > 1:
                   summary.append(f"* 안내: LMT {len(lmt_files)}개 중 첫 번째({os.path.basename(target)})만 반영됨")
@@ -280,7 +290,7 @@ jobs:
               root = ET.fromstring(open(emu, "r", encoding="utf-8").read())
               cont = root.find("Map") if root.find("Map") is not None else root
 
-              m_dir = os.path.join("data/map_parts", map_key)
+              m_dir = os.path.join("source code/map_parts", map_key)
               shutil.rmtree(m_dir, ignore_errors=True)
               os.makedirs(m_dir, exist_ok=True)
               order = []
@@ -300,15 +310,15 @@ jobs:
           if lmu_files:
               summary.append(f"* 맵 수정/추가: {len(lmu_files)}개 파일 처리됨")
 
-          if isolated_img_files:
+          if isolated_gamedata_files:
               uploaded_any = True
-              if "IMG" not in type_tags:
-                  type_tags.append("IMG")
-              for img_src in isolated_img_files:
-                  if os.path.exists(img_src):
-                      dst_img = os.path.join("image", os.path.basename(img_src))
-                      shutil.move(img_src, dst_img)
-              summary.append(f"* 이미지 추가/갱신: {len(isolated_img_files)}개 파일 (image/)")
+              if "GAMEDATA" not in type_tags:
+                  type_tags.append("GAMEDATA")
+              for gd_src in isolated_gamedata_files:
+                  if os.path.exists(gd_src):
+                      dst_gd = os.path.join("game data", os.path.basename(gd_src))
+                      shutil.move(gd_src, dst_gd)
+              summary.append(f"* 게임 데이터 추가/갱신: {len(isolated_gamedata_files)}개 파일 (game data/)")
 
           if uploaded_any:
               raw_msg = subprocess.run(["git", "log", "-1", "--pretty=%B"], capture_output=True, text=True, encoding="utf-8").stdout.strip()
@@ -325,11 +335,11 @@ jobs:
           else:
               open("commit_msg.txt", "w", encoding="utf-8").write("Rebuild binary files from merged XML")
 
-          if os.path.exists("data/db_parts/manifest.txt"):
-              order = [l.strip() for l in open("data/db_parts/manifest.txt", encoding="utf-8") if l.strip()]
+          if os.path.exists("source code/db_parts/manifest.txt"):
+              order = [l.strip() for l in open("source code/db_parts/manifest.txt", encoding="utf-8") if l.strip()]
               n_root = ET.Element("LDB"); db_node = ET.SubElement(n_root, "Database"); merged = {}
               for rel in order:
-                  fp = os.path.join("data/db_parts", rel)
+                  fp = os.path.join("source code/db_parts", rel)
                   if os.path.exists(fp):
                       pr = ET.parse(fp).getroot()
                       if os.path.basename(rel) != f"{pr.tag}.xml":
@@ -342,22 +352,20 @@ jobs:
               subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.edb"], cwd="release_out", check=True)
               os.remove("release_out/RPG_RT.edb")
 
-          if os.path.exists("data/lmt_parts/manifest.txt"):
-              order = [l.strip() for l in open("data/lmt_parts/manifest.txt", encoding="utf-8") if l.strip()]
+          if os.path.exists("source code/lmt_parts/manifest.txt"):
+              order = [l.strip() for l in open("source code/lmt_parts/manifest.txt", encoding="utf-8") if l.strip()]
               n_root = ET.Element("LMT"); tm_node = ET.SubElement(n_root, "TreeMap")
               for rel in order:
-                  fp = os.path.join("data/lmt_parts", rel)
+                  fp = os.path.join("source code/lmt_parts", rel)
                   if os.path.exists(fp): tm_node.append(ET.parse(fp).getroot())
               ET.indent(n_root, space="  ")
               open("release_out/RPG_RT.emt", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
               subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.emt"], cwd="release_out", check=True)
               os.remove("release_out/RPG_RT.emt")
 
-          has_maps = False
-          for m_dir in sorted(glob.glob("data/map_parts/*")):
+          for m_dir in sorted(glob.glob("source code/map_parts/*")):
               mf = os.path.join(m_dir, "manifest.txt")
               if os.path.exists(mf):
-                  has_maps = True
                   map_key = os.path.basename(m_dir)
                   order = [l.strip() for l in open(mf, encoding="utf-8") if l.strip()]
                   n_root = ET.Element("LMU"); map_node = ET.SubElement(n_root, "Map"); ev_parent = None
@@ -371,16 +379,28 @@ jobs:
                           else: map_node.append(pr)
                   ET.indent(n_root, space="  ")
                   emu_name = f"{map_key}.emu"
-                  open(os.path.join("release_maps", emu_name), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
-                  subprocess.run(["lcf2xml", "--encoding", "949", emu_name], cwd="release_maps", check=True)
-                  os.remove(os.path.join("release_maps", emu_name))
+                  open(os.path.join("release_out", emu_name), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
+                  subprocess.run(["lcf2xml", "--encoding", "949", emu_name], cwd="release_out", check=True)
+                  os.remove(os.path.join("release_out", emu_name))
 
-          if has_maps:
-              shutil.make_archive("release_out/maps", "zip", "release_maps")
+          # game data 폴더를 압축하되, ldb/lmt/lmu 원본 파일도 함께 포함(lmu는 압축 형태가 아닌 원본 파일로 수록)
+          for p in glob.glob("game data/**/*", recursive=True):
+              if os.path.isfile(p):
+                  rel_p = os.path.relpath(p, "game data")
+                  dst_p = os.path.join("_pkg_tmp", rel_p)
+                  os.makedirs(os.path.dirname(dst_p), exist_ok=True)
+                  shutil.copy2(p, dst_p)
 
-          final_imgs = [p for p in glob.glob("image/**/*", recursive=True) if os.path.isfile(p)]
-          if final_imgs:
-              shutil.make_archive("release_out/images", "zip", "image")
+          for bin_name in ("RPG_RT.ldb", "RPG_RT.lmt"):
+              bin_src = os.path.join("release_out", bin_name)
+              if os.path.exists(bin_src):
+                  shutil.copy2(bin_src, os.path.join("_pkg_tmp", bin_name))
+
+          for lmu_src in sorted(glob.glob("release_out/*.lmu")):
+              shutil.copy2(lmu_src, os.path.join("_pkg_tmp", os.path.basename(lmu_src)))
+
+          if any(os.path.isfile(p) for p in glob.glob("_pkg_tmp/**/*", recursive=True)):
+              shutil.make_archive("release_out/Legend of Darkness", "zip", "_pkg_tmp")
           EOF
 
       - name: Commit, Auto PR & Release All
@@ -418,7 +438,7 @@ jobs:
               BR_PREFIX=$(cat branch_prefix.txt)
               rm -f branch_prefix.txt
             fi
-            git add upload image data/db_parts data/lmt_parts data/map_parts 2>/dev/null || true
+            git add upload "game data" "source code" 2>/dev/null || true
             git add -u
             if ! git diff --quiet || ! git diff --staged --quiet; then
               if [ "$BR" = "main" ]; then
@@ -446,7 +466,17 @@ jobs:
             fi
           elif [ "$BR" = "main" ] && [ -n "$(ls -A release_out 2>/dev/null)" ]; then
             gh release delete latest --yes || true
-            gh release create latest release_out/* --title "Latest RPG Maker Data" --notes "PR 병합이 완료된 최신 데이터입니다. (RPG_RT.ldb, RPG_RT.lmt 개별 파일 및 maps.zip, images.zip 압축파일)"
+            gh release create latest --title "Latest RPG Maker Data" --notes "PR 병합이 완료된 최신 데이터입니다. (RPG_RT.ldb, RPG_RT.lmt, 원본 .lmu 파일 및 Legend of Darkness.zip 압축파일)"
+            for asset in release_out/*; do
+              [ -f "$asset" ] || continue
+              for attempt in 1 2 3; do
+                if gh release upload latest "$asset" --clobber; then
+                  break
+                fi
+                sleep 3
+              done
+              sleep 0.4
+            done
             MSG_REL="[RPG Maker] 메인(main) 병합 완료! 최신 릴리스(latest) 파일이 갱신되었습니다.
           - 다운로드: $REPO_URL/releases/tag/latest"
             send_discord "$MSG_REL"
@@ -464,8 +494,8 @@ jobs:
       - name: Clean upload folder on failure or completion
         if: always()
         run: |
-          rm -rf upload release_maps _unzip_tmp
-          mkdir -p upload upload/image
+          rm -rf upload _unzip_tmp _pkg_tmp
+          mkdir -p upload "upload/game data"
 
       - name: Notify Discord on Failure
         if: failure()
