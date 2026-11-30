@@ -11,26 +11,26 @@ on:
       - '**.LMU'
       - '**.zip'
       - '**.ZIP'
-      - '**.z001'
-      - '**.z002'
-      - '**.z003'
-      - '**.z004'
-      - '**.z005'
-      - '**.z006'
-      - '**.z007'
-      - '**.z008'
-      - '**.z009'
-      - '**.z010'
-      - '**.z011'
-      - '**.z012'
-      - '**.z013'
-      - '**.z014'
-      - '**.z015'
-      - '**.z016'
-      - '**.z017'
-      - '**.z018'
-      - '**.z019'
-      - '**.z020'
+      - '**.z01'
+      - '**.z02'
+      - '**.z03'
+      - '**.z04'
+      - '**.z05'
+      - '**.z06'
+      - '**.z07'
+      - '**.z08'
+      - '**.z09'
+      - '**.z10'
+      - '**.z11'
+      - '**.z12'
+      - '**.z13'
+      - '**.z14'
+      - '**.z15'
+      - '**.z16'
+      - '**.z17'
+      - '**.z18'
+      - '**.z19'
+      - '**.z20'
       - 'game data/**'
       - 'upload/**'
       - 'source code/db_parts/**'
@@ -115,7 +115,7 @@ jobs:
       - name: Clean liblcf source
         run: rm -rf liblcf_src
 
-      - name: Convert, Split & Rebuild All (Z00N-ZIP/LDB/LMT/LMU/GAME_DATA)
+      - name: Convert, Split & Rebuild All (Z0N-ZIP/LDB/LMT/LMU/GAME_DATA)
         run: |
           python3 - << 'EOF'
           import os, glob, re, shutil, subprocess, zipfile
@@ -174,19 +174,19 @@ jobs:
               and p.replace("\\", "/") not in protected_exact
           ]
 
-          # game data/에 .zip 또는 .z00n 분할 파일이 있으면 PR 자동 생성 생략
+          # game data/에 .zip 또는 .z0n 분할 파일이 있으면 PR 자동 생성 생략
           has_gamedata_archive = any(
               p.startswith("game data/") and (
                   p.lower().endswith(".zip")
-                  or re.search(r"\.z\d{2,}$", p, re.IGNORECASE)
+                  or re.search(r"\.z\d+$", p, re.IGNORECASE)
               )
               for p in base_files
           )
 
-          # .zip 메인 파일 + .z00n 분할 파일 병합
+          # .zip 메인 파일 + .z0n 분할 파일 병합
           z_parts_by_stem = {}
           for p in base_files:
-              m_z = re.match(r"^(.*?)\.z(\d{2,})$", p, re.IGNORECASE)
+              m_z = re.match(r"^(.*?)\.z(\d+)$", p, re.IGNORECASE)
               if m_z:
                   stem = m_z.group(1)
                   z_parts_by_stem.setdefault(stem, []).append((int(m_z.group(2)), p))
@@ -264,7 +264,7 @@ jobs:
               p for p in base_files
               if os.path.exists(p)
               and not p.lower().endswith(".zip")
-              and not re.search(r"\.z\d{2,}$", p, re.IGNORECASE)
+              and not re.search(r"\.z\d+$", p, re.IGNORECASE)
               and p.lower().endswith(DATA_EXTS)
           ] + extracted_data_targets
 
@@ -272,7 +272,7 @@ jobs:
               p for p in base_files
               if os.path.exists(p)
               and not p.lower().endswith(".zip")
-              and not re.search(r"\.z\d{2,}$", p, re.IGNORECASE)
+              and not re.search(r"\.z\d+$", p, re.IGNORECASE)
               and not p.lower().endswith(DATA_EXTS)
           ]
 
@@ -484,7 +484,7 @@ jobs:
               for p in glob.glob("game data/**", recursive=True):
                   if os.path.isfile(p):
                       rel_p = os.path.relpath(p, "game data").replace("\\", "/")
-                      if rel_p.lower().endswith(".zip") or re.search(r"\.z\d{2,}$", rel_p, re.IGNORECASE):
+                      if rel_p.lower().endswith(".zip") or re.search(r"\.z\d+$", rel_p, re.IGNORECASE):
                           continue
                       dst_p = os.path.join("_pkg_tmp", rel_p)
                       os.makedirs(os.path.dirname(dst_p), exist_ok=True)
@@ -505,7 +505,7 @@ jobs:
               for cp in gamedata_amr_paths:
                   if cp.startswith("game data/") and os.path.isfile(cp):
                       rel_p = os.path.relpath(cp, "game data").replace("\\", "/")
-                      if rel_p.lower().endswith(".zip") or re.search(r"\.z\d{2,}$", rel_p, re.IGNORECASE):
+                      if rel_p.lower().endswith(".zip") or re.search(r"\.z\d+$", rel_p, re.IGNORECASE):
                           continue
                       dst_p = os.path.join("_diff_pkg_tmp", rel_p)
                       os.makedirs(os.path.dirname(dst_p), exist_ok=True)
