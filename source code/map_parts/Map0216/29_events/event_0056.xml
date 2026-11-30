@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0056">
   <name>EV0056</name>
-  <x>38</x>
-  <y>364</y>
+  <x>51</x>
+  <y>149</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -29,18 +29,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>!A</character_name>
+      <character_name />
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
-      <translucent>T</translucent>
+      <translucent>F</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>1</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>1</animation_type>
-      <move_speed>1</move_speed>
+      <animation_type>0</animation_type>
+      <move_speed>3</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -53,13 +53,109 @@
           <code>10220</code>
           <indent>0</indent>
           <string />
-          <parameters>0 505 0 0 0 39</parameters>
+          <parameters>0 97 97 0 3 1 2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 97 0 1 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>그대를 승급신전으로 향하는 길로..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>신들에게 바칠 재료 2가지와 열쇠를 구하여</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>신들을 만나러 가라!</string>
+          <parameters />
         </EventCommand>
         <EventCommand>
           <code>10810</code>
+          <indent>1</indent>
+          <string />
+          <parameters>216 163 185 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
           <indent>0</indent>
           <string />
-          <parameters>216 360 154 0</parameters>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 97 0 2 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>이곳은 백길이다..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>처음으로 다시 돌아가라!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10810</code>
+          <indent>2</indent>
+          <string />
+          <parameters>211 31 19 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
         </EventCommand>
       </event_commands>
     </EventPage>

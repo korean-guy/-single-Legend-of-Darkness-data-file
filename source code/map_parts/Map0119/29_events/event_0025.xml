@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0025">
-  <name>던전</name>
-  <x>116</x>
-  <y>206</y>
+  <name>EV0025</name>
+  <x>64</x>
+  <y>155</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -36,7 +36,7 @@
       <translucent>F</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
-      <trigger>0</trigger>
+      <trigger>1</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
       <animation_type>0</animation_type>
@@ -48,7 +48,14 @@
           <skippable>F</skippable>
         </MoveRoute>
       </move_route>
-      <event_commands />
+      <event_commands>
+        <EventCommand>
+          <code>10810</code>
+          <indent>0</indent>
+          <string />
+          <parameters>119 52 138 0</parameters>
+        </EventCommand>
+      </event_commands>
     </EventPage>
   </pages>
 </Event>
