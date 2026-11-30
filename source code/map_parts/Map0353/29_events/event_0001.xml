@@ -1,0 +1,956 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Event id="0001">
+  <name>혼탑퀘보상NPC[npc]</name>
+  <x>10</x>
+  <y>10</y>
+  <pages>
+    <EventPage id="0001">
+      <condition>
+        <EventPageCondition>
+          <flags>
+            <EventPageCondition_Flags>
+              <switch_a>F</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <item>F</item>
+              <actor>F</actor>
+              <timer>F</timer>
+              <timer2>F</timer2>
+            </EventPageCondition_Flags>
+          </flags>
+          <switch_a_id>1</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <item_id>1</item_id>
+          <actor_id>1</actor_id>
+          <timer_sec>0</timer_sec>
+          <timer2_sec>0</timer2_sec>
+          <compare_operator>1</compare_operator>
+        </EventPageCondition>
+      </condition>
+      <character_name>어둠의전설 백작몬스터3</character_name>
+      <character_index>3</character_index>
+      <character_direction>0</character_direction>
+      <character_pattern>1</character_pattern>
+      <translucent>F</translucent>
+      <move_type>0</move_type>
+      <move_frequency>3</move_frequency>
+      <trigger>3</trigger>
+      <layer>1</layer>
+      <overlap_forbidden>F</overlap_forbidden>
+      <animation_type>1</animation_type>
+      <move_speed>3</move_speed>
+      <move_route>
+        <MoveRoute>
+          <move_commands />
+          <repeat>T</repeat>
+          <skippable>F</skippable>
+        </MoveRoute>
+      </move_route>
+      <event_commands>
+        <EventCommand>
+          <code>11030</code>
+          <indent>0</indent>
+          <string />
+          <parameters>40 40 40 40 10 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>가-대화창</string>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>203.별장지기</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 4863064 0 0 0 0 0 0 0 0 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>0</indent>
+          <string>\c[9][혼돈의탑보상NPC]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>수고하셨습니다. 보상을 드리겠습니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>보상은 랜덤이며, 낮은 확률로 혼돈의</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>갑주세트를 얻게 됩니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>0</indent>
+          <string>\c[9][혼돈의탑보상NPC]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>혼돈의갑주 세트를 얻기 위해 계속</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>도전해보는것도 좋겠죠?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 505 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10810</code>
+          <indent>0</indent>
+          <string />
+          <parameters>210 18 21 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 128 128 0 3 1 8</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 128 0 1 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>- '경험치북(중대형) 20개'를 얻다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 0 2107 0 20</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 128 0 2 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>- '경험치북(중대형) 20개'를 얻다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 0 2107 0 20</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>2</indent>
+          <string />
+          <parameters>1 128 0 3 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>3</indent>
+          <string>- '경험치북(중대형) 20개'를 얻다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 0 2107 0 20</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>3</indent>
+          <string />
+          <parameters>1 128 0 4 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>4</indent>
+          <string>- '경험치북(중대형) 20개'를 얻다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>4</indent>
+          <string />
+          <parameters>0 0 2107 0 20</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 128 0 5 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>- '경험치북(중대형) 20개'를 얻다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>5</indent>
+          <string />
+          <parameters>0 0 2107 0 20</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>5</indent>
+          <string />
+          <parameters>1 128 0 6 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>6</indent>
+          <string />
+          <parameters>4 100 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>7</indent>
+          <string>1_전투승리</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string>- '혼돈의갑주(전사)' '혼돈의투구(전사)'를</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>얻으셨습니다. 혼돈의탑 정복을 축하드립니다! -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>7</indent>
+          <string />
+          <parameters>0 0 2350 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>7</indent>
+          <string />
+          <parameters>0 0 2351 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>7</indent>
+          <string />
+          <parameters>4 101 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>8</indent>
+          <string>1_전투승리</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string>- '혼돈의갑주(도적)' '혼돈의투구(도적)'를</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>얻으셨습니다. 혼돈의탑 정복을 축하드립니다! -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>8</indent>
+          <string />
+          <parameters>0 0 2352 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>8</indent>
+          <string />
+          <parameters>0 0 2353 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>8</indent>
+          <string />
+          <parameters>4 102 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>9</indent>
+          <string>1_전투승리</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string>- '혼돈의갑주(마법사)' '혼돈의투구(마법사)'를</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>얻으셨습니다. 혼돈의탑 정복을 축하드립니다! -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>9</indent>
+          <string />
+          <parameters>0 0 2354 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>9</indent>
+          <string />
+          <parameters>0 0 2355 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>9</indent>
+          <string />
+          <parameters>4 103 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>10</indent>
+          <string>1_전투승리</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>10</indent>
+          <string>- '혼돈의갑주(성직자)' '혼돈의투구(성직자)'를</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>얻으셨습니다. 혼돈의탑 정복을 축하드립니다! -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>10</indent>
+          <string />
+          <parameters>0 0 2356 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>10</indent>
+          <string />
+          <parameters>0 0 2357 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>10</indent>
+          <string />
+          <parameters>4 104 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>11</indent>
+          <string>1_전투승리</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>- '혼돈의갑주(무도가)' '혼돈의투구(무도가)'를</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>얻으셨습니다. 혼돈의탑 정복을 축하드립니다! -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>0 0 2358 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>0 0 2359 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 128 0 7 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string>- '경험치북(중대형) 20개'를 얻다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>7</indent>
+          <string />
+          <parameters>0 0 2107 0 20</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>7</indent>
+          <string />
+          <parameters>1 128 0 8 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string>- '경험치북(중대형) 20개'를 얻다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>8</indent>
+          <string />
+          <parameters>0 0 2107 0 20</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>0</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>19999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>0</indent>
+          <string>- 계속 도전 하시겠습니까? -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>0</indent>
+          <string>예/아니오</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>0</indent>
+          <string>예</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>0</indent>
+          <string>아니오</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>- 그룹이 해체 되었습니다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10330</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 0 102</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10330</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 0 103</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10330</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 0 104</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10330</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 0 105</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10330</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 0 106</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 662 662 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 664 664 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 666 666 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 668 668 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 670 670 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+      </event_commands>
+    </EventPage>
+  </pages>
+</Event>
+   
