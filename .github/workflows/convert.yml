@@ -197,9 +197,9 @@ jobs:
 
           zip_files = [(p, p.startswith("game data/")) for p in base_files if p.lower().endswith(".zip")] + merged_zips
           extracted_data_targets = []
-          extracted_gamedata_targets = []
+          extracted_count = 0
 
-          for zp, from_gamedata_dir in zip_files:
+          for zp, _ in zip_files:
               if not os.path.exists(zp):
                   continue
               uploaded_any = True
@@ -211,8 +211,9 @@ jobs:
                           rel_member = info.filename.replace("\\", "/").lstrip("/")
                           if not rel_member or rel_member.startswith("..") or "/../" in rel_member:
                               continue
-                          fname = os.path.basename(rel_member)
-                          if not fname:
+                          clean_rel = rel_member[len("game data/"):] if rel_member.lower().startswith("game data/") else rel_member
+                          fname = os.path.basename(clean_rel)
+                          if not fname or not clean_rel:
                               continue
                           low = fname.lower()
                           if low.endswith(DATA_EXTS):
@@ -221,22 +222,20 @@ jobs:
                                   shutil.copyfileobj(src_f, dst_f)
                               extracted_data_targets.append(out_path)
                           else:
-                              if from_gamedata_dir:
-                                  dst_gd = os.path.join("game data", rel_member)
-                                  os.makedirs(os.path.dirname(dst_gd), exist_ok=True)
-                                  with zf.open(info) as src_f, open(dst_gd, "wb") as dst_f:
-                                      shutil.copyfileobj(src_f, dst_f)
-                                  if "GAMEDATA" not in type_tags:
-                                      type_tags.append("GAMEDATA")
-                              else:
-                                  out_path = os.path.join("_unzip_tmp", fname)
-                                  with zf.open(info) as src_f, open(out_path, "wb") as dst_f:
-                                      shutil.copyfileobj(src_f, dst_f)
-                                  extracted_gamedata_targets.append(out_path)
+                              dst_gd = os.path.join("game data", clean_rel)
+                              os.makedirs(os.path.dirname(dst_gd), exist_ok=True)
+                              with zf.open(info) as src_f, open(dst_gd, "wb") as dst_f:
+                                  shutil.copyfileobj(src_f, dst_f)
+                              extracted_count += 1
+                              if "GAMEDATA" not in type_tags:
+                                  type_tags.append("GAMEDATA")
               except zipfile.BadZipFile:
                   summary.append(f"* 주의: 손상된 ZIP 파일 건너뜀 ({os.path.basename(zp)})")
               if os.path.exists(zp):
                   os.remove(zp)
+
+          if extracted_count > 0:
+              summary.append(f"* 게임 데이터 압축 해제 및 폴더 구조 반영: {extracted_count}개 파일 (game data/)")
 
           raw_data_candidates = [
               p for p in base_files
@@ -252,7 +251,7 @@ jobs:
               and not p.lower().endswith(".zip")
               and not re.search(r"\.\d{3,}$", p)
               and not p.lower().endswith(DATA_EXTS)
-          ] + extracted_gamedata_targets
+          ]
 
           isolated_data_files = move_into_upload(raw_data_candidates)
           isolated_gamedata_files = move_into_upload(raw_gamedata_candidates, "game data")
@@ -362,9 +361,6 @@ jobs:
                       dst_gd = os.path.join("game data", os.path.basename(gd_src))
                       shutil.move(gd_src, dst_gd)
               summary.append(f"* 게임 데이터 추가/갱신: {len(isolated_gamedata_files)}개 파일 (game data/)")
-
-          if "GAMEDATA" in type_tags and not isolated_gamedata_files:
-              summary.append("* 게임 데이터 압축파일 해제 및 반영 완료 (game data/)")
 
           if uploaded_any:
               raw_msg = subprocess.run(["git", "log", "-1", "--pretty=%B"], capture_output=True, text=True, encoding="utf-8").stdout.strip()
