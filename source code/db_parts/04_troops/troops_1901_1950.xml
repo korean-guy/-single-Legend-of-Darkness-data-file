@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <troops>
   <Troop id="1901">
-    <name>해저 3존 해수,해마</name>
+    <name>해저3존 해수2,해마2</name>
     <members>
       <TroopMember id="0001">
         <enemy_id>483</enemy_id>
@@ -171,7 +171,7 @@
     </pages>
   </Troop>
   <Troop id="1902">
-    <name>해저 3존 초,해,씨</name>
+    <name>해저 3존 초2,해,씨</name>
     <members>
       <TroopMember id="0001">
         <enemy_id>485</enemy_id>
@@ -669,7 +669,7 @@
     </pages>
   </Troop>
   <Troop id="1905">
-    <name>해저 4존 씨,블하,블</name>
+    <name>해저 4존 씨,레하,블</name>
     <members>
       <TroopMember id="0001">
         <enemy_id>488</enemy_id>
@@ -833,7 +833,7 @@
     </pages>
   </Troop>
   <Troop id="1906">
-    <name>난파-트로피,일렉코아</name>
+    <name>난파-트로2,일렉2</name>
     <members>
       <TroopMember id="0001">
         <enemy_id>494</enemy_id>
@@ -1003,7 +1003,7 @@
     </pages>
   </Troop>
   <Troop id="1907">
-    <name>난파-버블,일렉</name>
+    <name>난파-버블2,일렉2</name>
     <members>
       <TroopMember id="0001">
         <enemy_id>495</enemy_id>
@@ -1173,7 +1173,7 @@
     </pages>
   </Troop>
   <Troop id="1908">
-    <name>난파-트로,버블,일렉</name>
+    <name>난파-트2,버블,일렉</name>
     <members>
       <TroopMember id="0001">
         <enemy_id>494</enemy_id>
@@ -1507,7 +1507,7 @@
     </pages>
   </Troop>
   <Troop id="1910">
-    <name>난파-버블,블루,일렉</name>
+    <name>난파-버블,블,일,레</name>
     <members>
       <TroopMember id="0001">
         <enemy_id>495</enemy_id>
@@ -1847,7 +1847,7 @@
     </pages>
   </Troop>
   <Troop id="1912">
-    <name>난파-버블,블루,일렉</name>
+    <name>난파-버블,블루2,일렉</name>
     <members>
       <TroopMember id="0001">
         <enemy_id>495</enemy_id>
@@ -1857,14 +1857,20 @@
       </TroopMember>
       <TroopMember id="0002">
         <enemy_id>497</enemy_id>
-        <x>88</x>
-        <y>128</y>
+        <x>104</x>
+        <y>132</y>
         <invisible>F</invisible>
       </TroopMember>
       <TroopMember id="0003">
         <enemy_id>496</enemy_id>
         <x>48</x>
         <y>92</y>
+        <invisible>F</invisible>
+      </TroopMember>
+      <TroopMember id="0004">
+        <enemy_id>497</enemy_id>
+        <x>40</x>
+        <y>140</y>
         <invisible>F</invisible>
       </TroopMember>
     </members>
@@ -1929,7 +1935,7 @@
           <EventCommand>
             <code>20110</code>
             <indent>0</indent>
-            <string>- 블루아크퍼스 -</string>
+            <string>- 블루아크퍼스 - x 2</string>
             <parameters />
           </EventCommand>
           <EventCommand>
@@ -5699,7 +5705,7 @@
           <EventCommand>
             <code>20110</code>
             <indent>0</indent>
-            <string>HP : 2368 ~ 2470       \c[4]취약속성 : 빛</string>
+            <string>HP : 3552 ~ 3705       \c[4]취약속성 : 빛</string>
             <parameters />
           </EventCommand>
           <EventCommand>
@@ -5759,10 +5765,172 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>- 적들의 추가 기습! -</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
+          </EventCommand>
+          <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>암흑3</string>
+            <parameters>100 100 50 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13150</code>
@@ -5961,7 +6129,7 @@
           <EventCommand>
             <code>20110</code>
             <indent>0</indent>
-            <string>HP : 2368 ~ 2470       \c[4]취약속성 : 빛</string>
+            <string>HP : 3552 ~ 3705       \c[4]취약속성 : 빛</string>
             <parameters />
           </EventCommand>
           <EventCommand>
@@ -6083,10 +6251,172 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>- 적들의 추가 기습! -</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
+          </EventCommand>
+          <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>암흑3</string>
+            <parameters>100 100 50 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13150</code>
@@ -6223,7 +6553,7 @@
           <EventCommand>
             <code>20110</code>
             <indent>0</indent>
-            <string>HP : 3380 ~ 3490       \c[4]취약속성 : 빛</string>
+            <string>HP : 5070 ~ 5235       \c[4]취약속성 : 빛</string>
             <parameters />
           </EventCommand>
           <EventCommand>
@@ -6345,10 +6675,172 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>- 적들의 추가 기습! -</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
+          </EventCommand>
+          <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\적들의-추가-기습</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>암흑3</string>
+            <parameters>100 100 50 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13150</code>
@@ -6549,7 +7041,7 @@
           <EventCommand>
             <code>20110</code>
             <indent>0</indent>
-            <string>HP : 29000             \c[4]취약속성 : ?</string>
+            <string>HP : 43500             \c[4]취약속성 : ?</string>
             <parameters />
           </EventCommand>
           <EventCommand>
@@ -6677,22 +7169,166 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>\c[9][아퀴네이트]\c[0]</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사1</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사1</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사1</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사1</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>크랙다크에인트 들이여..!! 일어나라!</string>
-            <parameters />
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11110</code>
             <indent>0</indent>
-            <string>\c[4]서먼크랙\c[0]!!</string>
-            <parameters />
+            <string>UI\Monster Ment\아퀴네이트-대사1</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사1</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사1</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사1</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사1</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사1</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13260</code>
@@ -6787,22 +7423,166 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>\c[9][아퀴네이트]\c[0]</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사2</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사2</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사2</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사2</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>당장 사라져라! 가증스러운</string>
-            <parameters />
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11110</code>
             <indent>0</indent>
-            <string>루딘의 후예들!!</string>
-            <parameters />
+            <string>UI\Monster Ment\아퀴네이트-대사2</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사2</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사2</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사2</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사2</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사2</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13260</code>
@@ -6873,16 +7653,166 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>\c[9][아퀴네이트]\c[0]</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사3</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사3</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사3</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사3</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>유토피아!!</string>
-            <parameters />
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사3</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사3</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사3</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사3</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사3</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\아퀴네이트-대사3</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13260</code>
@@ -7455,28 +8385,178 @@
             <parameters>100 80 50</parameters>
           </EventCommand>
           <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
+            <parameters />
+          </EventCommand>
+          <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
             <code>13260</code>
             <indent>0</indent>
             <string />
-            <parameters>124 0 0 0 0</parameters>
+            <parameters>124 -1 1 1 8</parameters>
           </EventCommand>
           <EventCommand>
-            <code>10110</code>
-            <indent>0</indent>
-            <string>              </string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>     \c[4]기술 방어, 마법 반사, 버프 해제!!</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
+            <code>10480</code>
             <indent>0</indent>
             <string />
-            <parameters />
+            <parameters>0 0 1 13</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>10480</code>
+            <indent>0</indent>
+            <string />
+            <parameters>0 0 1 24</parameters>
           </EventCommand>
           <EventCommand>
             <code>10480</code>
@@ -7861,28 +8941,178 @@
             <parameters>100 80 50</parameters>
           </EventCommand>
           <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
+            <parameters />
+          </EventCommand>
+          <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
             <code>13260</code>
             <indent>0</indent>
             <string />
-            <parameters>124 0 0 0 0</parameters>
+            <parameters>124 -1 1 1 8</parameters>
           </EventCommand>
           <EventCommand>
-            <code>10110</code>
-            <indent>0</indent>
-            <string>              </string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>     \c[4]기술 방어, 마법 반사, 버프 해제!!</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
+            <code>10480</code>
             <indent>0</indent>
             <string />
-            <parameters />
+            <parameters>0 0 1 13</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>10480</code>
+            <indent>0</indent>
+            <string />
+            <parameters>0 0 1 24</parameters>
           </EventCommand>
           <EventCommand>
             <code>10480</code>
@@ -8267,28 +9497,178 @@
             <parameters>100 80 50</parameters>
           </EventCommand>
           <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
+            <parameters />
+          </EventCommand>
+          <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\신들의아공간-대사</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
             <code>13260</code>
             <indent>0</indent>
             <string />
-            <parameters>124 0 0 0 0</parameters>
+            <parameters>124 -1 1 1 8</parameters>
           </EventCommand>
           <EventCommand>
-            <code>10110</code>
-            <indent>0</indent>
-            <string>              </string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>     \c[4]기술 방어, 마법 반사, 버프 해제!!</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
+            <code>10480</code>
             <indent>0</indent>
             <string />
-            <parameters />
+            <parameters>0 0 1 13</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>10480</code>
+            <indent>0</indent>
+            <string />
+            <parameters>0 0 1 24</parameters>
           </EventCommand>
           <EventCommand>
             <code>10480</code>
@@ -8759,7 +10139,7 @@
           <EventCommand>
             <code>20110</code>
             <indent>0</indent>
-            <string>HP : 31000         \c[4]취약속성 : 7정신</string>
+            <string>HP : 46500         \c[4]취약속성 : 7정신</string>
             <parameters />
           </EventCommand>
           <EventCommand>
@@ -8813,16 +10193,166 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>[라미아]</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\라미아-대사2</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\라미아-대사2</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\라미아-대사2</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\라미아-대사2</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>나의 아이들아! 저 놈들을 모두 몰아내라!</string>
-            <parameters />
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\라미아-대사2</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\라미아-대사2</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\라미아-대사2</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\라미아-대사2</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\라미아-대사2</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\라미아-대사2</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13260</code>
@@ -9063,7 +10593,7 @@
           <EventCommand>
             <code>20110</code>
             <indent>0</indent>
-            <string>HP : 33000         \c[4]취약속성 : 7정신</string>
+            <string>HP : 49500         \c[4]취약속성 : 7정신</string>
             <parameters />
           </EventCommand>
         </event_commands>
@@ -9111,16 +10641,166 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>[블러드조나단백작]</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사1</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사1</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사1</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사1</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>크오오오!!.. </string>
-            <parameters />
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사1</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사1</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사1</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사1</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사1</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사1</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13260</code>
@@ -9132,13 +10812,7 @@
             <code>10460</code>
             <indent>0</indent>
             <string />
-            <parameters>0 0 1 0 1000 0</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>11550</code>
-            <indent>0</indent>
-            <string>데미지1</string>
-            <parameters>100 100 50</parameters>
+            <parameters>0 0 1 0 1000 1</parameters>
           </EventCommand>
         </event_commands>
       </TroopPage>
@@ -9185,22 +10859,166 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>[블러드조나단백작]</string>
-            <parameters />
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>심복들이여..!</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
+            <code>11040</code>
             <indent>0</indent>
             <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사2</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사2</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사2</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사2</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
+          </EventCommand>
+          <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사2</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사2</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사2</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사2</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사2</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사2</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13260</code>
@@ -9301,16 +11119,166 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>[블러드조나단백작]</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사3</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사3</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사3</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사3</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>다이애나..!</string>
-            <parameters />
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사3</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사3</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사3</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사3</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사3</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\블러드백작-대사3</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13260</code>
@@ -9521,7 +11489,7 @@
           <EventCommand>
             <code>20110</code>
             <indent>0</indent>
-            <string>HP : 34000         \c[4]취약속성 : 7정신</string>
+            <string>HP : 51000         \c[4]취약속성 : 7정신</string>
             <parameters />
           </EventCommand>
           <EventCommand>
@@ -9637,6 +11605,168 @@
         </condition>
         <event_commands>
           <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
+            <parameters />
+          </EventCommand>
+          <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
             <code>13260</code>
             <indent>0</indent>
             <string />
@@ -9646,25 +11776,13 @@
             <code>10460</code>
             <indent>0</indent>
             <string />
-            <parameters>0 0 1 0 1150 1</parameters>
+            <parameters>0 0 1 0 1300 1</parameters>
           </EventCommand>
           <EventCommand>
             <code>11550</code>
             <indent>0</indent>
             <string>데미지1</string>
             <parameters>100 100 50</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>10110</code>
-            <indent>0</indent>
-            <string>[암흑덩어리]</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>전체 다크라이트!!!</string>
-            <parameters />
           </EventCommand>
         </event_commands>
       </TroopPage>
@@ -9711,16 +11829,166 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>[암흑덩어리]</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사2</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사2</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사2</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사2</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>마력분쇄!!</string>
-            <parameters />
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사2</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사2</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사2</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사2</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사2</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사2</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13260</code>
@@ -9732,7 +12000,7 @@
             <code>10470</code>
             <indent>0</indent>
             <string />
-            <parameters>0 0 1 0 120</parameters>
+            <parameters>0 0 1 0 150</parameters>
           </EventCommand>
         </event_commands>
       </TroopPage>
@@ -9779,16 +12047,166 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>[암흑덩어리]</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사3</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사3</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사3</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사3</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>크오오오</string>
-            <parameters />
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사3</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사3</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사3</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사3</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사3</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\암흑덩어리-대사3</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13260</code>
@@ -10009,7 +12427,7 @@
           <EventCommand>
             <code>20110</code>
             <indent>0</indent>
-            <string>HP : 36000       \c[4]취약속성 : 7정신(50%)</string>
+            <string>HP : 54000       \c[4]취약속성 : 메타트론</string>
             <parameters />
           </EventCommand>
           <EventCommand>
@@ -10125,22 +12543,172 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>[케라코라]</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사1</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사1</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사1</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사1</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>아만의 진정한 주민들이여!..</string>
-            <parameters />
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11110</code>
             <indent>0</indent>
-            <string>놈들을 없애라!</string>
-            <parameters />
+            <string>UI\Monster Ment\케라코라-대사1</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사1</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사1</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사1</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사1</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사1</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>암흑3</string>
+            <parameters>100 100 50 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13150</code>
@@ -10235,22 +12803,172 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>[케라코라]</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사2</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사2</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사2</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사2</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>나의 충직한 부하들이여!</string>
-            <parameters />
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11110</code>
             <indent>0</indent>
-            <string>저 이단자들을 없애라!</string>
-            <parameters />
+            <string>UI\Monster Ment\케라코라-대사2</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사2</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사2</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사2</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사2</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사2</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11550</code>
+            <indent>0</indent>
+            <string>암흑3</string>
+            <parameters>100 100 50 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13150</code>
@@ -10333,16 +13051,166 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>10110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>[케라코라]</string>
+            <string>공격2</string>
+            <parameters>100 80 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사3</string>
+            <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사3</string>
+            <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사3</string>
+            <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사3</string>
+            <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>5 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>12410</code>
+            <indent>0</indent>
+            <string>붕괴시작</string>
             <parameters />
           </EventCommand>
           <EventCommand>
-            <code>20110</code>
+            <code>11550</code>
             <indent>0</indent>
-            <string>사라져라!!</string>
-            <parameters />
+            <string>전격1</string>
+            <parameters>80 70 50 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사3</string>
+            <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사3</string>
+            <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사3</string>
+            <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11040</code>
+            <indent>0</indent>
+            <string />
+            <parameters>31 31 31 31 2 1 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사3</string>
+            <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사3</string>
+            <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11110</code>
+            <indent>0</indent>
+            <string>UI\Monster Ment\케라코라-대사3</string>
+            <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11410</code>
+            <indent>0</indent>
+            <string />
+            <parameters>1 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>11130</code>
+            <indent>0</indent>
+            <string />
+            <parameters>402 0 0</parameters>
           </EventCommand>
           <EventCommand>
             <code>13260</code>

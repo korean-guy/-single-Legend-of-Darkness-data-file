@@ -74,7 +74,7 @@
     <name>라르변환스크롤</name>
     <description>라르를 체력으로 변환 가능한 스크롤</description>
     <type>10</type>
-    <price>0</price>
+    <price>1000</price>
     <uses>0</uses>
     <atk_points1>0</atk_points1>
     <def_points1>0</def_points1>
@@ -142,12 +142,12 @@
   </Item>
   <Item id="3153">
     <name>적혈멸도(滅)</name>
-    <description>공+300/민+370/선제공격/6회공격+빈사[공속:이데아]</description>
+    <description>선제공격 / 6회공격 + 빈사 [공격속성 : 이데아]</description>
     <type>1</type>
     <price>0</price>
     <uses>1</uses>
     <atk_points1>300</atk_points1>
-    <def_points1>20</def_points1>
+    <def_points1>0</def_points1>
     <spi_points1>0</spi_points1>
     <agi_points1>370</agi_points1>
     <two_handed>F</two_handed>
@@ -183,11 +183,11 @@
     <occasion_field2>T</occasion_field2>
     <occasion_battle>F</occasion_battle>
     <actor_set />
-    <state_set>F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F T</state_set>
+    <state_set />
     <attribute_set>F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F T</attribute_set>
-    <state_chance>100</state_chance>
+    <state_chance>0</state_chance>
     <reverse_state_effect>F</reverse_state_effect>
-    <weapon_animation>196</weapon_animation>
+    <weapon_animation>242</weapon_animation>
     <animation_data>
       <BattlerAnimationItemSkill id="0001">
         <unknown02>0</unknown02>
@@ -3313,10 +3313,10 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>0</movement>
-        <after_image>0</after_image>
-        <attacks>0</attacks>
-        <ranged>F</ranged>
+        <movement>3</movement>
+        <after_image>1</after_image>
+        <attacks>2</attacks>
+        <ranged>T</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
@@ -3326,10 +3326,10 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>0</movement>
-        <after_image>0</after_image>
-        <attacks>0</attacks>
-        <ranged>F</ranged>
+        <movement>3</movement>
+        <after_image>1</after_image>
+        <attacks>2</attacks>
+        <ranged>T</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
@@ -3339,10 +3339,10 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>0</movement>
-        <after_image>0</after_image>
-        <attacks>0</attacks>
-        <ranged>F</ranged>
+        <movement>3</movement>
+        <after_image>1</after_image>
+        <attacks>2</attacks>
+        <ranged>T</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
@@ -3449,7 +3449,7 @@
   </Item>
   <Item id="3154">
     <name>승급장비스킨의상</name>
-    <description />
+    <description>장비창에서 스킨 적용 On/Off 가능 [남녀공용]</description>
     <type>10</type>
     <price>0</price>
     <uses>0</uses>
@@ -3518,11 +3518,11 @@
     <easyrpg_max_count>-1</easyrpg_max_count>
   </Item>
   <Item id="3155">
-    <name />
-    <description />
-    <type>0</type>
+    <name>리비드바크</name>
+    <description>장비창에서 스킨 적용 On/Off 가능 [남녀공용]</description>
+    <type>10</type>
     <price>0</price>
-    <uses>1</uses>
+    <uses>0</uses>
     <atk_points1>0</atk_points1>
     <def_points1>0</def_points1>
     <spi_points1>0</spi_points1>
@@ -3556,7 +3556,7 @@
     <agi_points2>0</agi_points2>
     <using_message>0</using_message>
     <skill_id>1</skill_id>
-    <switch_id>1</switch_id>
+    <switch_id>2811</switch_id>
     <occasion_field2>T</occasion_field2>
     <occasion_battle>F</occasion_battle>
     <actor_set />
@@ -3588,11 +3588,11 @@
     <easyrpg_max_count>-1</easyrpg_max_count>
   </Item>
   <Item id="3156">
-    <name />
-    <description />
-    <type>0</type>
+    <name>그린팜팻의상</name>
+    <description>장비창에서 스킨 적용 On/Off 가능 [남녀공용]</description>
+    <type>10</type>
     <price>0</price>
-    <uses>1</uses>
+    <uses>0</uses>
     <atk_points1>0</atk_points1>
     <def_points1>0</def_points1>
     <spi_points1>0</spi_points1>
@@ -3606,7 +3606,7 @@
     <dual_attack>F</dual_attack>
     <attack_all>F</attack_all>
     <ignore_evasion>F</ignore_evasion>
-    <prevent_critical>F</prevent_critical>
+    <prevent_critical>T</prevent_critical>
     <raise_evasion>F</raise_evasion>
     <half_sp_cost>F</half_sp_cost>
     <no_terrain_damage>F</no_terrain_damage>
@@ -3626,7 +3626,7 @@
     <agi_points2>0</agi_points2>
     <using_message>0</using_message>
     <skill_id>1</skill_id>
-    <switch_id>1</switch_id>
+    <switch_id>3097</switch_id>
     <occasion_field2>T</occasion_field2>
     <occasion_battle>F</occasion_battle>
     <actor_set />
@@ -3658,8 +3658,8 @@
     <easyrpg_max_count>-1</easyrpg_max_count>
   </Item>
   <Item id="3157">
-    <name />
-    <description />
+    <name>그린팜팻포획증표</name>
+    <description>그린팜팻을 포획했다는 증표</description>
     <type>0</type>
     <price>0</price>
     <uses>1</uses>
@@ -3728,10 +3728,10 @@
     <easyrpg_max_count>-1</easyrpg_max_count>
   </Item>
   <Item id="3158">
-    <name />
-    <description />
-    <type>0</type>
-    <price>0</price>
+    <name>세오의가호</name>
+    <description>사용 시, 5분간 경험치(라르) 획득량이 2배 증가한다.</description>
+    <type>10</type>
+    <price>1000</price>
     <uses>1</uses>
     <atk_points1>0</atk_points1>
     <def_points1>0</def_points1>
@@ -3766,7 +3766,7 @@
     <agi_points2>0</agi_points2>
     <using_message>0</using_message>
     <skill_id>1</skill_id>
-    <switch_id>1</switch_id>
+    <switch_id>3174</switch_id>
     <occasion_field2>T</occasion_field2>
     <occasion_battle>F</occasion_battle>
     <actor_set />
@@ -3798,10 +3798,10 @@
     <easyrpg_max_count>-1</easyrpg_max_count>
   </Item>
   <Item id="3159">
-    <name />
-    <description />
+    <name>자아의조각</name>
+    <description>보스레이드에서 스탯 추가구매가 가능한 아이템</description>
     <type>0</type>
-    <price>0</price>
+    <price>100</price>
     <uses>1</uses>
     <atk_points1>0</atk_points1>
     <def_points1>0</def_points1>
@@ -3868,8 +3868,708 @@
     <easyrpg_max_count>-1</easyrpg_max_count>
   </Item>
   <Item id="3160">
-    <name />
-    <description />
+    <name>자아의조각[완성형]</name>
+    <description>자아의조각 99개 (사용 시 98개로 변환가능)</description>
+    <type>10</type>
+    <price>10000</price>
+    <uses>0</uses>
+    <atk_points1>0</atk_points1>
+    <def_points1>0</def_points1>
+    <spi_points1>0</spi_points1>
+    <agi_points1>0</agi_points1>
+    <two_handed>F</two_handed>
+    <sp_cost>0</sp_cost>
+    <hit>90</hit>
+    <critical_hit>0</critical_hit>
+    <animation_id>1</animation_id>
+    <preemptive>F</preemptive>
+    <dual_attack>F</dual_attack>
+    <attack_all>F</attack_all>
+    <ignore_evasion>F</ignore_evasion>
+    <prevent_critical>F</prevent_critical>
+    <raise_evasion>F</raise_evasion>
+    <half_sp_cost>F</half_sp_cost>
+    <no_terrain_damage>F</no_terrain_damage>
+    <cursed>F</cursed>
+    <entire_party>F</entire_party>
+    <recover_hp_rate>0</recover_hp_rate>
+    <recover_hp>0</recover_hp>
+    <recover_sp_rate>0</recover_sp_rate>
+    <recover_sp>0</recover_sp>
+    <occasion_field1>F</occasion_field1>
+    <ko_only>F</ko_only>
+    <max_hp_points>0</max_hp_points>
+    <max_sp_points>0</max_sp_points>
+    <atk_points2>0</atk_points2>
+    <def_points2>0</def_points2>
+    <spi_points2>0</spi_points2>
+    <agi_points2>0</agi_points2>
+    <using_message>0</using_message>
+    <skill_id>1</skill_id>
+    <switch_id>3184</switch_id>
+    <occasion_field2>T</occasion_field2>
+    <occasion_battle>F</occasion_battle>
+    <actor_set />
+    <state_set />
+    <attribute_set />
+    <state_chance>0</state_chance>
+    <reverse_state_effect>F</reverse_state_effect>
+    <weapon_animation>-1</weapon_animation>
+    <animation_data>
+      <BattlerAnimationItemSkill id="0001">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+    </animation_data>
+    <use_skill>F</use_skill>
+    <class_set />
+    <ranged_trajectory>0</ranged_trajectory>
+    <ranged_target>0</ranged_target>
+    <easyrpg_using_message>default_message</easyrpg_using_message>
+    <easyrpg_max_count>-1</easyrpg_max_count>
+  </Item>
+  <Item id="3161">
+    <name>퇴마용부적</name>
+    <description>타고르에 돌아다니는 유령을 퇴치할 수 있는 부적</description>
+    <type>0</type>
+    <price>0</price>
+    <uses>1</uses>
+    <atk_points1>0</atk_points1>
+    <def_points1>0</def_points1>
+    <spi_points1>0</spi_points1>
+    <agi_points1>0</agi_points1>
+    <two_handed>F</two_handed>
+    <sp_cost>0</sp_cost>
+    <hit>90</hit>
+    <critical_hit>0</critical_hit>
+    <animation_id>1</animation_id>
+    <preemptive>F</preemptive>
+    <dual_attack>F</dual_attack>
+    <attack_all>F</attack_all>
+    <ignore_evasion>F</ignore_evasion>
+    <prevent_critical>F</prevent_critical>
+    <raise_evasion>F</raise_evasion>
+    <half_sp_cost>F</half_sp_cost>
+    <no_terrain_damage>F</no_terrain_damage>
+    <cursed>F</cursed>
+    <entire_party>F</entire_party>
+    <recover_hp_rate>0</recover_hp_rate>
+    <recover_hp>0</recover_hp>
+    <recover_sp_rate>0</recover_sp_rate>
+    <recover_sp>0</recover_sp>
+    <occasion_field1>F</occasion_field1>
+    <ko_only>F</ko_only>
+    <max_hp_points>0</max_hp_points>
+    <max_sp_points>0</max_sp_points>
+    <atk_points2>0</atk_points2>
+    <def_points2>0</def_points2>
+    <spi_points2>0</spi_points2>
+    <agi_points2>0</agi_points2>
+    <using_message>0</using_message>
+    <skill_id>1</skill_id>
+    <switch_id>1</switch_id>
+    <occasion_field2>T</occasion_field2>
+    <occasion_battle>F</occasion_battle>
+    <actor_set />
+    <state_set />
+    <attribute_set />
+    <state_chance>0</state_chance>
+    <reverse_state_effect>F</reverse_state_effect>
+    <weapon_animation>-1</weapon_animation>
+    <animation_data>
+      <BattlerAnimationItemSkill id="0001">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+    </animation_data>
+    <use_skill>F</use_skill>
+    <class_set />
+    <ranged_trajectory>0</ranged_trajectory>
+    <ranged_target>0</ranged_target>
+    <easyrpg_using_message>default_message</easyrpg_using_message>
+    <easyrpg_max_count>-1</easyrpg_max_count>
+  </Item>
+  <Item id="3162">
+    <name>봉인된영혼석</name>
+    <description>타고르에 나타난 유령을 혼을 봉인한 봉인석</description>
+    <type>0</type>
+    <price>0</price>
+    <uses>1</uses>
+    <atk_points1>0</atk_points1>
+    <def_points1>0</def_points1>
+    <spi_points1>0</spi_points1>
+    <agi_points1>0</agi_points1>
+    <two_handed>F</two_handed>
+    <sp_cost>0</sp_cost>
+    <hit>90</hit>
+    <critical_hit>0</critical_hit>
+    <animation_id>1</animation_id>
+    <preemptive>F</preemptive>
+    <dual_attack>F</dual_attack>
+    <attack_all>F</attack_all>
+    <ignore_evasion>F</ignore_evasion>
+    <prevent_critical>F</prevent_critical>
+    <raise_evasion>F</raise_evasion>
+    <half_sp_cost>F</half_sp_cost>
+    <no_terrain_damage>F</no_terrain_damage>
+    <cursed>F</cursed>
+    <entire_party>F</entire_party>
+    <recover_hp_rate>0</recover_hp_rate>
+    <recover_hp>0</recover_hp>
+    <recover_sp_rate>0</recover_sp_rate>
+    <recover_sp>0</recover_sp>
+    <occasion_field1>F</occasion_field1>
+    <ko_only>F</ko_only>
+    <max_hp_points>0</max_hp_points>
+    <max_sp_points>0</max_sp_points>
+    <atk_points2>0</atk_points2>
+    <def_points2>0</def_points2>
+    <spi_points2>0</spi_points2>
+    <agi_points2>0</agi_points2>
+    <using_message>0</using_message>
+    <skill_id>1</skill_id>
+    <switch_id>1</switch_id>
+    <occasion_field2>T</occasion_field2>
+    <occasion_battle>F</occasion_battle>
+    <actor_set />
+    <state_set />
+    <attribute_set />
+    <state_chance>0</state_chance>
+    <reverse_state_effect>F</reverse_state_effect>
+    <weapon_animation>-1</weapon_animation>
+    <animation_data>
+      <BattlerAnimationItemSkill id="0001">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+    </animation_data>
+    <use_skill>F</use_skill>
+    <class_set />
+    <ranged_trajectory>0</ranged_trajectory>
+    <ranged_target>0</ranged_target>
+    <easyrpg_using_message>default_message</easyrpg_using_message>
+    <easyrpg_max_count>-1</easyrpg_max_count>
+  </Item>
+  <Item id="3163">
+    <name>잭오랜턴의상</name>
+    <description>장비창에서 스킨 적용 On/Off 가능 [남녀공용]</description>
+    <type>10</type>
+    <price>0</price>
+    <uses>0</uses>
+    <atk_points1>0</atk_points1>
+    <def_points1>0</def_points1>
+    <spi_points1>0</spi_points1>
+    <agi_points1>0</agi_points1>
+    <two_handed>F</two_handed>
+    <sp_cost>0</sp_cost>
+    <hit>90</hit>
+    <critical_hit>0</critical_hit>
+    <animation_id>1</animation_id>
+    <preemptive>F</preemptive>
+    <dual_attack>F</dual_attack>
+    <attack_all>F</attack_all>
+    <ignore_evasion>F</ignore_evasion>
+    <prevent_critical>F</prevent_critical>
+    <raise_evasion>F</raise_evasion>
+    <half_sp_cost>F</half_sp_cost>
+    <no_terrain_damage>F</no_terrain_damage>
+    <cursed>F</cursed>
+    <entire_party>F</entire_party>
+    <recover_hp_rate>0</recover_hp_rate>
+    <recover_hp>0</recover_hp>
+    <recover_sp_rate>0</recover_sp_rate>
+    <recover_sp>0</recover_sp>
+    <occasion_field1>F</occasion_field1>
+    <ko_only>F</ko_only>
+    <max_hp_points>0</max_hp_points>
+    <max_sp_points>0</max_sp_points>
+    <atk_points2>0</atk_points2>
+    <def_points2>0</def_points2>
+    <spi_points2>0</spi_points2>
+    <agi_points2>0</agi_points2>
+    <using_message>0</using_message>
+    <skill_id>1</skill_id>
+    <switch_id>3251</switch_id>
+    <occasion_field2>T</occasion_field2>
+    <occasion_battle>F</occasion_battle>
+    <actor_set />
+    <state_set />
+    <attribute_set />
+    <state_chance>0</state_chance>
+    <reverse_state_effect>F</reverse_state_effect>
+    <weapon_animation>-1</weapon_animation>
+    <animation_data>
+      <BattlerAnimationItemSkill id="0001">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+    </animation_data>
+    <use_skill>F</use_skill>
+    <class_set />
+    <ranged_trajectory>0</ranged_trajectory>
+    <ranged_target>0</ranged_target>
+    <easyrpg_using_message>default_message</easyrpg_using_message>
+    <easyrpg_max_count>-1</easyrpg_max_count>
+  </Item>
+  <Item id="3164">
+    <name>빼빼롱곰돌이의상(남)</name>
+    <description>장비창에서 스킨 적용 On/Off 가능 [남성용]</description>
+    <type>10</type>
+    <price>0</price>
+    <uses>0</uses>
+    <atk_points1>0</atk_points1>
+    <def_points1>0</def_points1>
+    <spi_points1>0</spi_points1>
+    <agi_points1>0</agi_points1>
+    <two_handed>F</two_handed>
+    <sp_cost>0</sp_cost>
+    <hit>90</hit>
+    <critical_hit>0</critical_hit>
+    <animation_id>1</animation_id>
+    <preemptive>F</preemptive>
+    <dual_attack>F</dual_attack>
+    <attack_all>F</attack_all>
+    <ignore_evasion>F</ignore_evasion>
+    <prevent_critical>F</prevent_critical>
+    <raise_evasion>F</raise_evasion>
+    <half_sp_cost>F</half_sp_cost>
+    <no_terrain_damage>F</no_terrain_damage>
+    <cursed>F</cursed>
+    <entire_party>F</entire_party>
+    <recover_hp_rate>0</recover_hp_rate>
+    <recover_hp>0</recover_hp>
+    <recover_sp_rate>0</recover_sp_rate>
+    <recover_sp>0</recover_sp>
+    <occasion_field1>F</occasion_field1>
+    <ko_only>F</ko_only>
+    <max_hp_points>0</max_hp_points>
+    <max_sp_points>0</max_sp_points>
+    <atk_points2>0</atk_points2>
+    <def_points2>0</def_points2>
+    <spi_points2>0</spi_points2>
+    <agi_points2>0</agi_points2>
+    <using_message>0</using_message>
+    <skill_id>1</skill_id>
+    <switch_id>3254</switch_id>
+    <occasion_field2>T</occasion_field2>
+    <occasion_battle>F</occasion_battle>
+    <actor_set />
+    <state_set />
+    <attribute_set />
+    <state_chance>0</state_chance>
+    <reverse_state_effect>F</reverse_state_effect>
+    <weapon_animation>-1</weapon_animation>
+    <animation_data>
+      <BattlerAnimationItemSkill id="0001">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+    </animation_data>
+    <use_skill>F</use_skill>
+    <class_set />
+    <ranged_trajectory>0</ranged_trajectory>
+    <ranged_target>0</ranged_target>
+    <easyrpg_using_message>default_message</easyrpg_using_message>
+    <easyrpg_max_count>-1</easyrpg_max_count>
+  </Item>
+  <Item id="3165">
+    <name>빼빼롱곰돌이의상(여)</name>
+    <description>장비창에서 스킨 적용 On/Off 가능 [여성용]</description>
+    <type>10</type>
+    <price>0</price>
+    <uses>0</uses>
+    <atk_points1>0</atk_points1>
+    <def_points1>0</def_points1>
+    <spi_points1>0</spi_points1>
+    <agi_points1>0</agi_points1>
+    <two_handed>F</two_handed>
+    <sp_cost>0</sp_cost>
+    <hit>90</hit>
+    <critical_hit>0</critical_hit>
+    <animation_id>1</animation_id>
+    <preemptive>F</preemptive>
+    <dual_attack>F</dual_attack>
+    <attack_all>F</attack_all>
+    <ignore_evasion>F</ignore_evasion>
+    <prevent_critical>F</prevent_critical>
+    <raise_evasion>F</raise_evasion>
+    <half_sp_cost>F</half_sp_cost>
+    <no_terrain_damage>F</no_terrain_damage>
+    <cursed>F</cursed>
+    <entire_party>F</entire_party>
+    <recover_hp_rate>0</recover_hp_rate>
+    <recover_hp>0</recover_hp>
+    <recover_sp_rate>0</recover_sp_rate>
+    <recover_sp>0</recover_sp>
+    <occasion_field1>F</occasion_field1>
+    <ko_only>F</ko_only>
+    <max_hp_points>0</max_hp_points>
+    <max_sp_points>0</max_sp_points>
+    <atk_points2>0</atk_points2>
+    <def_points2>0</def_points2>
+    <spi_points2>0</spi_points2>
+    <agi_points2>0</agi_points2>
+    <using_message>0</using_message>
+    <skill_id>1</skill_id>
+    <switch_id>3256</switch_id>
+    <occasion_field2>T</occasion_field2>
+    <occasion_battle>F</occasion_battle>
+    <actor_set />
+    <state_set />
+    <attribute_set />
+    <state_chance>0</state_chance>
+    <reverse_state_effect>F</reverse_state_effect>
+    <weapon_animation>-1</weapon_animation>
+    <animation_data>
+      <BattlerAnimationItemSkill id="0001">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+    </animation_data>
+    <use_skill>F</use_skill>
+    <class_set />
+    <ranged_trajectory>0</ranged_trajectory>
+    <ranged_target>0</ranged_target>
+    <easyrpg_using_message>default_message</easyrpg_using_message>
+    <easyrpg_max_count>-1</easyrpg_max_count>
+  </Item>
+  <Item id="3166">
+    <name>초콜렛</name>
+    <description>빼빼롱을 만들기 위한 재료</description>
+    <type>0</type>
+    <price>0</price>
+    <uses>1</uses>
+    <atk_points1>0</atk_points1>
+    <def_points1>0</def_points1>
+    <spi_points1>0</spi_points1>
+    <agi_points1>0</agi_points1>
+    <two_handed>F</two_handed>
+    <sp_cost>0</sp_cost>
+    <hit>90</hit>
+    <critical_hit>0</critical_hit>
+    <animation_id>1</animation_id>
+    <preemptive>F</preemptive>
+    <dual_attack>F</dual_attack>
+    <attack_all>F</attack_all>
+    <ignore_evasion>F</ignore_evasion>
+    <prevent_critical>F</prevent_critical>
+    <raise_evasion>F</raise_evasion>
+    <half_sp_cost>F</half_sp_cost>
+    <no_terrain_damage>F</no_terrain_damage>
+    <cursed>F</cursed>
+    <entire_party>F</entire_party>
+    <recover_hp_rate>0</recover_hp_rate>
+    <recover_hp>0</recover_hp>
+    <recover_sp_rate>0</recover_sp_rate>
+    <recover_sp>0</recover_sp>
+    <occasion_field1>F</occasion_field1>
+    <ko_only>F</ko_only>
+    <max_hp_points>0</max_hp_points>
+    <max_sp_points>0</max_sp_points>
+    <atk_points2>0</atk_points2>
+    <def_points2>0</def_points2>
+    <spi_points2>0</spi_points2>
+    <agi_points2>0</agi_points2>
+    <using_message>0</using_message>
+    <skill_id>1</skill_id>
+    <switch_id>1</switch_id>
+    <occasion_field2>T</occasion_field2>
+    <occasion_battle>F</occasion_battle>
+    <actor_set />
+    <state_set />
+    <attribute_set />
+    <state_chance>0</state_chance>
+    <reverse_state_effect>F</reverse_state_effect>
+    <weapon_animation>-1</weapon_animation>
+    <animation_data>
+      <BattlerAnimationItemSkill id="0001">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+    </animation_data>
+    <use_skill>F</use_skill>
+    <class_set />
+    <ranged_trajectory>0</ranged_trajectory>
+    <ranged_target>0</ranged_target>
+    <easyrpg_using_message>default_message</easyrpg_using_message>
+    <easyrpg_max_count>-1</easyrpg_max_count>
+  </Item>
+  <Item id="3167">
+    <name>쿠키믹스</name>
+    <description>빼빼롱을 만들기 위한 재료</description>
+    <type>0</type>
+    <price>0</price>
+    <uses>1</uses>
+    <atk_points1>0</atk_points1>
+    <def_points1>0</def_points1>
+    <spi_points1>0</spi_points1>
+    <agi_points1>0</agi_points1>
+    <two_handed>F</two_handed>
+    <sp_cost>0</sp_cost>
+    <hit>90</hit>
+    <critical_hit>0</critical_hit>
+    <animation_id>1</animation_id>
+    <preemptive>F</preemptive>
+    <dual_attack>F</dual_attack>
+    <attack_all>F</attack_all>
+    <ignore_evasion>F</ignore_evasion>
+    <prevent_critical>F</prevent_critical>
+    <raise_evasion>F</raise_evasion>
+    <half_sp_cost>F</half_sp_cost>
+    <no_terrain_damage>F</no_terrain_damage>
+    <cursed>F</cursed>
+    <entire_party>F</entire_party>
+    <recover_hp_rate>0</recover_hp_rate>
+    <recover_hp>0</recover_hp>
+    <recover_sp_rate>0</recover_sp_rate>
+    <recover_sp>0</recover_sp>
+    <occasion_field1>F</occasion_field1>
+    <ko_only>F</ko_only>
+    <max_hp_points>0</max_hp_points>
+    <max_sp_points>0</max_sp_points>
+    <atk_points2>0</atk_points2>
+    <def_points2>0</def_points2>
+    <spi_points2>0</spi_points2>
+    <agi_points2>0</agi_points2>
+    <using_message>0</using_message>
+    <skill_id>1</skill_id>
+    <switch_id>1</switch_id>
+    <occasion_field2>T</occasion_field2>
+    <occasion_battle>F</occasion_battle>
+    <actor_set />
+    <state_set />
+    <attribute_set />
+    <state_chance>0</state_chance>
+    <reverse_state_effect>F</reverse_state_effect>
+    <weapon_animation>-1</weapon_animation>
+    <animation_data>
+      <BattlerAnimationItemSkill id="0001">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+    </animation_data>
+    <use_skill>F</use_skill>
+    <class_set />
+    <ranged_trajectory>0</ranged_trajectory>
+    <ranged_target>0</ranged_target>
+    <easyrpg_using_message>default_message</easyrpg_using_message>
+    <easyrpg_max_count>-1</easyrpg_max_count>
+  </Item>
+  <Item id="3168">
+    <name>빼빼롱선물상자</name>
+    <description>빼빼롱데이 축제때 주민들에게 나눠줄 선물상자</description>
+    <type>0</type>
+    <price>0</price>
+    <uses>1</uses>
+    <atk_points1>0</atk_points1>
+    <def_points1>0</def_points1>
+    <spi_points1>0</spi_points1>
+    <agi_points1>0</agi_points1>
+    <two_handed>F</two_handed>
+    <sp_cost>0</sp_cost>
+    <hit>90</hit>
+    <critical_hit>0</critical_hit>
+    <animation_id>1</animation_id>
+    <preemptive>F</preemptive>
+    <dual_attack>F</dual_attack>
+    <attack_all>F</attack_all>
+    <ignore_evasion>F</ignore_evasion>
+    <prevent_critical>F</prevent_critical>
+    <raise_evasion>F</raise_evasion>
+    <half_sp_cost>F</half_sp_cost>
+    <no_terrain_damage>F</no_terrain_damage>
+    <cursed>F</cursed>
+    <entire_party>F</entire_party>
+    <recover_hp_rate>0</recover_hp_rate>
+    <recover_hp>0</recover_hp>
+    <recover_sp_rate>0</recover_sp_rate>
+    <recover_sp>0</recover_sp>
+    <occasion_field1>F</occasion_field1>
+    <ko_only>F</ko_only>
+    <max_hp_points>0</max_hp_points>
+    <max_sp_points>0</max_sp_points>
+    <atk_points2>0</atk_points2>
+    <def_points2>0</def_points2>
+    <spi_points2>0</spi_points2>
+    <agi_points2>0</agi_points2>
+    <using_message>0</using_message>
+    <skill_id>1</skill_id>
+    <switch_id>1</switch_id>
+    <occasion_field2>T</occasion_field2>
+    <occasion_battle>F</occasion_battle>
+    <actor_set />
+    <state_set />
+    <attribute_set />
+    <state_chance>0</state_chance>
+    <reverse_state_effect>F</reverse_state_effect>
+    <weapon_animation>-1</weapon_animation>
+    <animation_data>
+      <BattlerAnimationItemSkill id="0001">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+    </animation_data>
+    <use_skill>F</use_skill>
+    <class_set />
+    <ranged_trajectory>0</ranged_trajectory>
+    <ranged_target>0</ranged_target>
+    <easyrpg_using_message>default_message</easyrpg_using_message>
+    <easyrpg_max_count>-1</easyrpg_max_count>
+  </Item>
+  <Item id="3169">
+    <name>정령감별석</name>
+    <description>몬스터와 정령을 구분할 수 있게 해주는 신비한 원석</description>
+    <type>0</type>
+    <price>0</price>
+    <uses>1</uses>
+    <atk_points1>0</atk_points1>
+    <def_points1>0</def_points1>
+    <spi_points1>0</spi_points1>
+    <agi_points1>0</agi_points1>
+    <two_handed>F</two_handed>
+    <sp_cost>0</sp_cost>
+    <hit>90</hit>
+    <critical_hit>0</critical_hit>
+    <animation_id>1</animation_id>
+    <preemptive>F</preemptive>
+    <dual_attack>F</dual_attack>
+    <attack_all>F</attack_all>
+    <ignore_evasion>F</ignore_evasion>
+    <prevent_critical>F</prevent_critical>
+    <raise_evasion>F</raise_evasion>
+    <half_sp_cost>F</half_sp_cost>
+    <no_terrain_damage>F</no_terrain_damage>
+    <cursed>F</cursed>
+    <entire_party>F</entire_party>
+    <recover_hp_rate>0</recover_hp_rate>
+    <recover_hp>0</recover_hp>
+    <recover_sp_rate>0</recover_sp_rate>
+    <recover_sp>0</recover_sp>
+    <occasion_field1>F</occasion_field1>
+    <ko_only>F</ko_only>
+    <max_hp_points>0</max_hp_points>
+    <max_sp_points>0</max_sp_points>
+    <atk_points2>0</atk_points2>
+    <def_points2>0</def_points2>
+    <spi_points2>0</spi_points2>
+    <agi_points2>0</agi_points2>
+    <using_message>0</using_message>
+    <skill_id>1</skill_id>
+    <switch_id>1</switch_id>
+    <occasion_field2>T</occasion_field2>
+    <occasion_battle>F</occasion_battle>
+    <actor_set />
+    <state_set />
+    <attribute_set />
+    <state_chance>0</state_chance>
+    <reverse_state_effect>F</reverse_state_effect>
+    <weapon_animation>-1</weapon_animation>
+    <animation_data>
+      <BattlerAnimationItemSkill id="0001">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+    </animation_data>
+    <use_skill>F</use_skill>
+    <class_set />
+    <ranged_trajectory>0</ranged_trajectory>
+    <ranged_target>0</ranged_target>
+    <easyrpg_using_message>default_message</easyrpg_using_message>
+    <easyrpg_max_count>-1</easyrpg_max_count>
+  </Item>
+  <Item id="3170">
+    <name>쿠키고렘잡기증표</name>
+    <description>쿠키고렘을 모두 잡고 초코곰 집으로 들어가자</description>
     <type>0</type>
     <price>0</price>
     <uses>1</uses>
