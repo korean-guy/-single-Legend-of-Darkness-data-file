@@ -13230,7 +13230,7 @@
   </Skill>
   <Skill id="1705">
     <name>$A암화심멸참</name>
-    <description>적 개인 45000 데미지</description>
+    <description>적 개인 공격 [STR 비례] [공격속성 : 없음]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -13252,7 +13252,7 @@
     <occasion_field>T</occasion_field>
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
-    <physical_rate>6</physical_rate>
+    <physical_rate>12</physical_rate>
     <magical_rate>0</magical_rate>
     <variance>4</variance>
     <power>9000</power>
@@ -13268,7 +13268,7 @@
     <state_effects />
     <attribute_effects>F F F F F F F F F F F F F F F F F F F F F F F F F T</attribute_effects>
     <affect_attr_defence>F</affect_attr_defence>
-    <battler_animation>0</battler_animation>
+    <battler_animation>242</battler_animation>
     <battler_animation_data>
       <BattlerAnimationItemSkill id="0001">
         <unknown02>0</unknown02>
@@ -16394,21 +16394,21 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>0</movement>
-        <after_image>0</after_image>
+        <movement>3</movement>
+        <after_image>1</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>3</pose>
+        <pose>1</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0242">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>0</movement>
-        <after_image>0</after_image>
+        <movement>3</movement>
+        <after_image>1</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
@@ -16420,8 +16420,8 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>0</movement>
-        <after_image>0</after_image>
+        <movement>3</movement>
+        <after_image>1</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
@@ -17179,7 +17179,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -69391,18 +69391,18 @@
     <easyrpg_hp_cost>0</easyrpg_hp_cost>
   </Skill>
   <Skill id="1721">
-    <name>$A데빌크래셔 test</name>
-    <description>HP 1~99 1단 데빌크래셔, 적 개인 2000 뎀 + 빈사상태</description>
+    <name />
+    <description />
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
-    <type>4</type>
+    <type>0</type>
     <sp_type>0</sp_type>
-    <sp_percent>50</sp_percent>
+    <sp_percent>0</sp_percent>
     <sp_cost>0</sp_cost>
     <scope>0</scope>
-    <switch_id>1420</switch_id>
-    <animation_id>1173</animation_id>
+    <switch_id>1</switch_id>
+    <animation_id>1</animation_id>
     <sound_effect>
       <Sound>
         <name>(OFF)</name>
@@ -69411,15 +69411,15 @@
         <balance>50</balance>
       </Sound>
     </sound_effect>
-    <occasion_field>F</occasion_field>
-    <occasion_battle>T</occasion_battle>
+    <occasion_field>T</occasion_field>
+    <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>0</magical_rate>
-    <variance>0</variance>
+    <magical_rate>3</magical_rate>
+    <variance>4</variance>
     <power>0</power>
     <hit>100</hit>
-    <affect_hp>T</affect_hp>
+    <affect_hp>F</affect_hp>
     <affect_sp>F</affect_sp>
     <affect_attack>F</affect_attack>
     <affect_defense>F</affect_defense>
@@ -69427,23 +69427,23 @@
     <affect_agility>F</affect_agility>
     <absorb_damage>F</absorb_damage>
     <ignore_defense>F</ignore_defense>
-    <state_effects>F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F T</state_effects>
-    <attribute_effects>F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F T</attribute_effects>
+    <state_effects />
+    <attribute_effects />
     <affect_attr_defence>F</affect_attr_defence>
-    <battler_animation>0</battler_animation>
+    <battler_animation>-1</battler_animation>
     <battler_animation_data>
       <BattlerAnimationItemSkill id="0001">
         <unknown02>0</unknown02>
-        <type>1</type>
+        <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
         <movement>0</movement>
-        <after_image>1</after_image>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
-        <battle_animation_id>1180</battle_animation_id>
-        <pose>1</pose>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0002">
         <unknown02>0</unknown02>
@@ -69488,53 +69488,53 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0006">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>2</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0007">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0008">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0009">
         <unknown02>0</unknown02>
@@ -69709,27 +69709,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0023">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0024">
         <unknown02>0</unknown02>
@@ -70047,27 +70047,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0049">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>2</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0050">
         <unknown02>0</unknown02>
@@ -70112,27 +70112,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0054">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0055">
         <unknown02>0</unknown02>
@@ -70203,14 +70203,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
+        <movement>0</movement>
         <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0061">
         <unknown02>0</unknown02>
@@ -70255,14 +70255,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0065">
         <unknown02>0</unknown02>
@@ -70294,14 +70294,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0068">
         <unknown02>0</unknown02>
@@ -70320,27 +70320,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0070">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0071">
         <unknown02>0</unknown02>
@@ -70476,14 +70476,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0082">
         <unknown02>0</unknown02>
@@ -70528,14 +70528,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0086">
         <unknown02>0</unknown02>
@@ -70593,14 +70593,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0091">
         <unknown02>0</unknown02>
@@ -70671,27 +70671,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0097">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0098">
         <unknown02>0</unknown02>
@@ -70749,27 +70749,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0103">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0104">
         <unknown02>0</unknown02>
@@ -70840,14 +70840,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0110">
         <unknown02>0</unknown02>
@@ -71072,7 +71072,7 @@
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0127">
         <unknown02>0</unknown02>
-        <type>1</type>
+        <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
         <movement>0</movement>
         <after_image>0</after_image>
@@ -71080,8 +71080,8 @@
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
-        <battle_animation_id>1180</battle_animation_id>
-        <pose>0</pose>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0128">
         <unknown02>0</unknown02>
@@ -79312,18 +79312,18 @@
     <easyrpg_hp_cost>0</easyrpg_hp_cost>
   </Skill>
   <Skill id="1724">
-    <name>$A전체공격 test</name>
-    <description>HP 1~99 1단 데빌크래셔, 적 개인 2000 뎀 + 빈사상태</description>
+    <name />
+    <description />
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
-    <type>4</type>
+    <type>0</type>
     <sp_type>0</sp_type>
-    <sp_percent>50</sp_percent>
+    <sp_percent>0</sp_percent>
     <sp_cost>0</sp_cost>
-    <scope>1</scope>
-    <switch_id>1420</switch_id>
-    <animation_id>339</animation_id>
+    <scope>0</scope>
+    <switch_id>1</switch_id>
+    <animation_id>1</animation_id>
     <sound_effect>
       <Sound>
         <name>(OFF)</name>
@@ -79332,15 +79332,15 @@
         <balance>50</balance>
       </Sound>
     </sound_effect>
-    <occasion_field>F</occasion_field>
-    <occasion_battle>T</occasion_battle>
+    <occasion_field>T</occasion_field>
+    <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>0</magical_rate>
-    <variance>0</variance>
-    <power>1000</power>
-    <hit>0</hit>
-    <affect_hp>T</affect_hp>
+    <magical_rate>3</magical_rate>
+    <variance>4</variance>
+    <power>0</power>
+    <hit>100</hit>
+    <affect_hp>F</affect_hp>
     <affect_sp>F</affect_sp>
     <affect_attack>F</affect_attack>
     <affect_defense>F</affect_defense>
@@ -79348,23 +79348,23 @@
     <affect_agility>F</affect_agility>
     <absorb_damage>F</absorb_damage>
     <ignore_defense>F</ignore_defense>
-    <state_effects>F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F T</state_effects>
-    <attribute_effects>F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F T</attribute_effects>
+    <state_effects />
+    <attribute_effects />
     <affect_attr_defence>F</affect_attr_defence>
-    <battler_animation>126</battler_animation>
+    <battler_animation>-1</battler_animation>
     <battler_animation_data>
       <BattlerAnimationItemSkill id="0001">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>19</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0002">
         <unknown02>0</unknown02>
@@ -79409,53 +79409,53 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0006">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>2</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0007">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0008">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0009">
         <unknown02>0</unknown02>
@@ -79630,27 +79630,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0023">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0024">
         <unknown02>0</unknown02>
@@ -79968,27 +79968,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0049">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>2</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0050">
         <unknown02>0</unknown02>
@@ -80033,27 +80033,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0054">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0055">
         <unknown02>0</unknown02>
@@ -80124,14 +80124,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
+        <movement>0</movement>
         <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0061">
         <unknown02>0</unknown02>
@@ -80176,14 +80176,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0065">
         <unknown02>0</unknown02>
@@ -80215,14 +80215,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0068">
         <unknown02>0</unknown02>
@@ -80241,27 +80241,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0070">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0071">
         <unknown02>0</unknown02>
@@ -80397,14 +80397,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0082">
         <unknown02>0</unknown02>
@@ -80449,14 +80449,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0086">
         <unknown02>0</unknown02>
@@ -80514,14 +80514,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0091">
         <unknown02>0</unknown02>
@@ -80592,27 +80592,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0097">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0098">
         <unknown02>0</unknown02>
@@ -80670,27 +80670,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0103">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0104">
         <unknown02>0</unknown02>
@@ -80761,14 +80761,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0110">
         <unknown02>0</unknown02>
@@ -80995,14 +80995,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0128">
         <unknown02>0</unknown02>
@@ -82619,18 +82619,18 @@
     <easyrpg_hp_cost>0</easyrpg_hp_cost>
   </Skill>
   <Skill id="1725">
-    <name>$A데빌크래셔 test</name>
-    <description>HP 1~99 1단 데빌크래셔, 적 개인 2000 뎀 + 빈사상태</description>
+    <name />
+    <description />
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
-    <type>4</type>
+    <type>0</type>
     <sp_type>0</sp_type>
-    <sp_percent>50</sp_percent>
+    <sp_percent>0</sp_percent>
     <sp_cost>0</sp_cost>
     <scope>0</scope>
-    <switch_id>1420</switch_id>
-    <animation_id>339</animation_id>
+    <switch_id>1</switch_id>
+    <animation_id>1</animation_id>
     <sound_effect>
       <Sound>
         <name>(OFF)</name>
@@ -82639,15 +82639,15 @@
         <balance>50</balance>
       </Sound>
     </sound_effect>
-    <occasion_field>F</occasion_field>
-    <occasion_battle>T</occasion_battle>
+    <occasion_field>T</occasion_field>
+    <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>0</magical_rate>
-    <variance>0</variance>
-    <power>9999</power>
-    <hit>0</hit>
-    <affect_hp>T</affect_hp>
+    <magical_rate>3</magical_rate>
+    <variance>4</variance>
+    <power>0</power>
+    <hit>100</hit>
+    <affect_hp>F</affect_hp>
     <affect_sp>F</affect_sp>
     <affect_attack>F</affect_attack>
     <affect_defense>F</affect_defense>
@@ -82655,23 +82655,23 @@
     <affect_agility>F</affect_agility>
     <absorb_damage>F</absorb_damage>
     <ignore_defense>F</ignore_defense>
-    <state_effects>F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F T</state_effects>
-    <attribute_effects>F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F T</attribute_effects>
+    <state_effects />
+    <attribute_effects />
     <affect_attr_defence>F</affect_attr_defence>
-    <battler_animation>126</battler_animation>
+    <battler_animation>-1</battler_animation>
     <battler_animation_data>
       <BattlerAnimationItemSkill id="0001">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>19</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0002">
         <unknown02>0</unknown02>
@@ -82716,53 +82716,53 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0006">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>2</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0007">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0008">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0009">
         <unknown02>0</unknown02>
@@ -82937,27 +82937,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0023">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0024">
         <unknown02>0</unknown02>
@@ -83275,27 +83275,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0049">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>2</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0050">
         <unknown02>0</unknown02>
@@ -83340,27 +83340,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0054">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0055">
         <unknown02>0</unknown02>
@@ -83431,14 +83431,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
+        <movement>0</movement>
         <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0061">
         <unknown02>0</unknown02>
@@ -83483,14 +83483,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0065">
         <unknown02>0</unknown02>
@@ -83522,14 +83522,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0068">
         <unknown02>0</unknown02>
@@ -83548,27 +83548,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0070">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0071">
         <unknown02>0</unknown02>
@@ -83704,14 +83704,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0082">
         <unknown02>0</unknown02>
@@ -83756,14 +83756,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0086">
         <unknown02>0</unknown02>
@@ -83821,14 +83821,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0091">
         <unknown02>0</unknown02>
@@ -83899,27 +83899,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0097">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0098">
         <unknown02>0</unknown02>
@@ -83977,27 +83977,27 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0103">
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0104">
         <unknown02>0</unknown02>
@@ -84068,14 +84068,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0110">
         <unknown02>0</unknown02>
@@ -84302,14 +84302,14 @@
         <unknown02>0</unknown02>
         <type>0</type>
         <weapon_animation_id>0</weapon_animation_id>
-        <movement>3</movement>
-        <after_image>1</after_image>
+        <movement>0</movement>
+        <after_image>0</after_image>
         <attacks>0</attacks>
         <ranged>F</ranged>
         <ranged_animation_id>0</ranged_animation_id>
         <ranged_speed>0</ranged_speed>
         <battle_animation_id>1</battle_animation_id>
-        <pose>1</pose>
+        <pose>3</pose>
       </BattlerAnimationItemSkill>
       <BattlerAnimationItemSkill id="0128">
         <unknown02>0</unknown02>
@@ -89234,7 +89234,7 @@
   </Skill>
   <Skill id="1727">
     <name>$C메테오1</name>
-    <description>MP 1~99 1단 메테오, 적 전체 500 데미지 </description>
+    <description>MP 1~99 1단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -89257,7 +89257,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>500</power>
     <hit>60</hit>
@@ -93183,7 +93183,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -93191,7 +93191,7 @@
   </Skill>
   <Skill id="1728">
     <name>$C메테오2</name>
-    <description>MP 100~124 2단 메테오, 적 전체 700 데미지 </description>
+    <description>MP 100~124 2단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -93214,7 +93214,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>700</power>
     <hit>60</hit>
@@ -97140,7 +97140,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -97148,7 +97148,7 @@
   </Skill>
   <Skill id="1729">
     <name>$C메테오3</name>
-    <description>MP 125~149 3단 메테오, 적 전체 900 데미지 </description>
+    <description>MP 125~149 3단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -97171,7 +97171,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>900</power>
     <hit>60</hit>
@@ -101097,7 +101097,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -101105,7 +101105,7 @@
   </Skill>
   <Skill id="1730">
     <name>$C메테오4</name>
-    <description>MP 150~174 4단 메테오, 적 전체 1100 데미지 </description>
+    <description>MP 150~174 4단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -101128,7 +101128,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>1100</power>
     <hit>60</hit>
@@ -105054,7 +105054,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -105062,7 +105062,7 @@
   </Skill>
   <Skill id="1731">
     <name>$C메테오5</name>
-    <description>MP 175~199 5단 메테오, 적 전체 1400 데미지 </description>
+    <description>MP 175~199 5단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -105085,7 +105085,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>1400</power>
     <hit>60</hit>
@@ -109011,7 +109011,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -109019,7 +109019,7 @@
   </Skill>
   <Skill id="1732">
     <name>$C메테오6</name>
-    <description>MP 200~224 6단 메테오, 적 전체 1700 데미지 </description>
+    <description>MP 200~224 6단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -109042,7 +109042,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>1700</power>
     <hit>60</hit>
@@ -112968,7 +112968,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -112976,7 +112976,7 @@
   </Skill>
   <Skill id="1733">
     <name>$C메테오7</name>
-    <description>MP 225~249 7단 메테오, 적 전체 2000 데미지 </description>
+    <description>MP 225~249 7단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -112999,7 +112999,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>2000</power>
     <hit>60</hit>
@@ -116925,7 +116925,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -116933,7 +116933,7 @@
   </Skill>
   <Skill id="1734">
     <name>$C메테오8</name>
-    <description>MP 250~274 8단 메테오, 적 전체 2250 데미지 </description>
+    <description>MP 250~274 8단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -116956,7 +116956,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>2250</power>
     <hit>60</hit>
@@ -120882,7 +120882,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -120890,7 +120890,7 @@
   </Skill>
   <Skill id="1735">
     <name>$C메테오9</name>
-    <description>MP 275~299 9단 메테오, 적 전체 2500 데미지 </description>
+    <description>MP 275~299 9단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -120913,7 +120913,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>2500</power>
     <hit>60</hit>
@@ -124839,7 +124839,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -124847,7 +124847,7 @@
   </Skill>
   <Skill id="1736">
     <name>$C메테오10</name>
-    <description>MP 300~324 10단 메테오, 적 전체 2800 데미지 </description>
+    <description>MP 300~324 10단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -124870,7 +124870,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>2800</power>
     <hit>60</hit>
@@ -128796,7 +128796,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -128804,7 +128804,7 @@
   </Skill>
   <Skill id="1737">
     <name>$C메테오11</name>
-    <description>MP 325~349 11단 메테오, 적 전체 3200 데미지 </description>
+    <description>MP 325~349 11단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -128827,7 +128827,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>3200</power>
     <hit>60</hit>
@@ -132753,7 +132753,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -132761,7 +132761,7 @@
   </Skill>
   <Skill id="1738">
     <name>$C메테오12</name>
-    <description>MP 350~374 12단 메테오, 적 전체 3500 데미지 </description>
+    <description>MP 350~374 12단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -132784,7 +132784,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>3500</power>
     <hit>60</hit>
@@ -136710,7 +136710,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -136718,7 +136718,7 @@
   </Skill>
   <Skill id="1739">
     <name>$C메테오13</name>
-    <description>MP 375~399 13단 메테오, 적 전체 3800 데미지 </description>
+    <description>MP 375~399 13단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -136741,7 +136741,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>3800</power>
     <hit>60</hit>
@@ -140667,7 +140667,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -140675,7 +140675,7 @@
   </Skill>
   <Skill id="1740">
     <name>$C메테오14</name>
-    <description>MP 400~424 14단 메테오, 적 전체 4100 데미지 </description>
+    <description>MP 400~424 14단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -140698,7 +140698,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>4100</power>
     <hit>60</hit>
@@ -144624,7 +144624,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -144632,7 +144632,7 @@
   </Skill>
   <Skill id="1741">
     <name>$C메테오15</name>
-    <description>MP 425~449 15단 메테오, 적 전체 4400 데미지 </description>
+    <description>MP 425~449 15단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -144655,7 +144655,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>4400</power>
     <hit>60</hit>
@@ -148581,7 +148581,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -148589,7 +148589,7 @@
   </Skill>
   <Skill id="1742">
     <name>$C메테오16</name>
-    <description>MP 450~474 16단 메테오, 적 전체 4700 데미지 </description>
+    <description>MP 450~474 16단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -148612,7 +148612,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>4700</power>
     <hit>60</hit>
@@ -152538,7 +152538,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -152546,7 +152546,7 @@
   </Skill>
   <Skill id="1743">
     <name>$C메테오17</name>
-    <description>MP 475~499 17단 메테오, 적 전체 5000 데미지 </description>
+    <description>MP 475~499 17단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -152569,7 +152569,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>5000</power>
     <hit>60</hit>
@@ -156495,7 +156495,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -156503,7 +156503,7 @@
   </Skill>
   <Skill id="1744">
     <name>$C메테오18</name>
-    <description>MP 500~524 18단 메테오, 적 전체 5300 데미지 </description>
+    <description>MP 500~524 18단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -156526,7 +156526,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>5300</power>
     <hit>60</hit>
@@ -160452,7 +160452,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -160460,7 +160460,7 @@
   </Skill>
   <Skill id="1745">
     <name>$C메테오19</name>
-    <description>MP 525~549 19단 메테오, 적 전체 5600 데미지 </description>
+    <description>MP 525~549 19단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -160483,7 +160483,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>5600</power>
     <hit>60</hit>
@@ -164409,7 +164409,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -164417,7 +164417,7 @@
   </Skill>
   <Skill id="1746">
     <name>$C메테오(세트효과)1</name>
-    <description>MP 1~99 1단 메테오, 적 전체 500 데미지 </description>
+    <description>MP 1~99 1단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -164440,7 +164440,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>500</power>
     <hit>100</hit>
@@ -168366,7 +168366,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -168374,7 +168374,7 @@
   </Skill>
   <Skill id="1747">
     <name>$C메테오(세트효과)2</name>
-    <description>MP 100~124 2단 메테오, 적 전체 700 데미지 </description>
+    <description>MP 100~124 2단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -168397,7 +168397,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>700</power>
     <hit>100</hit>
@@ -172323,7 +172323,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -172331,7 +172331,7 @@
   </Skill>
   <Skill id="1748">
     <name>$C메테오(세트효과)3</name>
-    <description>MP 125~149 3단 메테오, 적 전체 900 데미지 </description>
+    <description>MP 125~149 3단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -172354,7 +172354,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>900</power>
     <hit>100</hit>
@@ -176280,7 +176280,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -176288,7 +176288,7 @@
   </Skill>
   <Skill id="1749">
     <name>$C메테오(세트효과)4</name>
-    <description>MP 150~174 4단 메테오, 적 전체 1100 데미지 </description>
+    <description>MP 150~174 4단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -176311,7 +176311,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>1100</power>
     <hit>100</hit>
@@ -180237,7 +180237,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>
@@ -180245,7 +180245,7 @@
   </Skill>
   <Skill id="1750">
     <name>$C메테오(세트효과)5</name>
-    <description>MP 175~199 5단 메테오, 적 전체 1400 데미지 </description>
+    <description>MP 175~199 5단 메테오, 적 전체 공격 [INT 비례]</description>
     <using_message1 />
     <using_message2 />
     <failure_message>0</failure_message>
@@ -180268,7 +180268,7 @@
     <occasion_battle>F</occasion_battle>
     <reverse_state_effect>F</reverse_state_effect>
     <physical_rate>0</physical_rate>
-    <magical_rate>6</magical_rate>
+    <magical_rate>24</magical_rate>
     <variance>4</variance>
     <power>1400</power>
     <hit>100</hit>
@@ -184194,7 +184194,7 @@
     <easyrpg_ignore_restrict_magic>F</easyrpg_ignore_restrict_magic>
     <easyrpg_enable_stat_absorbing>F</easyrpg_enable_stat_absorbing>
     <easyrpg_affected_by_evade_all_physical_attacks>F</easyrpg_affected_by_evade_all_physical_attacks>
-    <easyrpg_critical_hit_chance>0</easyrpg_critical_hit_chance>
+    <easyrpg_critical_hit_chance>10</easyrpg_critical_hit_chance>
     <easyrpg_affected_by_row_modifiers>F</easyrpg_affected_by_row_modifiers>
     <easyrpg_hp_type>0</easyrpg_hp_type>
     <easyrpg_hp_percent>0</easyrpg_hp_percent>

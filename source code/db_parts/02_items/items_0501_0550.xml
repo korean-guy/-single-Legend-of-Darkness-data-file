@@ -72,7 +72,7 @@
   </Item>
   <Item id="0502">
     <name>정글회색괴물옷</name>
-    <description>방+38 / 민+30 [Lv 1]</description>
+    <description>[공용 Lv 1]</description>
     <type>3</type>
     <price>80000</price>
     <uses>1</uses>
@@ -142,7 +142,7 @@
   </Item>
   <Item id="0503">
     <name>정글회색괴물투구</name>
-    <description>방+13 / 민+20 [Lv 1]</description>
+    <description>[공용 Lv 1]</description>
     <type>4</type>
     <price>70000</price>
     <uses>1</uses>
@@ -212,7 +212,7 @@
   </Item>
   <Item id="0504">
     <name>정글수풀옷(남)</name>
-    <description>정+35/방+60/민+90/독,절망,수면,동면,50%방지[AB:5]</description>
+    <description>독 ,절망, 수면, 동면, 50% 방지 [AB : 5]</description>
     <type>3</type>
     <price>15000</price>
     <uses>1</uses>
@@ -282,7 +282,7 @@
   </Item>
   <Item id="0505">
     <name>정글수풀옷(여)</name>
-    <description>정+35/방+60/민+90/독,절망,수면,동면,50%방지[AB:5]</description>
+    <description>독 ,절망, 수면, 동면, 50% 방지 [AB : 5]</description>
     <type>3</type>
     <price>15000</price>
     <uses>1</uses>
@@ -352,7 +352,7 @@
   </Item>
   <Item id="0506">
     <name>정글수풀관</name>
-    <description>방+13 / 민+20 / 저주 30%방지 [AB : 5]</description>
+    <description>저주 30% 방지 [공용 AB : 5]</description>
     <type>4</type>
     <price>10000</price>
     <uses>1</uses>
@@ -912,7 +912,7 @@
   </Item>
   <Item id="0514">
     <name>맨티스의상</name>
-    <description>사용시 의상을 착용한 모습 스킨 적용 [남녀 공용]</description>
+    <description>장비창에서 스킨 적용 On/Off 가능 [남녀 공용]</description>
     <type>10</type>
     <price>500000</price>
     <uses>0</uses>
@@ -1262,7 +1262,7 @@
   </Item>
   <Item id="0519">
     <name>홀리아룬다이트</name>
-    <description>공+120/민+80/착용시 홀리크래셔 사용가능[전-직 전용</description>
+    <description>착용시 홀리크래셔 습득 [전-직승 전용]</description>
     <type>1</type>
     <price>50000</price>
     <uses>1</uses>
@@ -1283,7 +1283,7 @@
     <raise_evasion>F</raise_evasion>
     <half_sp_cost>F</half_sp_cost>
     <no_terrain_damage>F</no_terrain_damage>
-    <cursed>T</cursed>
+    <cursed>F</cursed>
     <entire_party>F</entire_party>
     <recover_hp_rate>0</recover_hp_rate>
     <recover_hp>0</recover_hp>
@@ -4556,7 +4556,7 @@
   </Item>
   <Item id="0520">
     <name>홀리프람베르그</name>
-    <description>공+65/민+100/착용시 홀리암살격 사용가능[도직 전용]</description>
+    <description>착용시 홀리암살격 습득 [도-직승 전용]</description>
     <type>1</type>
     <price>50000</price>
     <uses>1</uses>
@@ -4577,7 +4577,7 @@
     <raise_evasion>F</raise_evasion>
     <half_sp_cost>F</half_sp_cost>
     <no_terrain_damage>F</no_terrain_damage>
-    <cursed>T</cursed>
+    <cursed>F</cursed>
     <entire_party>F</entire_party>
     <recover_hp_rate>0</recover_hp_rate>
     <recover_hp>0</recover_hp>
@@ -7437,6 +7437,409 @@
         <battle_animation_id>1</battle_animation_id>
         <pose>3</pose>
       </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0219">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0220">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0221">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0222">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0223">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0224">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0225">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0226">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0227">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0228">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0229">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0230">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0231">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0232">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0233">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0234">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0235">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0236">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0237">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0238">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0239">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0240">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0241">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0242">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0243">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0244">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0245">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0246">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0247">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0248">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0249">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
     </animation_data>
     <use_skill>F</use_skill>
     <class_set>F F F F F F F F F T T F F F F F F F F F F T T T T T T T T T T T T F F F F F F T T F F F F F F F F T T F F F F F F F F F F F T T F F F F F T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T</class_set>
@@ -7447,7 +7850,7 @@
   </Item>
   <Item id="0521">
     <name>매직아룬다이트</name>
-    <description>공+120/민+80/착용시 매직크래셔 사용가능[전법 전용]</description>
+    <description>착용시 매직크래셔 습득 [전-법승 전용]</description>
     <type>1</type>
     <price>50000</price>
     <uses>1</uses>
@@ -7468,7 +7871,7 @@
     <raise_evasion>F</raise_evasion>
     <half_sp_cost>F</half_sp_cost>
     <no_terrain_damage>F</no_terrain_damage>
-    <cursed>T</cursed>
+    <cursed>F</cursed>
     <entire_party>F</entire_party>
     <recover_hp_rate>0</recover_hp_rate>
     <recover_hp>0</recover_hp>
@@ -10328,6 +10731,409 @@
         <battle_animation_id>1</battle_animation_id>
         <pose>3</pose>
       </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0219">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0220">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0221">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0222">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0223">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0224">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0225">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0226">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0227">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0228">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0229">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0230">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0231">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0232">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0233">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0234">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0235">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0236">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0237">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0238">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0239">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0240">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0241">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0242">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0243">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0244">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0245">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0246">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0247">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0248">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0249">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
     </animation_data>
     <use_skill>F</use_skill>
     <class_set>F F F F F F F T T F F F F F F F F F F F F T T T T T T T T T T F F F F F F T T F F F F F F F F T T F F F F F F F F F F F T T F F F F F F F T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T</class_set>
@@ -10338,7 +11144,7 @@
   </Item>
   <Item id="0522">
     <name>매직프람베르그</name>
-    <description>공+65/민+100/착용시 데스암살격 사용가능[도법전용]</description>
+    <description>착용시 데스암살격 습득 [도-법승 전용]</description>
     <type>1</type>
     <price>50000</price>
     <uses>1</uses>
@@ -10359,7 +11165,7 @@
     <raise_evasion>F</raise_evasion>
     <half_sp_cost>F</half_sp_cost>
     <no_terrain_damage>F</no_terrain_damage>
-    <cursed>T</cursed>
+    <cursed>F</cursed>
     <entire_party>F</entire_party>
     <recover_hp_rate>0</recover_hp_rate>
     <recover_hp>0</recover_hp>
@@ -13219,6 +14025,409 @@
         <battle_animation_id>1</battle_animation_id>
         <pose>3</pose>
       </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0219">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0220">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0221">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0222">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0223">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0224">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0225">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0226">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0227">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0228">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0229">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0230">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0231">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0232">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0233">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0234">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0235">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0236">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0237">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0238">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0239">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0240">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0241">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0242">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0243">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0244">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0245">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0246">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0247">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0248">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0249">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
     </animation_data>
     <use_skill>F</use_skill>
     <class_set>F F F F F F F T T F F F F F F F F F F F F T T T T T T T T T T T T F F F F T T F F F F F F F F T T F F F F F F F F F F F T T F F F F F F F T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T</class_set>
@@ -13229,7 +14438,7 @@
   </Item>
   <Item id="0523">
     <name>큐어아룬다이트</name>
-    <description>공+150/민+80/착용시 리베+클셔 사용가능[직-전 전용</description>
+    <description>착용시 큐어크래셔 습득 [직-전승 전용]</description>
     <type>1</type>
     <price>50000</price>
     <uses>1</uses>
@@ -13250,7 +14459,7 @@
     <raise_evasion>F</raise_evasion>
     <half_sp_cost>F</half_sp_cost>
     <no_terrain_damage>F</no_terrain_damage>
-    <cursed>T</cursed>
+    <cursed>F</cursed>
     <entire_party>F</entire_party>
     <recover_hp_rate>0</recover_hp_rate>
     <recover_hp>0</recover_hp>
@@ -16110,6 +17319,409 @@
         <battle_animation_id>1</battle_animation_id>
         <pose>3</pose>
       </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0219">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0220">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0221">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0222">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0223">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0224">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0225">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0226">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0227">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0228">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0229">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0230">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0231">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0232">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0233">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0234">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0235">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0236">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0237">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0238">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0239">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0240">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0241">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0242">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0243">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0244">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0245">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0246">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0247">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0248">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0249">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
     </animation_data>
     <use_skill>F</use_skill>
     <class_set>F F F T T F F F F F F F F F F F F F F F F T T T T T T T T T T F F T T F F F F F F F F T T F F F F F F F F F F F T T F F F F F F F F F F F T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T</class_set>
@@ -16120,7 +17732,7 @@
   </Item>
   <Item id="0524">
     <name>커스아룬다이트</name>
-    <description>공+150/민+80/착용시 프라+클셔 사용가능[법전 전용</description>
+    <description>착용시 커스크래셔 습득 [법-전승 전용]</description>
     <type>1</type>
     <price>50000</price>
     <uses>1</uses>
@@ -16141,7 +17753,7 @@
     <raise_evasion>F</raise_evasion>
     <half_sp_cost>F</half_sp_cost>
     <no_terrain_damage>F</no_terrain_damage>
-    <cursed>T</cursed>
+    <cursed>F</cursed>
     <entire_party>F</entire_party>
     <recover_hp_rate>0</recover_hp_rate>
     <recover_hp>0</recover_hp>
@@ -19001,6 +20613,409 @@
         <battle_animation_id>1</battle_animation_id>
         <pose>3</pose>
       </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0219">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0220">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0221">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0222">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0223">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0224">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0225">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0226">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0227">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0228">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0229">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0230">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0231">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0232">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0233">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0234">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0235">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0236">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0237">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0238">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0239">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0240">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0241">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0242">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0243">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0244">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0245">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0246">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0247">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0248">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0249">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
     </animation_data>
     <use_skill>F</use_skill>
     <class_set>F F F T T F F F F F F F F F F F F F F F F T T T T T T T T T T F F T T F F F F F F F F T T F F F F F F F F F F F T T F F F F F F F F F F F T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T</class_set>
@@ -19011,7 +21026,7 @@
   </Item>
   <Item id="0525">
     <name>큐어프람베르그</name>
-    <description>공+115/민+100/착용시 리베+암살 사용가능[직-도 전용</description>
+    <description>착용시 큐어암살격 습득 [직-도승 전용]</description>
     <type>1</type>
     <price>50000</price>
     <uses>1</uses>
@@ -19032,7 +21047,7 @@
     <raise_evasion>F</raise_evasion>
     <half_sp_cost>F</half_sp_cost>
     <no_terrain_damage>F</no_terrain_damage>
-    <cursed>T</cursed>
+    <cursed>F</cursed>
     <entire_party>F</entire_party>
     <recover_hp_rate>0</recover_hp_rate>
     <recover_hp>0</recover_hp>
@@ -21892,6 +23907,409 @@
         <battle_animation_id>1</battle_animation_id>
         <pose>3</pose>
       </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0219">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0220">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0221">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0222">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0223">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0224">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0225">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0226">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0227">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0228">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0229">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0230">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0231">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0232">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0233">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0234">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0235">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0236">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0237">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0238">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0239">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0240">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0241">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0242">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0243">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0244">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0245">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0246">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0247">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0248">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0249">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
     </animation_data>
     <use_skill>F</use_skill>
     <class_set>F F F F F T T F F F F F F F F F F F F F F T T T T T T T T T T T T F F T T F F F F F F F F T T F F F F F F F F F F F T T F F F F F F F F F T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T</class_set>
@@ -21902,7 +24320,7 @@
   </Item>
   <Item id="0526">
     <name>커스프람베르그</name>
-    <description>공+115/민+100/착용시 프라+암살 사용가능[법도 전용</description>
+    <description>착용시 커스암살격 습득 [법-도승 전용]</description>
     <type>1</type>
     <price>50000</price>
     <uses>1</uses>
@@ -21923,7 +24341,7 @@
     <raise_evasion>F</raise_evasion>
     <half_sp_cost>F</half_sp_cost>
     <no_terrain_damage>F</no_terrain_damage>
-    <cursed>T</cursed>
+    <cursed>F</cursed>
     <entire_party>F</entire_party>
     <recover_hp_rate>0</recover_hp_rate>
     <recover_hp>0</recover_hp>
@@ -24783,6 +27201,409 @@
         <battle_animation_id>1</battle_animation_id>
         <pose>3</pose>
       </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0219">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0220">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0221">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0222">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0223">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0224">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0225">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0226">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0227">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0228">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0229">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0230">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0231">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0232">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0233">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0234">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0235">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0236">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0237">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0238">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0239">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0240">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0241">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0242">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0243">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0244">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0245">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0246">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0247">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0248">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
+      <BattlerAnimationItemSkill id="0249">
+        <unknown02>0</unknown02>
+        <type>0</type>
+        <weapon_animation_id>0</weapon_animation_id>
+        <movement>0</movement>
+        <after_image>0</after_image>
+        <attacks>0</attacks>
+        <ranged>F</ranged>
+        <ranged_animation_id>0</ranged_animation_id>
+        <ranged_speed>0</ranged_speed>
+        <battle_animation_id>1</battle_animation_id>
+        <pose>3</pose>
+      </BattlerAnimationItemSkill>
     </animation_data>
     <use_skill>F</use_skill>
     <class_set>F F F F F T T F F F F F F F F F F F F F F T T T T T T T T T T T T F F T T F F F F F F F F T T F F F F F F F F F F F T T F F F F F F F F F T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T T</class_set>
@@ -26263,7 +29084,7 @@
   </Item>
   <Item id="0548">
     <name>블루마린</name>
-    <description />
+    <description>물의 신전에서 발견된 보석</description>
     <type>0</type>
     <price>2000</price>
     <uses>1</uses>
@@ -26333,7 +29154,7 @@
   </Item>
   <Item id="0549">
     <name>머메이드의비늘</name>
-    <description />
+    <description>인어 머메이드의 비늘</description>
     <type>0</type>
     <price>2000</price>
     <uses>1</uses>
@@ -26403,7 +29224,7 @@
   </Item>
   <Item id="0550">
     <name>네레이스의홀씨</name>
-    <description />
+    <description>네레이스 꽃에서 얻을 수 있는 씨앗</description>
     <type>0</type>
     <price>2000</price>
     <uses>1</uses>
