@@ -9,6 +9,9 @@ on:
       - '**.LMT'
       - '**.lmu'
       - '**.LMU'
+      - '**.zip'
+      - '**.ZIP'
+      - 'upload/**'
       - 'data/db_parts/**'
       - 'data/lmt_parts/**'
       - 'data/map_parts/**'
@@ -91,14 +94,16 @@ jobs:
       - name: Clean liblcf source
         run: rm -rf liblcf_src
 
-      - name: Convert, Split & Rebuild All (LDB/LMT/LMU)
+      - name: Convert, Split & Rebuild All (ZIP/LDB/LMT/LMU)
         run: |
           python3 - << 'EOF'
-          import os, glob, shutil, subprocess
+          import os, glob, shutil, subprocess, zipfile
           import xml.etree.ElementTree as ET
 
           os.makedirs("release_out", exist_ok=True)
           os.makedirs("data", exist_ok=True)
+          os.makedirs("upload", exist_ok=True)
+          os.makedirs("_unzip_tmp", exist_ok=True)
           summary = []
           uploaded_any = False
           type_tags = []
@@ -109,10 +114,57 @@ jobs:
               with open(fp, "w", encoding="utf-8") as o:
                   o.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(el, encoding="unicode"))
 
-          all_files = sorted(p for p in glob.glob("**/*", recursive=True) if os.path.isfile(p) and not p.startswith(("data/db_parts/", "data/lmt_parts/", "data/map_parts/", "db_parts/", "lmt_parts/", "map_parts/", "release_out/", ".git/")))
-          ldb_files = [p for p in all_files if p.lower().endswith(".ldb")]
-          lmt_files = [p for p in all_files if p.lower().endswith(".lmt")]
-          lmu_files = [p for p in all_files if p.lower().endswith(".lmu")]
+          def move_into_upload(candidates):
+              moved = []
+              for src in candidates:
+                  if not os.path.exists(src):
+                      continue
+                  base = os.path.basename(src)
+                  dst = os.path.join("upload", base)
+                  if os.path.abspath(src) != os.path.abspath(dst):
+                      if os.path.exists(dst):
+                          os.remove(dst)
+                      shutil.move(src, dst)
+                  moved.append(dst)
+              return sorted(moved)
+
+          base_files = [
+              p for p in glob.glob("**/*", recursive=True)
+              if os.path.isfile(p)
+              and not p.startswith(("data/db_parts/", "data/lmt_parts/", "data/map_parts/", "db_parts/", "lmt_parts/", "map_parts/", "release_out/", "_unzip_tmp/", ".git/"))
+          ]
+
+          zip_files = [p for p in base_files if p.lower().endswith(".zip")]
+          extracted_targets = []
+          for zp in zip_files:
+              uploaded_any = True
+              try:
+                  with zipfile.ZipFile(zp, "r") as zf:
+                      for info in zf.infolist():
+                          if info.is_dir():
+                              continue
+                          fname = os.path.basename(info.filename)
+                          if fname.lower().endswith((".ldb", ".lmt", ".lmu")):
+                              out_path = os.path.join("_unzip_tmp", fname)
+                              with zf.open(info) as src_f, open(out_path, "wb") as dst_f:
+                                  shutil.copyfileobj(src_f, dst_f)
+                              extracted_targets.append(out_path)
+              except zipfile.BadZipFile:
+                  summary.append(f"* 주의: 손상된 ZIP 파일 건너뜀 ({os.path.basename(zp)})")
+              if os.path.exists(zp):
+                  os.remove(zp)
+
+          raw_candidates = [
+              p for p in base_files
+              if not p.lower().endswith(".zip") and p.lower().endswith((".ldb", ".lmt", ".lmu"))
+          ] + extracted_targets
+
+          isolated_files = move_into_upload(raw_candidates)
+          shutil.rmtree("_unzip_tmp", ignore_errors=True)
+
+          ldb_files = [p for p in isolated_files if p.lower().endswith(".ldb")]
+          lmt_files = [p for p in isolated_files if p.lower().endswith(".lmt")]
+          lmu_files = [p for p in isolated_files if p.lower().endswith(".lmu")]
 
           if ldb_files:
               uploaded_any = True
@@ -199,9 +251,11 @@ jobs:
                       rel = f"{idx:02d}_{ch.tag}.xml"
                       order.append(rel); save_xml(ch, os.path.join(m_dir, rel))
               open(os.path.join(m_dir, "manifest.txt"), "w", encoding="utf-8").write("\n".join(order))
-              summary.append(f"* 맵 수정/추가: {name}")
               os.remove(target)
               if os.path.exists(emu): os.remove(emu)
+
+          if lmu_files:
+              summary.append(f"* 맵 수정/추가: {len(lmu_files)}개 파일 처리됨")
 
           if uploaded_any:
               raw_msg = subprocess.run(["git", "log", "-1", "--pretty=%B"], capture_output=True, text=True, encoding="utf-8").stdout.strip()
@@ -302,7 +356,7 @@ jobs:
               BR_PREFIX=$(cat branch_prefix.txt)
               rm -f branch_prefix.txt
             fi
-            git add data/db_parts data/lmt_parts data/map_parts 2>/dev/null || true
+            git add upload data/db_parts data/lmt_parts data/map_parts 2>/dev/null || true
             git add -u
             if ! git diff --quiet || ! git diff --staged --quiet; then
               if [ "$BR" = "main" ]; then
@@ -344,6 +398,12 @@ jobs:
               send_discord "$MSG_CONF"
             fi
           fi
+
+      - name: Clean upload folder on failure or completion
+        if: always()
+        run: |
+          rm -rf upload _unzip_tmp
+          mkdir -p upload
 
       - name: Notify Discord on Failure
         if: failure()
