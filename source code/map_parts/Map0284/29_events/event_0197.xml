@@ -9,7 +9,7 @@
         <EventPageCondition>
           <flags>
             <EventPageCondition_Flags>
-              <switch_a>T</switch_a>
+              <switch_a>F</switch_a>
               <switch_b>F</switch_b>
               <variable>F</variable>
               <item>F</item>
@@ -18,7 +18,7 @@
               <timer2>F</timer2>
             </EventPageCondition_Flags>
           </flags>
-          <switch_a_id>1083</switch_a_id>
+          <switch_a_id>1</switch_a_id>
           <switch_b_id>1</switch_b_id>
           <variable_id>1</variable_id>
           <variable_value>0</variable_value>
@@ -34,13 +34,13 @@
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
-      <move_type>1</move_type>
-      <move_frequency>8</move_frequency>
-      <trigger>1</trigger>
+      <move_type>0</move_type>
+      <move_frequency>3</move_frequency>
+      <trigger>3</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
       <animation_type>0</animation_type>
-      <move_speed>4</move_speed>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -50,46 +50,130 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>10110</code>
+          <code>12010</code>
           <indent>0</indent>
-          <string>- 무언가 떨어져있다. -</string>
-          <parameters />
+          <string />
+          <parameters>0 1383 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10140</code>
-          <indent>0</indent>
-          <string>줍는다/줍지 않는다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>0</indent>
-          <string>줍는다</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>1</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>1</indent>
-          <string>- \c[4]'도장'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
+          <code>12010</code>
           <indent>1</indent>
           <string />
-          <parameters>0 0 2668 0 1</parameters>
+          <parameters>0 1384 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12320</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
         </EventCommand>
         <EventCommand>
           <code>10210</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 1391 1391 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 265 265 0 3 1 2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>2</indent>
+          <string />
+          <parameters>1 265 0 1 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 1391 1391 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>3</indent>
+          <string />
+          <parameters>1 265 0 2 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12320</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
           <indent>1</indent>
           <string />
-          <parameters>0 1084 1084 0</parameters>
+          <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -98,10 +182,16 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20140</code>
+          <code>22010</code>
           <indent>0</indent>
-          <string>줍지 않는다</string>
-          <parameters>1</parameters>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12320</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -110,7 +200,7 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20141</code>
+          <code>22011</code>
           <indent>0</indent>
           <string />
           <parameters />
@@ -131,7 +221,7 @@
               <timer2>F</timer2>
             </EventPageCondition_Flags>
           </flags>
-          <switch_a_id>2227</switch_a_id>
+          <switch_a_id>1391</switch_a_id>
           <switch_b_id>1</switch_b_id>
           <variable_id>1</variable_id>
           <variable_value>0</variable_value>
@@ -142,18 +232,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 칩셋12</character_name>
-      <character_index>3</character_index>
+      <character_name>어둠의전설 주인공 투구착용10</character_name>
+      <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
-      <move_type>0</move_type>
+      <move_type>4</move_type>
       <move_frequency>8</move_frequency>
       <trigger>1</trigger>
-      <layer>0</layer>
+      <layer>1</layer>
       <overlap_forbidden>F</overlap_forbidden>
       <animation_type>0</animation_type>
-      <move_speed>4</move_speed>
+      <move_speed>3</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -163,100 +253,82 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>12010</code>
+          <code>10130</code>
           <indent>0</indent>
-          <string />
-          <parameters>0 1083 0 0 0 1</parameters>
+          <string>알세이드스</string>
+          <parameters>0 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>1</indent>
-          <string>- 무언가 떨어져있다. -</string>
+          <indent>0</indent>
+          <string>[메데니아 자경단 : 검투사(남)]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10140</code>
-          <indent>1</indent>
-          <string>줍는다/줍지 않는다</string>
-          <parameters>2</parameters>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>안녕하십니까. 메데니아 자경단</string>
+          <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20140</code>
-          <indent>1</indent>
-          <string>줍는다</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>2</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50 0 0</parameters>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>일원 입니다.</string>
+          <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>2</indent>
-          <string>- \c[4]'도장'\c[0]을 얻다. -</string>
+          <indent>0</indent>
+          <string>[메데니아 자경단 : 검투사(남)]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10320</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 0 2668 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 1084 1084 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
+          <code>20110</code>
+          <indent>0</indent>
+          <string>당신은 현재 마이소시아 대륙의</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20140</code>
-          <indent>1</indent>
-          <string>줍지 않는다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
+          <code>20110</code>
+          <indent>0</indent>
+          <string>호엔은행에서 불법도박 행위로</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20141</code>
-          <indent>1</indent>
-          <string />
+          <code>20110</code>
+          <indent>0</indent>
+          <string>수배되어 있습니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
+          <code>10110</code>
+          <indent>0</indent>
+          <string>[메데니아 자경단 : 검투사(남)]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>22010</code>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>당신을 불법도박 혐의로 긴급</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>체포합니다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10810</code>
           <indent>0</indent>
           <string />
-          <parameters />
+          <parameters>326 7 10 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
+          <code>10130</code>
           <indent>0</indent>
           <string />
-          <parameters />
+          <parameters>0 0 0</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -274,7 +346,7 @@
               <timer2>F</timer2>
             </EventPageCondition_Flags>
           </flags>
-          <switch_a_id>1084</switch_a_id>
+          <switch_a_id>1384</switch_a_id>
           <switch_b_id>1</switch_b_id>
           <variable_id>1</variable_id>
           <variable_value>0</variable_value>
@@ -290,13 +362,13 @@
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
-      <move_type>0</move_type>
+      <move_type>4</move_type>
       <move_frequency>8</move_frequency>
-      <trigger>0</trigger>
+      <trigger>1</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
       <animation_type>0</animation_type>
-      <move_speed>4</move_speed>
+      <move_speed>3</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
