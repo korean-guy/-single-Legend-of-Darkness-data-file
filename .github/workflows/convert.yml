@@ -21,6 +21,14 @@ on:
       - '**.008'
       - '**.009'
       - '**.010'
+      - '**.011'
+      - '**.012'
+      - '**.013'
+      - '**.014'
+      - '**.015'
+      - '**.016'
+      - '**.017'
+      - '**.018'
       - 'game data/**'
       - 'upload/**'
       - 'source code/db_parts/**'
@@ -158,10 +166,10 @@ jobs:
           protected_exact = {"README.md", ".gitignore"}
 
           base_files = [
-              p for p in glob.glob("**/*", recursive=True)
+              p.replace("\\", "/") for p in glob.glob("**", recursive=True)
               if os.path.isfile(p)
-              and not p.startswith(protected_prefixes)
-              and p not in protected_exact
+              and not p.replace("\\", "/").startswith(protected_prefixes)
+              and p.replace("\\", "/") not in protected_exact
           ]
 
           # 분할 압축(.001, .002 등) 병합
@@ -179,18 +187,21 @@ jobs:
                   merged_path = os.path.join("_unzip_tmp", os.path.basename(base_zip))
                   with open(merged_path, "wb") as out_f:
                       for _, part_path in parts:
-                          with open(part_path, "rb") as in_f:
-                              shutil.copyfileobj(in_f, out_f)
-                          os.remove(part_path)
+                          if os.path.exists(part_path):
+                              with open(part_path, "rb") as in_f:
+                                  shutil.copyfileobj(in_f, out_f)
+                              os.remove(part_path)
                   if os.path.exists(base_zip):
                       os.remove(base_zip)
-                  merged_zips.append((merged_path, base_zip.replace("\\", "/").startswith("game data/")))
+                  merged_zips.append((merged_path, base_zip.startswith("game data/")))
 
-          zip_files = [(p, p.replace("\\", "/").startswith("game data/")) for p in base_files if p.lower().endswith(".zip")] + merged_zips
+          zip_files = [(p, p.startswith("game data/")) for p in base_files if p.lower().endswith(".zip")] + merged_zips
           extracted_data_targets = []
           extracted_gamedata_targets = []
 
           for zp, from_gamedata_dir in zip_files:
+              if not os.path.exists(zp):
+                  continue
               uploaded_any = True
               try:
                   with zipfile.ZipFile(zp, "r") as zf:
@@ -229,12 +240,18 @@ jobs:
 
           raw_data_candidates = [
               p for p in base_files
-              if not p.lower().endswith(".zip") and not re.search(r"\.\d{3,}$", p) and p.lower().endswith(DATA_EXTS)
+              if os.path.exists(p)
+              and not p.lower().endswith(".zip")
+              and not re.search(r"\.\d{3,}$", p)
+              and p.lower().endswith(DATA_EXTS)
           ] + extracted_data_targets
 
           raw_gamedata_candidates = [
               p for p in base_files
-              if not p.lower().endswith(".zip") and not re.search(r"\.\d{3,}$", p) and not p.lower().endswith(DATA_EXTS)
+              if os.path.exists(p)
+              and not p.lower().endswith(".zip")
+              and not re.search(r"\.\d{3,}$", p)
+              and not p.lower().endswith(DATA_EXTS)
           ] + extracted_gamedata_targets
 
           isolated_data_files = move_into_upload(raw_data_candidates)
@@ -422,10 +439,12 @@ jobs:
           if has_maps:
               shutil.make_archive("release_assets/maps", "zip", "release_maps")
 
-          # 전체 패키지: Legend of Darkness.zip
-          for p in glob.glob("game data/**/*", recursive=True):
+          # 전체 패키지: Legend of Darkness.zip (분할조각 및 잔여 zip 제외)
+          for p in glob.glob("game data/**", recursive=True):
               if os.path.isfile(p):
-                  rel_p = os.path.relpath(p, "game data")
+                  rel_p = os.path.relpath(p, "game data").replace("\\", "/")
+                  if rel_p.lower().endswith(".zip") or re.search(r"\.\d{3,}$", rel_p):
+                      continue
                   dst_p = os.path.join("_pkg_tmp", rel_p)
                   os.makedirs(os.path.dirname(dst_p), exist_ok=True)
                   shutil.copy2(p, dst_p)
@@ -438,7 +457,7 @@ jobs:
           for lmu_src in sorted(glob.glob("release_maps/*.lmu")):
               shutil.copy2(lmu_src, os.path.join("_pkg_tmp", os.path.basename(lmu_src)))
 
-          if any(os.path.isfile(p) for p in glob.glob("_pkg_tmp/**/*", recursive=True)):
+          if any(os.path.isfile(p) for p in glob.glob("_pkg_tmp/**", recursive=True)):
               shutil.make_archive("release_assets/Legend of Darkness", "zip", "_pkg_tmp")
 
           # 추가/수정된 파일만 폴더 경로 유지하여 update file.zip 생성
@@ -453,7 +472,9 @@ jobs:
 
               for cp in changed_paths:
                   if cp.startswith("game data/") and os.path.isfile(cp):
-                      rel_p = os.path.relpath(cp, "game data")
+                      rel_p = os.path.relpath(cp, "game data").replace("\\", "/")
+                      if rel_p.lower().endswith(".zip") or re.search(r"\.\d{3,}$", rel_p):
+                          continue
                       dst_p = os.path.join("_diff_pkg_tmp", rel_p)
                       os.makedirs(os.path.dirname(dst_p), exist_ok=True)
                       shutil.copy2(cp, dst_p)
