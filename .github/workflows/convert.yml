@@ -11,6 +11,19 @@ on:
       - '**.LMU'
       - '**.zip'
       - '**.ZIP'
+      - '**.png'
+      - '**.PNG'
+      - '**.jpg'
+      - '**.JPG'
+      - '**.jpeg'
+      - '**.JPEG'
+      - '**.bmp'
+      - '**.BMP'
+      - '**.gif'
+      - '**.GIF'
+      - '**.webp'
+      - '**.WEBP'
+      - 'image/**'
       - 'upload/**'
       - 'data/db_parts/**'
       - 'data/lmt_parts/**'
@@ -94,7 +107,7 @@ jobs:
       - name: Clean liblcf source
         run: rm -rf liblcf_src
 
-      - name: Convert, Split & Rebuild All (ZIP/LDB/LMT/LMU)
+      - name: Convert, Split & Rebuild All (ZIP/LDB/LMT/LMU/IMG)
         run: |
           python3 - << 'EOF'
           import os, glob, shutil, subprocess, zipfile
@@ -103,11 +116,16 @@ jobs:
           os.makedirs("release_out", exist_ok=True)
           os.makedirs("release_maps", exist_ok=True)
           os.makedirs("data", exist_ok=True)
+          os.makedirs("image", exist_ok=True)
           os.makedirs("upload", exist_ok=True)
+          os.makedirs("upload/image", exist_ok=True)
           os.makedirs("_unzip_tmp", exist_ok=True)
           summary = []
           uploaded_any = False
           type_tags = []
+
+          IMG_EXTS = (".png", ".jpg", ".jpeg", ".bmp", ".gif", ".webp")
+          DATA_EXTS = (".ldb", ".lmt", ".lmu")
 
           def save_xml(el, fp):
               os.makedirs(os.path.dirname(fp), exist_ok=True)
@@ -115,13 +133,15 @@ jobs:
               with open(fp, "w", encoding="utf-8") as o:
                   o.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(el, encoding="unicode"))
 
-          def move_into_upload(candidates):
+          def move_into_upload(candidates, sub_dir=""):
               moved = []
+              target_root = os.path.join("upload", sub_dir) if sub_dir else "upload"
+              os.makedirs(target_root, exist_ok=True)
               for src in candidates:
                   if not os.path.exists(src):
                       continue
                   base = os.path.basename(src)
-                  dst = os.path.join("upload", base)
+                  dst = os.path.join(target_root, base)
                   if os.path.abspath(src) != os.path.abspath(dst):
                       if os.path.exists(dst):
                           os.remove(dst)
@@ -132,11 +152,21 @@ jobs:
           base_files = [
               p for p in glob.glob("**/*", recursive=True)
               if os.path.isfile(p)
-              and not p.startswith(("data/db_parts/", "data/lmt_parts/", "data/map_parts/", "db_parts/", "lmt_parts/", "map_parts/", "release_out/", "release_maps/", "_unzip_tmp/", ".git/"))
+              and not p.startswith((
+                  "data/db_parts/", "data/lmt_parts/", "data/map_parts/",
+                  "db_parts/", "lmt_parts/", "map_parts/",
+                  "image/", "upload/", "release_out/", "release_maps/", "_unzip_tmp/", ".git/"
+              ))
+          ]
+
+          image_folder_files = [
+              p for p in glob.glob("image/**/*", recursive=True)
+              if os.path.isfile(p) and p.lower().endswith(IMG_EXTS)
           ]
 
           zip_files = [p for p in base_files if p.lower().endswith(".zip")]
-          extracted_targets = []
+          extracted_data_targets = []
+          extracted_img_targets = []
           for zp in zip_files:
               uploaded_any = True
               try:
@@ -145,27 +175,39 @@ jobs:
                           if info.is_dir():
                               continue
                           fname = os.path.basename(info.filename)
-                          if fname.lower().endswith((".ldb", ".lmt", ".lmu")):
+                          low = fname.lower()
+                          if low.endswith(DATA_EXTS):
                               out_path = os.path.join("_unzip_tmp", fname)
                               with zf.open(info) as src_f, open(out_path, "wb") as dst_f:
                                   shutil.copyfileobj(src_f, dst_f)
-                              extracted_targets.append(out_path)
+                              extracted_data_targets.append(out_path)
+                          elif low.endswith(IMG_EXTS):
+                              out_path = os.path.join("_unzip_tmp", fname)
+                              with zf.open(info) as src_f, open(out_path, "wb") as dst_f:
+                                  shutil.copyfileobj(src_f, dst_f)
+                              extracted_img_targets.append(out_path)
               except zipfile.BadZipFile:
                   summary.append(f"* 주의: 손상된 ZIP 파일 건너뜀 ({os.path.basename(zp)})")
               if os.path.exists(zp):
                   os.remove(zp)
 
-          raw_candidates = [
+          raw_data_candidates = [
               p for p in base_files
-              if not p.lower().endswith(".zip") and p.lower().endswith((".ldb", ".lmt", ".lmu"))
-          ] + extracted_targets
+              if not p.lower().endswith(".zip") and p.lower().endswith(DATA_EXTS)
+          ] + extracted_data_targets
 
-          isolated_files = move_into_upload(raw_candidates)
+          raw_img_candidates = [
+              p for p in base_files
+              if not p.lower().endswith(".zip") and p.lower().endswith(IMG_EXTS)
+          ] + extracted_img_targets
+
+          isolated_data_files = move_into_upload(raw_data_candidates)
+          isolated_img_files = move_into_upload(raw_img_candidates, "image")
           shutil.rmtree("_unzip_tmp", ignore_errors=True)
 
-          ldb_files = [p for p in isolated_files if p.lower().endswith(".ldb")]
-          lmt_files = [p for p in isolated_files if p.lower().endswith(".lmt")]
-          lmu_files = [p for p in isolated_files if p.lower().endswith(".lmu")]
+          ldb_files = [p for p in isolated_data_files if p.lower().endswith(".ldb")]
+          lmt_files = [p for p in isolated_data_files if p.lower().endswith(".lmt")]
+          lmu_files = [p for p in isolated_data_files if p.lower().endswith(".lmu")]
 
           if ldb_files:
               uploaded_any = True
@@ -258,6 +300,16 @@ jobs:
           if lmu_files:
               summary.append(f"* 맵 수정/추가: {len(lmu_files)}개 파일 처리됨")
 
+          if isolated_img_files:
+              uploaded_any = True
+              if "IMG" not in type_tags:
+                  type_tags.append("IMG")
+              for img_src in isolated_img_files:
+                  if os.path.exists(img_src):
+                      dst_img = os.path.join("image", os.path.basename(img_src))
+                      shutil.move(img_src, dst_img)
+              summary.append(f"* 이미지 추가/갱신: {len(isolated_img_files)}개 파일 (image/)")
+
           if uploaded_any:
               raw_msg = subprocess.run(["git", "log", "-1", "--pretty=%B"], capture_output=True, text=True, encoding="utf-8").stdout.strip()
               lines = [l.strip() for l in raw_msg.splitlines() if l.strip()]
@@ -325,6 +377,10 @@ jobs:
 
           if has_maps:
               shutil.make_archive("release_out/maps", "zip", "release_maps")
+
+          final_imgs = [p for p in glob.glob("image/**/*", recursive=True) if os.path.isfile(p)]
+          if final_imgs:
+              shutil.make_archive("release_out/images", "zip", "image")
           EOF
 
       - name: Commit, Auto PR & Release All
@@ -362,7 +418,7 @@ jobs:
               BR_PREFIX=$(cat branch_prefix.txt)
               rm -f branch_prefix.txt
             fi
-            git add upload data/db_parts data/lmt_parts data/map_parts 2>/dev/null || true
+            git add upload image data/db_parts data/lmt_parts data/map_parts 2>/dev/null || true
             git add -u
             if ! git diff --quiet || ! git diff --staged --quiet; then
               if [ "$BR" = "main" ]; then
@@ -390,7 +446,7 @@ jobs:
             fi
           elif [ "$BR" = "main" ] && [ -n "$(ls -A release_out 2>/dev/null)" ]; then
             gh release delete latest --yes || true
-            gh release create latest release_out/* --title "Latest RPG Maker Data" --notes "PR 병합이 완료된 최신 데이터입니다. (RPG_RT.ldb, RPG_RT.lmt 개별 파일 및 maps.zip 압축파일)"
+            gh release create latest release_out/* --title "Latest RPG Maker Data" --notes "PR 병합이 완료된 최신 데이터입니다. (RPG_RT.ldb, RPG_RT.lmt 개별 파일 및 maps.zip, images.zip 압축파일)"
             MSG_REL="[RPG Maker] 메인(main) 병합 완료! 최신 릴리스(latest) 파일이 갱신되었습니다.
           - 다운로드: $REPO_URL/releases/tag/latest"
             send_discord "$MSG_REL"
@@ -409,7 +465,7 @@ jobs:
         if: always()
         run: |
           rm -rf upload release_maps _unzip_tmp
-          mkdir -p upload
+          mkdir -p upload upload/image
 
       - name: Notify Discord on Failure
         if: failure()
