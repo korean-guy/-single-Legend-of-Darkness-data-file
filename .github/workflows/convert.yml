@@ -11,6 +11,16 @@ on:
       - '**.LMU'
       - '**.zip'
       - '**.ZIP'
+      - '**.001'
+      - '**.002'
+      - '**.003'
+      - '**.004'
+      - '**.005'
+      - '**.006'
+      - '**.007'
+      - '**.008'
+      - '**.009'
+      - '**.010'
       - 'game data/**'
       - 'upload/**'
       - 'source code/db_parts/**'
@@ -95,10 +105,10 @@ jobs:
       - name: Clean liblcf source
         run: rm -rf liblcf_src
 
-      - name: Convert, Split & Rebuild All (ZIP/LDB/LMT/LMU/GAME_DATA)
+      - name: Convert, Split & Rebuild All (SPLIT-ZIP/LDB/LMT/LMU/GAME_DATA)
         run: |
           python3 - << 'EOF'
-          import os, glob, shutil, subprocess, zipfile
+          import os, glob, re, shutil, subprocess, zipfile
           import xml.etree.ElementTree as ET
 
           os.makedirs("release_out", exist_ok=True)
@@ -153,13 +163,34 @@ jobs:
               and p not in protected_exact
           ]
 
-          zip_files = [p for p in base_files if p.lower().endswith(".zip")]
+          # 분할 압축(.001, .002 등 또는 .part1.zip 등) 병합
+          split_groups = {}
+          for p in base_files:
+              m = re.match(r"^(.*?\.zip)\.(\d{3,})$", p, re.IGNORECASE)
+              if m:
+                  split_groups.setdefault(m.group(1), []).append((int(m.group(2)), p))
+
+          merged_zips = []
+          for base_zip, parts in split_groups.items():
+              parts.sort(key=lambda x: x[0])
+              if parts[0][0] == 1:
+                  uploaded_any = True
+                  merged_path = os.path.join("_unzip_tmp", os.path.basename(base_zip))
+                  with open(merged_path, "wb") as out_f:
+                      for _, part_path in parts:
+                          with open(part_path, "rb") as in_f:
+                              shutil.copyfileobj(in_f, out_f)
+                          os.remove(part_path)
+                  if os.path.exists(base_zip):
+                      os.remove(base_zip)
+                  merged_zips.append((merged_path, base_zip.replace("\\", "/").startswith("game data/")))
+
+          zip_files = [(p, p.replace("\\", "/").startswith("game data/")) for p in base_files if p.lower().endswith(".zip")] + merged_zips
           extracted_data_targets = []
           extracted_gamedata_targets = []
 
-          for zp in zip_files:
+          for zp, from_gamedata_dir in zip_files:
               uploaded_any = True
-              from_gamedata_dir = zp.replace("\\", "/").startswith("game data/")
               try:
                   with zipfile.ZipFile(zp, "r") as zf:
                       for info in zf.infolist():
@@ -197,12 +228,12 @@ jobs:
 
           raw_data_candidates = [
               p for p in base_files
-              if not p.lower().endswith(".zip") and p.lower().endswith(DATA_EXTS)
+              if not p.lower().endswith(".zip") and not re.search(r"\.\d{3,}$", p) and p.lower().endswith(DATA_EXTS)
           ] + extracted_data_targets
 
           raw_gamedata_candidates = [
               p for p in base_files
-              if not p.lower().endswith(".zip") and not p.lower().endswith(DATA_EXTS)
+              if not p.lower().endswith(".zip") and not re.search(r"\.\d{3,}$", p) and not p.lower().endswith(DATA_EXTS)
           ] + extracted_gamedata_targets
 
           isolated_data_files = move_into_upload(raw_data_candidates)
