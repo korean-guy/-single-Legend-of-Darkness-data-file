@@ -1,0 +1,4442 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Event id="0041">
+  <name>즈이[npc]</name>
+  <x>21</x>
+  <y>15</y>
+  <pages>
+    <EventPage id="0001">
+      <condition>
+        <EventPageCondition>
+          <flags>
+            <EventPageCondition_Flags>
+              <switch_a>T</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <item>F</item>
+              <actor>F</actor>
+              <timer>F</timer>
+              <timer2>F</timer2>
+            </EventPageCondition_Flags>
+          </flags>
+          <switch_a_id>2197</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <item_id>1</item_id>
+          <actor_id>1</actor_id>
+          <timer_sec>0</timer_sec>
+          <timer2_sec>0</timer2_sec>
+          <compare_operator>1</compare_operator>
+        </EventPageCondition>
+      </condition>
+      <character_name>어둠의전설 NPC3</character_name>
+      <character_index>7</character_index>
+      <character_direction>2</character_direction>
+      <character_pattern>1</character_pattern>
+      <translucent>F</translucent>
+      <move_type>0</move_type>
+      <move_frequency>3</move_frequency>
+      <trigger>0</trigger>
+      <layer>1</layer>
+      <overlap_forbidden>F</overlap_forbidden>
+      <animation_type>0</animation_type>
+      <move_speed>3</move_speed>
+      <move_route>
+        <MoveRoute>
+          <move_commands />
+          <repeat>T</repeat>
+          <skippable>F</skippable>
+        </MoveRoute>
+      </move_route>
+      <event_commands>
+        <EventCommand>
+          <code>12010</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 2507 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>- 악마 모습으로 NPC와 대화할 수 없습니다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>40 40 40 40 10 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>가-대화창</string>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>118. 즈이 가공 딜란_출력</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>그대가 솜누스로 가는 길의</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>발록을 저지한 마이소시아의</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>대 영웅인가?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>반갑네. 난 \c[4]'즈이'\c[0]라고 하는</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>마이소시아 최고의</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>대장장이 중 한 사람이지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>자네에게 최강의 무기와 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>방패를 만들어 주기 위해 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>이곳으로 급히 오게 됐다네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>자네가 원하는 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>일을 선택해주게.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>1</indent>
+          <string>최강의 무기를 만들어주세요., 메타트론의실드 업그레이드, 취소</string>
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>최강의 무기를 만들어주세요.</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>이번에 발록의뿔을 발견했다지?..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>아주 귀중한 재료를 얻었구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>좋아, 우선 재료의 베이스가 되는 \c[4]발록의뿔\c[0],</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>그리고 엔다리온 지방에서 얻을 수 있는 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>자네 직업에 맞는 \c[4]에이션트 무기,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>마지막으로 뮤레칸의역습 던전에서</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>구하여 최강으로 강화한 \c[4]뮤레칸 무기(+5)\c[0],</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>이렇게 총 3개가 필요하다네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>2</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>재료를 모두 모았다면 지금</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>내가 자네의 무기를 업그레이드</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>해도 되겠는가?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>2</indent>
+          <string>예/아니오</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>2</indent>
+          <string>예</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>3</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>재료를 확인하기전에 자네의</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>무기를 먼저 해제시키겠네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 2144 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10450</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 548</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 549</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 550</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 551</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 552</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 553</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 554</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 555</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 555</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 1234</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 1235</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 1236</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 1237</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>3</indent>
+          <string />
+          <parameters>4 100 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>4</indent>
+          <string />
+          <parameters>4 2968 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>5</indent>
+          <string />
+          <parameters>4 932 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>6</indent>
+          <string />
+          <parameters>4 667 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>잠시 기다려보게..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>    쾅쾅.. 쿵쿵... 쾅쾅쾅!... 쾅!..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>7</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>자네에게 최강의검 \c[4]'메타트론워리어소드'\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>를 만들어줬네. 잘 사용하게나!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>7</indent>
+          <string />
+          <parameters>1 0 2968 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>7</indent>
+          <string />
+          <parameters>1 0 932 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>7</indent>
+          <string />
+          <parameters>1 0 667 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>7</indent>
+          <string />
+          <parameters>0 0 2970 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>6</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>4</indent>
+          <string />
+          <parameters>4 101 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>5</indent>
+          <string />
+          <parameters>4 2968 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>6</indent>
+          <string />
+          <parameters>4 935 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>7</indent>
+          <string />
+          <parameters>4 692 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>재료를 확인하기전에 자네의</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>무기를 먼저 해제시키겠네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>8</indent>
+          <string />
+          <parameters>0 2144 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10450</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 548</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 549</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 550</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 551</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 552</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 553</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 554</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 555</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 555</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 1234</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 1235</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 1236</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 1 1 0 1237</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>잠시 기다려보게..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>    쾅쾅.. 쿵쿵... 쾅쾅쾅!... 쾅!..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>8</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>자네에게 최강의 무기 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>\c[4]'메타트론로그디그'\c[0]를</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>만들어줬네. 잘 사용하게나!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>8</indent>
+          <string />
+          <parameters>1 0 2968 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>8</indent>
+          <string />
+          <parameters>1 0 935 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>8</indent>
+          <string />
+          <parameters>1 0 692 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>8</indent>
+          <string />
+          <parameters>0 0 2971 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>6</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>5</indent>
+          <string />
+          <parameters>4 102 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>6</indent>
+          <string />
+          <parameters>4 2968 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>7</indent>
+          <string />
+          <parameters>4 938 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>8</indent>
+          <string />
+          <parameters>4 717 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>재료를 확인하기전에 자네의</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>무기를 먼저 해제시키겠네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>9</indent>
+          <string />
+          <parameters>0 2144 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10450</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 548</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 549</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 550</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 551</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 552</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 553</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 554</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 555</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 555</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 1234</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 1235</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 1236</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 1 1 0 1237</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>잠시 기다려보게..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>    쾅쾅.. 쿵쿵... 쾅쾅쾅!... 쾅!..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>9</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>자네에게 최강의 스태프 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>\c[4]'메타트론매지션스태프'\c[0]를</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>만들어줬네. 잘 사용하게나!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 0 2968 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 0 938 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 0 717 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>9</indent>
+          <string />
+          <parameters>0 0 2972 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>6</indent>
+          <string />
+          <parameters>4 103 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>7</indent>
+          <string />
+          <parameters>4 2968 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>8</indent>
+          <string />
+          <parameters>4 941 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>9</indent>
+          <string />
+          <parameters>4 742 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>10</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>재료를 확인하기전에 자네의</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>무기를 먼저 해제시키겠네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>10</indent>
+          <string />
+          <parameters>0 2144 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10450</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 548</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 549</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 550</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 551</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 552</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 553</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 554</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 555</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 555</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 1234</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 1235</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 1236</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 1 1 0 1237</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>10</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>잠시 기다려보게..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>    쾅쾅.. 쿵쿵... 쾅쾅쾅!... 쾅!..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>10</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>10</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>자네에게 최강의 완드 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>\c[4]'메타트론클레릭완드'\c[0]를 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>만들어줬네. 잘 사용하게나!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 0 2968 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 0 941 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 0 742 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>10</indent>
+          <string />
+          <parameters>0 0 2973 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>10</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>7</indent>
+          <string />
+          <parameters>4 104 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>8</indent>
+          <string />
+          <parameters>4 2968 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>9</indent>
+          <string />
+          <parameters>4 944 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>10</indent>
+          <string />
+          <parameters>4 767 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>재료를 확인하기전에 자네의</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>무기를 먼저 해제시키겠네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>11</indent>
+          <string />
+          <parameters>0 2144 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>12</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10450</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 548</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 549</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 550</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 551</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 552</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 553</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 554</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 555</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 555</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 1234</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 1235</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 1236</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 1 1 0 1237</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>12</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>잠시 기다려보게..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>    쾅쾅.. 쿵쿵... 쾅쾅쾅!... 쾅!..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>11</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>자네에게 최강의 글러브 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>\c[4]'메타트론몽크글러브'\c[0]를</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>만들어줬네. 잘 사용하게나!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 2968 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 944 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 767 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>0 0 2974 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>10</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>재료가 부족하구만.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>2</indent>
+          <string>아니오</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>3</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>업그레이드가 필요하다면 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>언제든 나에게 말을걸게나.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>메타트론의실드 업그레이드</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>2</indent>
+          <string />
+          <parameters>4 16 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>3</indent>
+          <string>\c[4]- 화린은 방패를 착용할 수 없기에, </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>이 메뉴를 이용할 수 없습니다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>3</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>이번에 발록을 처치하고 파나토</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>에게서 메타트론의 힘이 담긴 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>최강의 방패를 얻었다지?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>3</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>어디.. 그 방패를 살펴보니</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>잠재력이 상당한 것 같군. </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>3</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>신의 힘이 담긴 역대 본적 없는</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>최강의 방패라 할 수 있겠어. </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>3</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>내가 조금만 손을 본다면 지금보다 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>훨씬 더 강력한 방패가 될 것 같구만!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>업그레이드를 하겠는가?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>3</indent>
+          <string>네, 아니오</string>
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>3</indent>
+          <string>네</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>4</indent>
+          <string>메타트론의실드(+2), 메타트론의실드(+3), 메타트론의실드(+4), 다음 -&gt;</string>
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>4</indent>
+          <string>메타트론의실드(+2)</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>메타트론의실드를 2강으로 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>만들기 위해선 아래의 재료가</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>필요하다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>메타트론의실드(+1) 1개, LOD수표 5개</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>스컬나이트방패 1개, 발록의뿔 1개</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>데스나이트의방패 1개</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>재료를 모두 준비해왔는가?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>5</indent>
+          <string>네, 아니오</string>
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>5</indent>
+          <string>네</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>6</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>재료를 확인하기전에,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>자네의 방패를 해제시키겠네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10450</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 1 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>6</indent>
+          <string />
+          <parameters>4 2969 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>7</indent>
+          <string />
+          <parameters>4 2968 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>8</indent>
+          <string />
+          <parameters>4 1986 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>9</indent>
+          <string />
+          <parameters>4 1985 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>10</indent>
+          <string />
+          <parameters>0 99 99 0 4 118 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 99 0 5 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>잠시 기다리게!..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string> 쿵..쿵.. 쾅쾅.. 치이익.. 쾅쾅쾅!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>11</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>\c[4]메타트론의실드(+2)\c[0]가 완성됐네!!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>잘 사용하게나!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 2969 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 1986 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 1985 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 2968 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 118 0 5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>0 0 2976 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>10</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>5</indent>
+          <string>아니오</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>6</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>재료를 모두 준비해온다면 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>언제든지 업그레이드를 해주지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>기다리고 있겠네!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>5</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>4</indent>
+          <string>메타트론의실드(+3)</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>메타트론의실드를 3강으로</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>만들기 위해선  아래의 재료가</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>필요하다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>메타트론의실드(+2) 1개, LOD수표 7개,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>블랙오피온의수염 1개, 블랙오피온의등껍질 1개,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>블랙오피온의비늘 1개, 발록의뿔 1개</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>재료를 모두 준비해왔는가?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>5</indent>
+          <string>네, 아니오</string>
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>5</indent>
+          <string>네</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>6</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>재료를 확인하기전에,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>자네의 방패를 해제시키겠네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10450</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 1 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>6</indent>
+          <string />
+          <parameters>4 2976 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>7</indent>
+          <string />
+          <parameters>4 2968 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>8</indent>
+          <string />
+          <parameters>4 541 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>9</indent>
+          <string />
+          <parameters>4 540 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>10</indent>
+          <string />
+          <parameters>4 542 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>11</indent>
+          <string />
+          <parameters>0 99 99 0 4 118 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 99 0 7 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>12</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>12</indent>
+          <string>잠시 기다리게!..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>12</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>12</indent>
+          <string> 쿵..쿵.. 쾅쾅.. 치이익.. 쾅쾅쾅!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>12</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>12</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>12</indent>
+          <string>\c[4]메타트론의실드(+3)\c[0]가 완성됐네!!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>12</indent>
+          <string>잘 사용하게나!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 0 2976 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 0 540 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 0 541 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 0 542 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 0 118 0 7</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>12</indent>
+          <string />
+          <parameters>0 0 2977 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>12</indent>
+          <string />
+          <parameters>1 0 2968 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>12</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>12</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>12</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>12</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>10</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>5</indent>
+          <string>아니오</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>6</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>재료를 모두 준비해온다면 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>언제든지 업그레이드를 해주지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>기다리고 있겠네!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>5</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>4</indent>
+          <string>메타트론의실드(+4)</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>메타트론의실드를 4강으로</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>만들기 위해선 아래의 재료가</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>필요하다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>메타트론의실드(+3) 1개, LOD수표 10개,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>엔도르퀸의채찍 1개, 케라코라의혀 1개, </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>블레이어슈즈(+1) 1개, 발록의뿔 1개</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>재료를 모두 준비해왔는가?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>5</indent>
+          <string>네, 아니오</string>
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>5</indent>
+          <string>네</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>6</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>재료를 확인하기전에,</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>자네의 방패를 해제시키겠네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10450</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 1 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>6</indent>
+          <string />
+          <parameters>4 2977 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>7</indent>
+          <string />
+          <parameters>4 2438 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>8</indent>
+          <string />
+          <parameters>4 826 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>9</indent>
+          <string />
+          <parameters>4 2443 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>10</indent>
+          <string />
+          <parameters>0 99 99 0 4 118 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>10</indent>
+          <string />
+          <parameters>1 99 0 10 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>잠시 기다리게!..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string> 쿵..쿵.. 쾅쾅.. 치이익.. 쾅쾅쾅!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>11</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>\c[4]메타트론의실드(+4)\c[0]가 완성됐네!!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>잘 사용하게나!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 2977 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 2438 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 2968 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 826 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 2443 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 118 0 10</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>0 0 2978 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>10</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>5</indent>
+          <string>아니오</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>6</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>재료를 모두 준비해온다면 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>언제든지 업그레이드를 해주지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>기다리고 있겠네!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>5</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>4</indent>
+          <string>다음 -&gt;</string>
+          <parameters>3</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>5</indent>
+          <string>메타트론의실드(+5), 취소</string>
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>5</indent>
+          <string>메타트론의실드(+5)</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>6</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>메타트론의실드를 5강으로</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>만들기 위해선 아래의 재료가</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>필요하다.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>6</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>메타트론의실드(+4) 1개, LOD수표 15개, </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>발록의뿔 1개, 에테르 50개가 필요하지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>6</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>재료를 모두 준비해왔는가?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>6</indent>
+          <string>네, 아니오</string>
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>6</indent>
+          <string>네</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>재료를 확인하기전에, </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>자네의 방패를 해제시키겠네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10450</code>
+          <indent>7</indent>
+          <string />
+          <parameters>1 1 1 1 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>7</indent>
+          <string />
+          <parameters>0 442 0 0 4 3061 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>7</indent>
+          <string />
+          <parameters>1 442 0 50 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>8</indent>
+          <string />
+          <parameters>4 2978 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>9</indent>
+          <string />
+          <parameters>0 99 99 0 4 118 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>9</indent>
+          <string />
+          <parameters>1 99 0 15 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>10</indent>
+          <string />
+          <parameters>4 2968 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>잠시 기다리게!..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string> 쿵..쿵.. 쾅쾅.. 치이익.. 쾅쾅쾅!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>11</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>\c[4]메타트론의실드(+5)\c[0]가 완성됐네!!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>잘 사용하게나!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 2978 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 2968 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 118 0 15</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>1 0 3061 0 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>11</indent>
+          <string />
+          <parameters>0 0 2979 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>11</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>11</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>10</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>10</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>재료가 부족하구만..</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>6</indent>
+          <string>아니오</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>재료를 모두 준비해온다면 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>언제든지 업그레이드를 해주지.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>기다리고 있겠네!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>6</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>5</indent>
+          <string>취소</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>5</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>4</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>3</indent>
+          <string>아니오</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>4</indent>
+          <string>\c[9][즈이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>4</indent>
+          <string>업그레이드가 필요하다면 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>4</indent>
+          <string>언제든지 나에게 말을 걸어주게나!</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>3</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string>취소</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>1</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+      </event_commands>
+    </EventPage>
+  </pages>
+</Event>
+   
