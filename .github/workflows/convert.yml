@@ -9,9 +9,9 @@ on:
       - '**.LMT'
       - '**.lmu'
       - '**.LMU'
-      - 'db_parts/**'
-      - 'lmt_parts/**'
-      - 'map_parts/**'
+      - 'data/db_parts/**'
+      - 'data/lmt_parts/**'
+      - 'data/map_parts/**'
   issues:
     types: [opened, closed]
 
@@ -98,6 +98,7 @@ jobs:
           import xml.etree.ElementTree as ET
 
           os.makedirs("release_out", exist_ok=True)
+          os.makedirs("data", exist_ok=True)
           summary = []
           uploaded_any = False
           type_tags = []
@@ -108,7 +109,7 @@ jobs:
               with open(fp, "w", encoding="utf-8") as o:
                   o.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(el, encoding="unicode"))
 
-          all_files = sorted(p for p in glob.glob("**/*", recursive=True) if os.path.isfile(p) and not p.startswith(("db_parts/", "lmt_parts/", "map_parts/", "release_out/", ".git/")))
+          all_files = sorted(p for p in glob.glob("**/*", recursive=True) if os.path.isfile(p) and not p.startswith(("data/db_parts/", "data/lmt_parts/", "data/map_parts/", "db_parts/", "lmt_parts/", "map_parts/", "release_out/", ".git/")))
           ldb_files = [p for p in all_files if p.lower().endswith(".ldb")]
           lmt_files = [p for p in all_files if p.lower().endswith(".lmt")]
           lmu_files = [p for p in all_files if p.lower().endswith(".lmu")]
@@ -123,15 +124,15 @@ jobs:
               root = ET.fromstring(open(edb, "r", encoding="utf-8").read())
               cont = root.find("Database") if root.find("Database") is not None else root
 
-              shutil.rmtree("db_parts", ignore_errors=True)
-              os.makedirs("db_parts", exist_ok=True)
+              shutil.rmtree("data/db_parts", ignore_errors=True)
+              os.makedirs("data/db_parts", exist_ok=True)
               order, CHUNK = [], 50
               for idx, ch in enumerate(cont):
                   fld = f"{idx:02d}_{ch.tag}"
                   items = list(ch)
                   if not (items and all("id" in e.attrib for e in items)) or len(items) <= CHUNK:
                       rel = f"{fld}/{ch.tag}.xml"
-                      order.append(rel); save_xml(ch, os.path.join("db_parts", rel))
+                      order.append(rel); save_xml(ch, os.path.join("data/db_parts", rel))
                   else:
                       buckets = {}
                       for e in items:
@@ -141,8 +142,8 @@ jobs:
                           c_el = ET.Element(ch.tag, ch.attrib)
                           for e in buckets[b]: c_el.append(e)
                           rel = f"{fld}/{ch.tag}_{b*CHUNK+1:04d}_{(b+1)*CHUNK:04d}.xml"
-                          order.append(rel); save_xml(c_el, os.path.join("db_parts", rel))
-              open("db_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
+                          order.append(rel); save_xml(c_el, os.path.join("data/db_parts", rel))
+              open("data/db_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
               summary.append(f"* LDB 갱신 ({os.path.basename(target)})")
               if len(ldb_files) > 1:
                   summary.append(f"* 안내: LDB {len(ldb_files)}개 중 첫 번째({os.path.basename(target)})만 반영됨")
@@ -159,13 +160,13 @@ jobs:
               root = ET.fromstring(open(emt, "r", encoding="utf-8").read())
               cont = root.find("TreeMap") if root.find("TreeMap") is not None else root
 
-              shutil.rmtree("lmt_parts", ignore_errors=True)
-              os.makedirs("lmt_parts", exist_ok=True)
+              shutil.rmtree("data/lmt_parts", ignore_errors=True)
+              os.makedirs("data/lmt_parts", exist_ok=True)
               order = []
               for idx, ch in enumerate(cont):
                   rel = f"{idx:02d}_{ch.tag}.xml"
-                  order.append(rel); save_xml(ch, os.path.join("lmt_parts", rel))
-              open("lmt_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
+                  order.append(rel); save_xml(ch, os.path.join("data/lmt_parts", rel))
+              open("data/lmt_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
               summary.append(f"* LMT 맵 트리 갱신 ({os.path.basename(target)})")
               if len(lmt_files) > 1:
                   summary.append(f"* 안내: LMT {len(lmt_files)}개 중 첫 번째({os.path.basename(target)})만 반영됨")
@@ -184,7 +185,7 @@ jobs:
               root = ET.fromstring(open(emu, "r", encoding="utf-8").read())
               cont = root.find("Map") if root.find("Map") is not None else root
 
-              m_dir = os.path.join("map_parts", map_key)
+              m_dir = os.path.join("data/map_parts", map_key)
               shutil.rmtree(m_dir, ignore_errors=True)
               os.makedirs(m_dir, exist_ok=True)
               order = []
@@ -217,11 +218,11 @@ jobs:
           else:
               open("commit_msg.txt", "w", encoding="utf-8").write("Rebuild binary files from merged XML")
 
-          if os.path.exists("db_parts/manifest.txt"):
-              order = [l.strip() for l in open("db_parts/manifest.txt", encoding="utf-8") if l.strip()]
+          if os.path.exists("data/db_parts/manifest.txt"):
+              order = [l.strip() for l in open("data/db_parts/manifest.txt", encoding="utf-8") if l.strip()]
               n_root = ET.Element("LDB"); db_node = ET.SubElement(n_root, "Database"); merged = {}
               for rel in order:
-                  fp = os.path.join("db_parts", rel)
+                  fp = os.path.join("data/db_parts", rel)
                   if os.path.exists(fp):
                       pr = ET.parse(fp).getroot()
                       if os.path.basename(rel) != f"{pr.tag}.xml":
@@ -234,18 +235,18 @@ jobs:
               subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.edb"], cwd="release_out", check=True)
               os.remove("release_out/RPG_RT.edb")
 
-          if os.path.exists("lmt_parts/manifest.txt"):
-              order = [l.strip() for l in open("lmt_parts/manifest.txt", encoding="utf-8") if l.strip()]
+          if os.path.exists("data/lmt_parts/manifest.txt"):
+              order = [l.strip() for l in open("data/lmt_parts/manifest.txt", encoding="utf-8") if l.strip()]
               n_root = ET.Element("LMT"); tm_node = ET.SubElement(n_root, "TreeMap")
               for rel in order:
-                  fp = os.path.join("lmt_parts", rel)
+                  fp = os.path.join("data/lmt_parts", rel)
                   if os.path.exists(fp): tm_node.append(ET.parse(fp).getroot())
               ET.indent(n_root, space="  ")
               open("release_out/RPG_RT.emt", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
               subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.emt"], cwd="release_out", check=True)
               os.remove("release_out/RPG_RT.emt")
 
-          for m_dir in sorted(glob.glob("map_parts/*")):
+          for m_dir in sorted(glob.glob("data/map_parts/*")):
               mf = os.path.join(m_dir, "manifest.txt")
               if os.path.exists(mf):
                   map_key = os.path.basename(m_dir)
@@ -301,7 +302,7 @@ jobs:
               BR_PREFIX=$(cat branch_prefix.txt)
               rm -f branch_prefix.txt
             fi
-            git add db_parts lmt_parts map_parts 2>/dev/null || true
+            git add data/db_parts data/lmt_parts data/map_parts 2>/dev/null || true
             git add -u
             if ! git diff --quiet || ! git diff --staged --quiet; then
               if [ "$BR" = "main" ]; then
@@ -310,61 +311,4 @@ jobs:
                 git checkout -b "$NEW_BR"
                 git commit -F commit_msg.txt
                 git push -u origin "$NEW_BR"
-                gh pr create --base main --head "$NEW_BR" --title "RPG 데이터 수정 반영 ($NEW_BR)" --body-file commit_msg.txt || true
-                MSG_PR="[RPG Maker] 새 PR이 생성되었습니다.
-          - 브랜치: $NEW_BR
-          - 요약:
-          ${SUMMARY_TEXT:-변경 내역 확인 필요}
-          - PR 목록: $REPO_URL/pulls"
-                send_discord "$MSG_PR"
-              else
-                git commit -F commit_msg.txt && git push
-                gh pr create --base main --head "$BR" --title "RPG 데이터 수정 반영 ($BR)" --body-file commit_msg.txt || true
-                MSG_UPD="[RPG Maker] 브랜치($BR)에 변경사항이 반영되고 PR이 갱신되었습니다.
-          - 요약:
-          ${SUMMARY_TEXT:-변경 내역 확인 필요}
-          - PR 목록: $REPO_URL/pulls"
-                send_discord "$MSG_UPD"
-              fi
-            fi
-          elif [ "$BR" = "main" ] && [ -n "$(ls -A release_out 2>/dev/null)" ]; then
-            gh release delete latest --yes || true
-            gh release create latest release_out/* --title "Latest RPG Maker Data" --notes "PR 병합이 완료된 최신 LDB, LMT, LMU 파일 목록입니다."
-            MSG_REL="[RPG Maker] 메인(main) 병합 완료! 최신 릴리스(latest) 파일이 갱신되었습니다.
-          - 다운로드: $REPO_URL/releases/tag/latest"
-            send_discord "$MSG_REL"
-
-            sleep 5
-            CONFLICT_LIST=$(gh pr list --state open --json number,title,mergeable,url --jq '.[] | select(.mergeable == "CONFLICTING") | "- #" + (.number|tostring) + " " + .title + " (" + .url + ")"' 2>/dev/null || true)
-            if [ -n "$CONFLICT_LIST" ]; then
-              MSG_CONF="[RPG Maker] ⚠️ 병합 충돌(Conflict) 감지!
-          방금 main 병합으로 인해 아래 PR에서 충돌이 발생했습니다. 최신 Releases 파일을 받아 다시 합쳐 주세요.
-          $CONFLICT_LIST"
-              send_discord "$MSG_CONF"
-            fi
-          fi
-
-      - name: Notify Discord on Failure
-        if: failure()
-        env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-          BR: ${{ github.ref_name }}
-        run: |
-          if [ -n "$DISCORD_WEBHOOK_URL" ]; then
-            python3 - << 'PYEOF' || true
-          import json, os, urllib.request
-          msg = (
-              f"[RPG Maker] ⚠️ 작업 실패 알림\n"
-              f"- 브랜치: {os.environ.get('BR', '')}\n"
-              f"- 로그 확인: {os.environ.get('RUN_URL', '')}"
-          )
-          payload = json.dumps({"content": msg}).encode("utf-8")
-          req = urllib.request.Request(
-              os.environ["DISCORD_WEBHOOK_URL"],
-              data=payload,
-              headers={"Content-Type": "application/json", "User-Agent": "GitHub-Actions"}
-          )
-          urllib.request.urlopen(req, timeout=10)
-          PYEOF
-          fi
+                gh pr create --base main --head "$NEW
