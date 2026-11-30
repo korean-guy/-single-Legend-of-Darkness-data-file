@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0007">
-  <name>페이[npc]</name>
+  <name>페이</name>
   <x>7</x>
   <y>9</y>
   <pages>
@@ -107,25 +107,25 @@
           <code>11110</code>
           <indent>3</indent>
           <string>가-대화창</string>
-          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>3</indent>
           <string>32. 특수기술사범</string>
-          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 37808264 37808264 24 7 0 97</parameters>
+          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 37808264 37808264 24 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>3</indent>
           <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>3</indent>
           <string />
-          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -184,8 +184,8 @@
         <EventCommand>
           <code>10140</code>
           <indent>4</indent>
-          <string />
-          <parameters>5</parameters>
+          <string>드래곤모드 [습득레벨 : 71]/피닉스모드 [습득레벨 : 86]/크래셔 [습득레벨 : 99]/취소</string>
+          <parameters>4</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
@@ -814,7 +814,7 @@
         <EventCommand>
           <code>20140</code>
           <indent>4</indent>
-          <string>완전방어 [습득레벨 : 99]</string>
+          <string>크래셔 [습득레벨 : 99]</string>
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
@@ -826,635 +826,269 @@
         <EventCommand>
           <code>20110</code>
           <indent>5</indent>
-          <string>완전방어는 퀘스트를 통해 습득이 가능</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>하다. \c[4]퀘스트 목록 -&gt; 직업\c[0] 메뉴로</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>들어가서 해당 퀘스트를 확인해보게.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string>다음 -&gt;</string>
-          <parameters>3</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>매드소울 [습득레벨 : 99]</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 1950 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>이미 내가 가르쳐주지 않았던가?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 1941 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>이미 내가 가르쳐주지 않았던가?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 1536 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자신의 HP에 비례하여 적에게 큰 데미지를 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>입히는 일격의 기술을 배우겠느냐? 배우는</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>데는 금전 30만전을 나에게 바쳐야할것이니라.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>9</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>9</indent>
-          <string>네</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>3 300000 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>수행의 길은 끝이 없는 법. 언제라도</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>어려운 일이 있으면 나를 찾아오도록</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>하게.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 1941 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10310</code>
-          <indent>11</indent>
-          <string />
-          <parameters>1 0 10000</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11210</code>
-          <indent>11</indent>
-          <string />
-          <parameters>175 10001 1 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>금전을 미처 준비하지 못했나보군..</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>9</indent>
-          <string>아니오</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>매드소울은 퀘스트를 통해 습득이 가능</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>하다. \c[4]퀘스트 목록 -&gt; 직업\c[0] 메뉴로</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>들어가서 해당 퀘스트를 확인해보게.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>크래셔 [습득레벨 : 99]</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
           <string>크래셔를 배우기 위해서는</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>'완전방어'와 '매드소울'을 꼭 배워</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>야 터득할 수 있는 기술이야.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>전사의 마지막 초필살기 크래셔라는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>기술을 배우겠느냐? 배우는데는 금전 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>100000전을 나에게 바쳐야할것이니라.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10140</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>네/아니요</string>
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>네</string>
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>7</indent>
+          <indent>6</indent>
           <string />
           <parameters>0 1951 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>8</indent>
+          <indent>7</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>8</indent>
+          <indent>7</indent>
           <string>이미 내가 가르쳐주지 않았던가?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
           <indent>7</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>22010</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>12010</code>
-          <indent>8</indent>
+          <indent>7</indent>
           <string />
           <parameters>0 1943 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>9</indent>
+          <indent>8</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>9</indent>
+          <indent>8</indent>
           <string>이미 내가 가르쳐주지 않았던가?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
           <indent>8</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>22010</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>12010</code>
-          <indent>9</indent>
+          <indent>8</indent>
           <string />
           <parameters>5 1 4 14 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>10</indent>
+          <indent>9</indent>
           <string />
           <parameters>0 1941 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>11</indent>
+          <indent>10</indent>
           <string />
           <parameters>3 100000 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>12</indent>
+          <indent>11</indent>
           <string />
           <parameters>4 27 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string>수행의 길은 끝이 없는 법. 언제라도</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string>어려운 일이 있으면 나를 찾아오도록</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string>하게.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string />
           <parameters>0 1943 1943 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10310</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string />
           <parameters>1 0 100000</parameters>
         </EventCommand>
         <EventCommand>
           <code>11210</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string />
           <parameters>175 10001 1 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>12</indent>
+          <indent>11</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string />
           <parameters>5 1 2 99 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string>수행의 길은 끝이 없는 법. 언제라도</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string>어려운 일이 있으면 나를 찾아오도록</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string>하게.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string />
           <parameters>0 1943 1943 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10310</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string />
           <parameters>1 0 100000</parameters>
         </EventCommand>
         <EventCommand>
           <code>11210</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string />
           <parameters>175 10001 1 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>14</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
           <indent>13</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>22010</code>
+          <indent>12</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string>레벨 99이상만 배울 수 있다네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>14</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>13</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
           <indent>13</indent>
           <string />
           <parameters />
@@ -1472,73 +1106,37 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>22010</code>
+          <code>22011</code>
           <indent>11</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
-          <indent>12</indent>
+          <indent>11</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>12</indent>
+          <indent>11</indent>
           <string>금전을 미처 준비하지 못했나보군..</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>12</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>'완전방어'와 '매드소울' 두 기술을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아직 배우지 못했으니 이 기술은 가</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>르쳐 줄 수 없네.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
           <indent>11</indent>
           <string />
           <parameters />
@@ -1604,6 +1202,42 @@
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>22010</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string>\c[9][페이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>'완전방어'와 '매드소울' 두 기술을</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>아직 배우지 못했으니 이 기술은 가</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>르쳐 줄 수 없네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>22011</code>
           <indent>8</indent>
           <string />
@@ -1624,50 +1258,26 @@
         <EventCommand>
           <code>10</code>
           <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>아니요</string>
           <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>취소</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string />
-          <parameters>4</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -1690,8 +1300,8 @@
         <EventCommand>
           <code>20140</code>
           <indent>4</indent>
-          <string />
-          <parameters>4</parameters>
+          <string>취소</string>
+          <parameters>3</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -1874,6 +1484,162 @@
           <parameters>0 1941 1941 1</parameters>
         </EventCommand>
         <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 960</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 961</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 962</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 963</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 964</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 965</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 966</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 967</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 968</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 969</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 970</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 971</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 972</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 973</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 974</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 975</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 976</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 977</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 978</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 979</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 980</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 981</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1386</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1387</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1388</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1389</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10</code>
           <indent>6</indent>
           <string />
@@ -1902,6 +1668,162 @@
           <indent>6</indent>
           <string />
           <parameters>0 1943 1943 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 982</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 983</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 984</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 985</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 986</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 987</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 988</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 989</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 990</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 991</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 992</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 993</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 994</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 995</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 996</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 997</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 998</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1001</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1002</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1003</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1390</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1391</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1392</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1393</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -2081,13 +2003,13 @@
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -2105,13 +2027,13 @@
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>19999</parameters>
+          <parameters>5</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>20000</parameters>
+          <parameters>6</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -2182,25 +2104,25 @@
           <code>11110</code>
           <indent>0</indent>
           <string>가-대화창</string>
-          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>0</indent>
           <string>32. 특수기술사범</string>
-          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 37808264 37808264 24 7 0 97</parameters>
+          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 37808264 37808264 24 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -2797,12 +2719,6 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>11550</code>
-          <indent>0</indent>
-          <string>10효과선택</string>
-          <parameters>100 100 50 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
           <code>10210</code>
           <indent>0</indent>
           <string />
@@ -2818,13 +2734,13 @@
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -2842,13 +2758,13 @@
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>19999</parameters>
+          <parameters>5</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>20000</parameters>
+          <parameters>6</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -2901,1552 +2817,832 @@
           <code>12010</code>
           <indent>0</indent>
           <string />
-          <parameters>0 2507 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>1</indent>
-          <string>- 악마의 모습으로 NPC들과 대화할 수 없습니다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>0</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>1</indent>
-          <string />
           <parameters>4 100 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
-          <code>12010</code>
-          <indent>2</indent>
-          <string />
-          <parameters>4 14 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
           <code>11030</code>
-          <indent>3</indent>
+          <indent>1</indent>
           <string />
           <parameters>40 40 40 40 10 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
-          <indent>3</indent>
+          <indent>1</indent>
           <string>가-대화창</string>
-          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
-          <indent>3</indent>
+          <indent>1</indent>
           <string>32. 특수기술사범</string>
-          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 37808264 37808264 24 7 0 97</parameters>
+          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 37808264 37808264 24 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
-          <indent>3</indent>
+          <indent>1</indent>
           <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
-          <indent>3</indent>
+          <indent>1</indent>
           <string />
-          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
-          <indent>3</indent>
+          <indent>1</indent>
           <string />
           <parameters>1 2 1 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>3</indent>
+          <indent>1</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>1</indent>
           <string>험난한 길을 걷는 수행자여, 또 하나의</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>1</indent>
           <string>모험에 도전할 각오는 되었느냐?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10140</code>
-          <indent>3</indent>
+          <indent>1</indent>
           <string>기술 배우기/기술 지우기/취소</string>
           <parameters>3</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>3</indent>
+          <indent>1</indent>
           <string>기술 배우기</string>
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>자네 수준이라면 이런 기술들을 배울</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>수 있겠군.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10140</code>
-          <indent>4</indent>
-          <string />
-          <parameters>5</parameters>
+          <indent>2</indent>
+          <string>드래곤모드 [습득레벨 : 71]/피닉스모드 [습득레벨 : 86]/크래셔 [습득레벨 : 99]/취소</string>
+          <parameters>4</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>드래곤모드 [습득레벨 : 71]</string>
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>용의 힘을 빌어 파괴력을 증가시키는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>기술을 배우겠느냐? 배우는데는 금전 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>1만전 을 나에게 바쳐야할것이니라.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10140</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>네/아니요</string>
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>네</string>
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string />
           <parameters>5 1 4 12 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>7</indent>
+          <indent>5</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>7</indent>
+          <indent>5</indent>
           <string>이미 내가 가르쳐주지 않았던가?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>7</indent>
+          <indent>5</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>7</indent>
+          <indent>5</indent>
           <string />
           <parameters>3 10000 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>4 27 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>수행의 길은 끝이 없는 법. 언제라도</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>어려운 일이 있으면 나를 찾아오도록</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>하게.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10440</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 1 0 0 12</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10310</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 0 10000</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11210</code>
-          <indent>9</indent>
-          <string />
-          <parameters>175 10001 1 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
+          <indent>6</indent>
           <string />
           <parameters>5 1 2 71 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string>수행의 길은 끝이 없는 법. 언제라도</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string>어려운 일이 있으면 나를 찾아오도록</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string>하게.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10440</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string />
           <parameters>1 1 0 0 12</parameters>
         </EventCommand>
         <EventCommand>
           <code>10310</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string />
           <parameters>1 0 10000</parameters>
         </EventCommand>
         <EventCommand>
           <code>11210</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string />
           <parameters>175 10001 1 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>9</indent>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string>레벨 71이상만 배울 수 있다네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22011</code>
-          <indent>9</indent>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>7</indent>
+          <indent>5</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>8</indent>
+          <indent>6</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>8</indent>
+          <indent>6</indent>
           <string>금전을 미처 준비하지 못했나보군..</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
           <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>22011</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>10</code>
-          <indent>6</indent>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>아니요</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20141</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>피닉스모드 [습득레벨 : 86]</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>피닉스힘을 빌어 파괴력을 증가시키는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>기술을 배우겠느냐? 배우는데는 금전 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>2만전 을 나에게 바쳐야할것이니라.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10140</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>네/아니요</string>
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>네</string>
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string />
           <parameters>5 1 4 13 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>7</indent>
+          <indent>5</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>7</indent>
+          <indent>5</indent>
           <string>이미 내가 가르쳐주지 않았던가?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>7</indent>
+          <indent>5</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>7</indent>
+          <indent>5</indent>
           <string />
           <parameters>3 20000 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>4 27 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>수행의 길은 끝이 없는 법. 언제라도</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>어려운 일이 있으면 나를 찾아오도록</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>하게.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10440</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 1 0 0 13</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10310</code>
-          <indent>9</indent>
-          <string />
-          <parameters>1 0 20000</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11210</code>
-          <indent>9</indent>
-          <string />
-          <parameters>175 10001 1 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>9</indent>
+          <indent>6</indent>
           <string />
           <parameters>5 1 2 86 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string>수행의 길은 끝이 없는 법. 언제라도</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string>어려운 일이 있으면 나를 찾아오도록</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string>하게.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10440</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string />
           <parameters>1 1 0 0 13</parameters>
         </EventCommand>
         <EventCommand>
           <code>10310</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string />
           <parameters>1 0 20000</parameters>
         </EventCommand>
         <EventCommand>
           <code>11210</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string />
           <parameters>175 10001 1 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>9</indent>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string>레벨 86이상만 배울 수 있다네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22011</code>
-          <indent>9</indent>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>7</indent>
+          <indent>5</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>8</indent>
+          <indent>6</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>8</indent>
+          <indent>6</indent>
           <string>금전을 미처 준비하지 못했나보군..</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
           <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>22011</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>10</code>
-          <indent>6</indent>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>아니요</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20141</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>4</indent>
-          <string>완전방어 [습득레벨 : 99]</string>
+          <indent>2</indent>
+          <string>크래셔 [습득레벨 : 99]</string>
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>5</indent>
-          <string>완전방어는 퀘스트를 통해 습득이 가능</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>하다. \c[4]퀘스트 목록 -&gt; 직업\c[0] 메뉴로</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>들어가서 해당 퀘스트를 확인해보게.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string>다음 -&gt;</string>
-          <parameters>3</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>매드소울 [습득레벨 : 99]</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 1950 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>이미 내가 가르쳐주지 않았던가?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 1941 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>이미 내가 가르쳐주지 않았던가?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 1536 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자신의 HP에 비례하여 적에게 큰 데미지를 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>입히는 일격의 기술을 배우겠느냐? 배우는</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>데는 금전 30만전을 나에게 바쳐야할것이니라.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>9</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>9</indent>
-          <string>네</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>3 300000 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>수행의 길은 끝이 없는 법. 언제라도</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>어려운 일이 있으면 나를 찾아오도록</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>하게.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 1941 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10310</code>
-          <indent>11</indent>
-          <string />
-          <parameters>1 0 10000</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11210</code>
-          <indent>11</indent>
-          <string />
-          <parameters>175 10001 1 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>금전을 미처 준비하지 못했나보군..</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>9</indent>
-          <string>아니오</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>매드소울은 퀘스트를 통해 습득이 가능</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>하다. \c[4]퀘스트 목록 -&gt; 직업\c[0] 메뉴로</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>들어가서 해당 퀘스트를 확인해보게.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>크래셔 [습득레벨 : 99]</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
+          <indent>3</indent>
           <string>크래셔를 배우기 위해서는</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>3</indent>
           <string>'완전방어'와 '매드소울'을 꼭 배워</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>3</indent>
           <string>야 터득할 수 있는 기술이야.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>6</indent>
+          <indent>3</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>3</indent>
           <string>전사의 마지막 초필살기 크래셔라는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>3</indent>
           <string>기술을 배우겠느냐? 배우는데는 금전 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>3</indent>
           <string>100000전을 나에게 바쳐야할것이니라.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10140</code>
-          <indent>6</indent>
+          <indent>3</indent>
           <string>네/아니요</string>
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>6</indent>
+          <indent>3</indent>
           <string>네</string>
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>7</indent>
+          <indent>4</indent>
           <string />
           <parameters>0 1951 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>8</indent>
+          <indent>5</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>8</indent>
+          <indent>5</indent>
           <string>이미 내가 가르쳐주지 않았던가?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>8</indent>
+          <indent>5</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>7</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>8</indent>
+          <indent>5</indent>
           <string />
           <parameters>0 1943 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>9</indent>
+          <indent>6</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>9</indent>
+          <indent>6</indent>
           <string>이미 내가 가르쳐주지 않았던가?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>9</indent>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>8</indent>
+          <indent>5</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>9</indent>
+          <indent>6</indent>
           <string />
           <parameters>5 1 4 14 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>10</indent>
+          <indent>7</indent>
           <string />
           <parameters>0 1941 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>11</indent>
+          <indent>8</indent>
           <string />
           <parameters>3 100000 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>12</indent>
-          <string />
-          <parameters>4 27 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>13</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>13</indent>
-          <string>수행의 길은 끝이 없는 법. 언제라도</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>13</indent>
-          <string>어려운 일이 있으면 나를 찾아오도록</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>13</indent>
-          <string>하게.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>13</indent>
-          <string />
-          <parameters>0 1943 1943 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10310</code>
-          <indent>13</indent>
-          <string />
-          <parameters>1 0 100000</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11210</code>
-          <indent>13</indent>
-          <string />
-          <parameters>175 10001 1 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>13</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>12</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>13</indent>
+          <indent>9</indent>
           <string />
           <parameters>5 1 2 99 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>14</indent>
+          <indent>10</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>14</indent>
+          <indent>10</indent>
           <string>수행의 길은 끝이 없는 법. 언제라도</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>14</indent>
+          <indent>10</indent>
           <string>어려운 일이 있으면 나를 찾아오도록</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>14</indent>
+          <indent>10</indent>
           <string>하게.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>14</indent>
+          <indent>10</indent>
           <string />
           <parameters>0 1943 1943 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10310</code>
-          <indent>14</indent>
+          <indent>10</indent>
           <string />
           <parameters>1 0 100000</parameters>
         </EventCommand>
         <EventCommand>
           <code>11210</code>
-          <indent>14</indent>
+          <indent>10</indent>
           <string />
           <parameters>175 10001 1 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>14</indent>
+          <indent>10</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>13</indent>
+          <indent>9</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>14</indent>
+          <indent>10</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>14</indent>
+          <indent>10</indent>
           <string>레벨 99이상만 배울 수 있다네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>14</indent>
+          <indent>10</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22011</code>
-          <indent>13</indent>
+          <indent>9</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>13</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>12</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>12</indent>
+          <indent>9</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>11</indent>
+          <indent>8</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>12</indent>
+          <indent>9</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>12</indent>
+          <indent>9</indent>
           <string>금전을 미처 준비하지 못했나보군..</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>12</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>'완전방어'와 '매드소울' 두 기술을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아직 배우지 못했으니 이 기술은 가</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>르쳐 줄 수 없네.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>10</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>'완전방어'와 '매드소울' 두 기술을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>아직 배우지 못했으니 이 기술은 가</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>10</indent>
-          <string>르쳐 줄 수 없네.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
           <indent>9</indent>
           <string />
           <parameters />
@@ -4464,6 +3660,42 @@
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>22010</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>8</indent>
+          <string>\c[9][페이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>'완전방어'와 '매드소울' 두 기술을</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>아직 배우지 못했으니 이 기술은 가</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>르쳐 줄 수 없네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>22011</code>
           <indent>7</indent>
           <string />
@@ -4472,426 +3704,702 @@
         <EventCommand>
           <code>10</code>
           <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>7</indent>
+          <string>\c[9][페이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>'완전방어'와 '매드소울' 두 기술을</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>아직 배우지 못했으니 이 기술은 가</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>르쳐 줄 수 없네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>6</indent>
+          <indent>3</indent>
           <string>아니요</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>취소</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
           <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
+          <code>20141</code>
           <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>2</indent>
+          <string>취소</string>
+          <parameters>3</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>1</indent>
           <string>기술 지우기</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>지금 네가 지울 수 있는 기술은</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>다음과 같단다. 다시 한 번 심사</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>숙고 하고 지우도록 하여라.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10140</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>드래곤모드/피닉스모드/완전방어/다음 -&gt;</string>
           <parameters>5</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>드래곤모드</string>
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>드래곤모드를 지워주웠느니라.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10440</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string />
           <parameters>1 1 1 0 12</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>피닉스모드</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>피닉스모드를 지워주웠느니라.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10440</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string />
           <parameters>1 1 1 0 13</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>완전방어</string>
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>완전방어를 지워주웠느니라.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10440</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string />
           <parameters>1 1 1 0 14</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string>다음 -&gt;</string>
           <parameters>3</parameters>
         </EventCommand>
         <EventCommand>
           <code>10140</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>매드소울/크래셔/취소</string>
           <parameters>3</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>매드소울</string>
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string>매드소울을 지워주웠느니라.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string />
           <parameters>0 1941 1941 1</parameters>
         </EventCommand>
         <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 960</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 961</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 962</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 963</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 964</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 965</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 966</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 967</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 968</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 969</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 970</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 971</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 972</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 973</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 974</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 975</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 976</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 977</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 978</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 979</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 980</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 981</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>크래셔</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string>크래셔를 지워주웠느니라.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string />
           <parameters>0 1943 1943 1</parameters>
         </EventCommand>
         <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 982</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 983</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 984</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 985</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 986</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 987</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 988</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 989</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 990</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 991</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 992</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 993</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 994</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 995</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 996</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 997</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 998</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 1000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 1001</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 1002</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 1 1 0 1003</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string>취소</string>
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>6</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20141</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string />
           <parameters>4</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>5</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20141</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>3</indent>
+          <indent>1</indent>
           <string>취소</string>
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20141</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
           <indent>1</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>12010</code>
-          <indent>2</indent>
+          <indent>1</indent>
           <string />
           <parameters>4 101 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>3</indent>
+          <indent>2</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>2</indent>
+          <indent>1</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>3</indent>
+          <indent>2</indent>
           <string />
           <parameters>4 104 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>4</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>3</indent>
+          <indent>2</indent>
           <string />
           <parameters />
         </EventCommand>
@@ -4918,48 +4426,6 @@
           <indent>1</indent>
           <string />
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>1</indent>
-          <string />
-          <parameters>100 100 100 100 5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11410</code>
-          <indent>1</indent>
-          <string />
-          <parameters>5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>1</indent>
-          <string />
-          <parameters>19999</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>1</indent>
-          <string />
-          <parameters>20000</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -4972,6 +4438,54 @@
           <indent>0</indent>
           <string />
           <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>0</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>6</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -5030,25 +4544,25 @@
           <code>11110</code>
           <indent>0</indent>
           <string>가-대화창</string>
-          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>0</indent>
           <string>32. 특수기술사범</string>
-          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 37808264 37808264 24 7 0 97</parameters>
+          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 37808264 37808264 24 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -5189,22 +4703,16 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>11550</code>
+          <code>10320</code>
           <indent>0</indent>
-          <string>10효과선택</string>
-          <parameters>100 100 50 0 0</parameters>
+          <string />
+          <parameters>1 0 641 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
           <indent>0</indent>
           <string />
           <parameters>0 1663 1663 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>0</indent>
-          <string />
-          <parameters>1 0 641 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -5216,13 +4724,13 @@
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -5240,13 +4748,13 @@
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>19999</parameters>
+          <parameters>5</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>20000</parameters>
+          <parameters>6</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -5353,25 +4861,25 @@
           <code>11110</code>
           <indent>3</indent>
           <string>가-대화창</string>
-          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>3</indent>
           <string>32. 특수기술사범</string>
-          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 37808264 37808264 24 7 0 97</parameters>
+          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 37808264 37808264 24 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>3</indent>
           <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>3</indent>
           <string />
-          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -5430,8 +4938,8 @@
         <EventCommand>
           <code>10140</code>
           <indent>4</indent>
-          <string />
-          <parameters>5</parameters>
+          <string>드래곤모드 [습득레벨 : 71]/피닉스모드 [습득레벨 : 86]/크래셔 [습득레벨 : 99]/취소</string>
+          <parameters>4</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
@@ -6060,7 +5568,7 @@
         <EventCommand>
           <code>20140</code>
           <indent>4</indent>
-          <string>완전방어 [습득레벨 : 99]</string>
+          <string>크래셔 [습득레벨 : 99]</string>
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
@@ -6072,635 +5580,269 @@
         <EventCommand>
           <code>20110</code>
           <indent>5</indent>
-          <string>완전방어는 퀘스트를 통해 습득이 가능</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>하다. \c[4]퀘스트 목록 -&gt; 직업\c[0] 메뉴로</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>들어가서 해당 퀘스트를 확인해보게.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string>다음 -&gt;</string>
-          <parameters>3</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>매드소울 [습득레벨 : 99]</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 1950 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>이미 내가 가르쳐주지 않았던가?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 1941 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>이미 내가 가르쳐주지 않았던가?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 1536 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>자신의 HP에 비례하여 적에게 큰 데미지를 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>입히는 일격의 기술을 배우겠느냐? 배우는</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>데는 금전 30만전을 나에게 바쳐야할것이니라.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>9</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>9</indent>
-          <string>네</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>10</indent>
-          <string />
-          <parameters>3 300000 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>수행의 길은 끝이 없는 법. 언제라도</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>어려운 일이 있으면 나를 찾아오도록</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>하게.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>11</indent>
-          <string />
-          <parameters>0 1941 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10310</code>
-          <indent>11</indent>
-          <string />
-          <parameters>1 0 10000</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11210</code>
-          <indent>11</indent>
-          <string />
-          <parameters>175 10001 1 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>금전을 미처 준비하지 못했나보군..</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>9</indent>
-          <string>아니오</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>9</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>9</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>매드소울은 퀘스트를 통해 습득이 가능</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>하다. \c[4]퀘스트 목록 -&gt; 직업\c[0] 메뉴로</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>9</indent>
-          <string>들어가서 해당 퀘스트를 확인해보게.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>크래셔 [습득레벨 : 99]</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
           <string>크래셔를 배우기 위해서는</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>'완전방어'와 '매드소울'을 꼭 배워</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>야 터득할 수 있는 기술이야.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>전사의 마지막 초필살기 크래셔라는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>기술을 배우겠느냐? 배우는데는 금전 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>100000전을 나에게 바쳐야할것이니라.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10140</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>네/아니요</string>
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>네</string>
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>7</indent>
+          <indent>6</indent>
           <string />
           <parameters>0 1951 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>8</indent>
+          <indent>7</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>8</indent>
+          <indent>7</indent>
           <string>이미 내가 가르쳐주지 않았던가?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
           <indent>7</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>22010</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>12010</code>
-          <indent>8</indent>
+          <indent>7</indent>
           <string />
           <parameters>0 1943 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>9</indent>
+          <indent>8</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>9</indent>
+          <indent>8</indent>
           <string>이미 내가 가르쳐주지 않았던가?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>9</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
           <indent>8</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>22010</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>12010</code>
-          <indent>9</indent>
+          <indent>8</indent>
           <string />
           <parameters>5 1 4 14 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>10</indent>
+          <indent>9</indent>
           <string />
           <parameters>0 1941 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>11</indent>
+          <indent>10</indent>
           <string />
           <parameters>3 100000 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>12</indent>
+          <indent>11</indent>
           <string />
           <parameters>4 27 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string>수행의 길은 끝이 없는 법. 언제라도</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string>어려운 일이 있으면 나를 찾아오도록</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string>하게.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string />
           <parameters>0 1943 1943 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10310</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string />
           <parameters>1 0 100000</parameters>
         </EventCommand>
         <EventCommand>
           <code>11210</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string />
           <parameters>175 10001 1 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>12</indent>
+          <indent>11</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>13</indent>
+          <indent>12</indent>
           <string />
           <parameters>5 1 2 99 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string>수행의 길은 끝이 없는 법. 언제라도</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string>어려운 일이 있으면 나를 찾아오도록</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string>하게.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string />
           <parameters>0 1943 1943 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10310</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string />
           <parameters>1 0 100000</parameters>
         </EventCommand>
         <EventCommand>
           <code>11210</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string />
           <parameters>175 10001 1 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>14</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
           <indent>13</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>22010</code>
+          <indent>12</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>14</indent>
+          <indent>13</indent>
           <string>레벨 99이상만 배울 수 있다네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>14</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>13</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
           <indent>13</indent>
           <string />
           <parameters />
@@ -6718,73 +5860,37 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>22010</code>
+          <code>22011</code>
           <indent>11</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>10</code>
+          <indent>11</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>10</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
-          <indent>12</indent>
+          <indent>11</indent>
           <string>\c[9][페이]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>12</indent>
+          <indent>11</indent>
           <string>금전을 미처 준비하지 못했나보군..</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>12</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>11</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>10</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>11</indent>
-          <string>\c[9][페이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>'완전방어'와 '매드소울' 두 기술을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>아직 배우지 못했으니 이 기술은 가</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>11</indent>
-          <string>르쳐 줄 수 없네.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
           <indent>11</indent>
           <string />
           <parameters />
@@ -6850,6 +5956,42 @@
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>22010</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>9</indent>
+          <string>\c[9][페이]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>'완전방어'와 '매드소울' 두 기술을</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>아직 배우지 못했으니 이 기술은 가</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>9</indent>
+          <string>르쳐 줄 수 없네.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>9</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
           <code>22011</code>
           <indent>8</indent>
           <string />
@@ -6870,50 +6012,26 @@
         <EventCommand>
           <code>10</code>
           <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>6</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>6</indent>
+          <indent>5</indent>
           <string>아니요</string>
           <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>취소</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string />
-          <parameters>4</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -6936,8 +6054,8 @@
         <EventCommand>
           <code>20140</code>
           <indent>4</indent>
-          <string />
-          <parameters>4</parameters>
+          <string>취소</string>
+          <parameters>3</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -7120,6 +6238,162 @@
           <parameters>0 1941 1941 1</parameters>
         </EventCommand>
         <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 960</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 961</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 962</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 963</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 964</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 965</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 966</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 967</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 968</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 969</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 970</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 971</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 972</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 973</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 974</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 975</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 976</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 977</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 978</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 979</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 980</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 981</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1386</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1387</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1388</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1389</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10</code>
           <indent>6</indent>
           <string />
@@ -7148,6 +6422,162 @@
           <indent>6</indent>
           <string />
           <parameters>0 1943 1943 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 982</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 983</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 984</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 985</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 986</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 987</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 988</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 989</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 990</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 991</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 992</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 993</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 994</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 995</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 996</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 997</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 998</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1001</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1002</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1003</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1390</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1391</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1392</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10440</code>
+          <indent>6</indent>
+          <string />
+          <parameters>1 1 1 0 1393</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -7327,13 +6757,13 @@
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -7351,13 +6781,13 @@
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>19999</parameters>
+          <parameters>5</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>20000</parameters>
+          <parameters>6</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>

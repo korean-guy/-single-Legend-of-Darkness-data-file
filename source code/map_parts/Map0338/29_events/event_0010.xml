@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0010">
   <name>EV0010</name>
-  <x>64</x>
-  <y>5</y>
+  <x>43</x>
+  <y>9</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -29,8 +29,8 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>오브젝트1</character_name>
-      <character_index>6</character_index>
+      <character_name />
+      <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
@@ -50,165 +50,192 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>11550</code>
-          <indent>0</indent>
-          <string>열다2</string>
-          <parameters>100 100 50 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
+          <code>11030</code>
           <indent>0</indent>
           <string />
-          <parameters>0 3308 0 0</parameters>
-        </EventCommand>
-      </event_commands>
-    </EventPage>
-    <EventPage id="0002">
-      <condition>
-        <EventPageCondition>
-          <flags>
-            <EventPageCondition_Flags>
-              <switch_a>T</switch_a>
-              <switch_b>F</switch_b>
-              <variable>F</variable>
-              <item>F</item>
-              <actor>F</actor>
-              <timer>F</timer>
-              <timer2>F</timer2>
-            </EventPageCondition_Flags>
-          </flags>
-          <switch_a_id>3308</switch_a_id>
-          <switch_b_id>1</switch_b_id>
-          <variable_id>1</variable_id>
-          <variable_value>0</variable_value>
-          <item_id>1</item_id>
-          <actor_id>1</actor_id>
-          <timer_sec>0</timer_sec>
-          <timer2_sec>0</timer2_sec>
-          <compare_operator>1</compare_operator>
-        </EventPageCondition>
-      </condition>
-      <character_name>오브젝트1</character_name>
-      <character_index>6</character_index>
-      <character_direction>3</character_direction>
-      <character_pattern>1</character_pattern>
-      <translucent>F</translucent>
-      <move_type>0</move_type>
-      <move_frequency>3</move_frequency>
-      <trigger>3</trigger>
-      <layer>1</layer>
-      <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
-      <move_route>
-        <MoveRoute>
-          <move_commands />
-          <repeat>T</repeat>
-          <skippable>F</skippable>
-        </MoveRoute>
-      </move_route>
-      <event_commands>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>- 상자안에 숨겨진 \c[4]보상품\c[0]이 들어있다. -</string>
-          <parameters />
+          <parameters>40 40 40 40 10 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>11550</code>
+          <code>11110</code>
           <indent>0</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50 0 0</parameters>
+          <string>가-대화창</string>
+          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>156. 엘로드</string>
+          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 100 0 0 0 0 0 0 0 0 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 100 0 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11330</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 8 0 0 13</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>- '\c[4]LOD수표\c[0]' 3개를 얻다. -</string>
+          <string>\c[9][포포]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>- '\c[4]기가포션\c[0]' 10개를 얻다. -</string>
+          <string>어서오세요 모험가님. 이곳은 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>- '\c[4]자아의조각[완성형]\c[0]' 30개를 얻다. -</string>
+          <string>휴식의방으로 전투에 지친 모험가</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10320</code>
+          <code>20110</code>
           <indent>0</indent>
-          <string />
-          <parameters>0 0 118 0 3</parameters>
+          <string>님의 몸을 치료해주는 곳 입니다.</string>
+          <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10320</code>
+          <code>10110</code>
           <indent>0</indent>
-          <string />
-          <parameters>0 0 2722 0 10</parameters>
+          <string>\c[9][포포]\c[0]</string>
+          <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10320</code>
+          <code>20110</code>
           <indent>0</indent>
-          <string />
-          <parameters>0 0 3160 0 30</parameters>
+          <string>치료가 필요하신가요?</string>
+          <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10210</code>
+          <code>10140</code>
+          <indent>0</indent>
+          <string>예/아니오</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>0</indent>
+          <string>예</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11210</code>
+          <indent>1</indent>
+          <string />
+          <parameters>447 10001 1 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10490</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[9][포포]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>치료해드렸습니다!~</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>0</indent>
+          <string>아니오</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
           <indent>0</indent>
           <string />
-          <parameters>0 3309 0 0</parameters>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11330</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 8 0 0 14</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 100 0 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>0</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>6</parameters>
         </EventCommand>
       </event_commands>
-    </EventPage>
-    <EventPage id="0003">
-      <condition>
-        <EventPageCondition>
-          <flags>
-            <EventPageCondition_Flags>
-              <switch_a>T</switch_a>
-              <switch_b>F</switch_b>
-              <variable>F</variable>
-              <item>F</item>
-              <actor>F</actor>
-              <timer>F</timer>
-              <timer2>F</timer2>
-            </EventPageCondition_Flags>
-          </flags>
-          <switch_a_id>3309</switch_a_id>
-          <switch_b_id>1</switch_b_id>
-          <variable_id>1</variable_id>
-          <variable_value>0</variable_value>
-          <item_id>1</item_id>
-          <actor_id>1</actor_id>
-          <timer_sec>0</timer_sec>
-          <timer2_sec>0</timer2_sec>
-          <compare_operator>1</compare_operator>
-        </EventPageCondition>
-      </condition>
-      <character_name>오브젝트1</character_name>
-      <character_index>6</character_index>
-      <character_direction>3</character_direction>
-      <character_pattern>1</character_pattern>
-      <translucent>F</translucent>
-      <move_type>0</move_type>
-      <move_frequency>3</move_frequency>
-      <trigger>3</trigger>
-      <layer>1</layer>
-      <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
-      <move_route>
-        <MoveRoute>
-          <move_commands />
-          <repeat>T</repeat>
-          <skippable>F</skippable>
-        </MoveRoute>
-      </move_route>
-      <event_commands />
     </EventPage>
   </pages>
 </Event>
