@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0155">
-  <name>EV0158[boss]</name>
-  <x>19</x>
-  <y>59</y>
+  <name>EV0155</name>
+  <x>26</x>
+  <y>67</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -29,15 +29,15 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>$어둠의전설 달빛마녀 니암 석상(30x38)</character_name>
+      <character_name />
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
-      <trigger>0</trigger>
-      <layer>1</layer>
+      <trigger>1</trigger>
+      <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
       <animation_type>0</animation_type>
       <move_speed>3</move_speed>
@@ -50,238 +50,10 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>11110</code>
-          <indent>0</indent>
-          <string>어둠의전설 달빛마녀 니암</string>
-          <parameters>501 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
+          <code>11330</code>
           <indent>0</indent>
           <string />
-          <parameters>1 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>\c[4][ - 달빛마녀 니암 - ]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>\c[0]Hard HP - 1페이즈 : 150000 / 2페이즈 : 150000 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>\c[2]HELL HP - 1페이즈 : 225000 / 2페이즈 : 250000</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>\c[0]※ 입장조건 - 달빛마녀 니암 퀘스트 완료</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>0</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>0</indent>
-          <string>Hard</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 3232 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>2</indent>
-          <string />
-          <parameters>501 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10490</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 0 2591 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 0 2960 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 3235 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 3234 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 3233 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 2799 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10810</code>
-          <indent>2</indent>
-          <string />
-          <parameters>644 24 48 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>2</indent>
-          <string />
-          <parameters>501 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>2</indent>
-          <string>- \c[4]'달빛마녀 니암'\c[0] 퀘스트를 완료한 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>자만이 해당 보스레이드 컨텐츠를 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>진행할 수 있습니다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>0</indent>
-          <string>HELL</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>1</indent>
-          <string>- HELL 난이도 미구현 -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>0</indent>
-          <string>취소</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>0</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>0</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>0</indent>
-          <string />
-          <parameters>501 0 0</parameters>
+          <parameters>10001 8 0 0 1</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
