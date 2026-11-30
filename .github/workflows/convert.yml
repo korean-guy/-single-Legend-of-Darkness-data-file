@@ -311,4 +311,61 @@ jobs:
                 git checkout -b "$NEW_BR"
                 git commit -F commit_msg.txt
                 git push -u origin "$NEW_BR"
-                gh pr create --base main --head "$NEW
+                gh pr create --base main --head "$NEW_BR" --title "RPG 데이터 수정 반영 ($NEW_BR)" --body-file commit_msg.txt || true
+                MSG_PR="[RPG Maker] 새 PR이 생성되었습니다.
+          - 브랜치: $NEW_BR
+          - 요약:
+          ${SUMMARY_TEXT:-변경 내역 확인 필요}
+          - PR 목록: $REPO_URL/pulls"
+                send_discord "$MSG_PR"
+              else
+                git commit -F commit_msg.txt && git push
+                gh pr create --base main --head "$BR" --title "RPG 데이터 수정 반영 ($BR)" --body-file commit_msg.txt || true
+                MSG_UPD="[RPG Maker] 브랜치($BR)에 변경사항이 반영되고 PR이 갱신되었습니다.
+          - 요약:
+          ${SUMMARY_TEXT:-변경 내역 확인 필요}
+          - PR 목록: $REPO_URL/pulls"
+                send_discord "$MSG_UPD"
+              fi
+            fi
+          elif [ "$BR" = "main" ] && [ -n "$(ls -A release_out 2>/dev/null)" ]; then
+            gh release delete latest --yes || true
+            gh release create latest release_out/* --title "Latest RPG Maker Data" --notes "PR 병합이 완료된 최신 LDB, LMT, LMU 파일 목록입니다."
+            MSG_REL="[RPG Maker] 메인(main) 병합 완료! 최신 릴리스(latest) 파일이 갱신되었습니다.
+          - 다운로드: $REPO_URL/releases/tag/latest"
+            send_discord "$MSG_REL"
+
+            sleep 5
+            CONFLICT_LIST=$(gh pr list --state open --json number,title,mergeable,url --jq '.[] | select(.mergeable == "CONFLICTING") | "- #" + (.number|tostring) + " " + .title + " (" + .url + ")"' 2>/dev/null || true)
+            if [ -n "$CONFLICT_LIST" ]; then
+              MSG_CONF="[RPG Maker] ⚠️ 병합 충돌(Conflict) 감지!
+          방금 main 병합으로 인해 아래 PR에서 충돌이 발생했습니다. 최신 Releases 파일을 받아 다시 합쳐 주세요.
+          $CONFLICT_LIST"
+              send_discord "$MSG_CONF"
+            fi
+          fi
+
+      - name: Notify Discord on Failure
+        if: failure()
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          BR: ${{ github.ref_name }}
+        run: |
+          if [ -n "$DISCORD_WEBHOOK_URL" ]; then
+            python3 - << 'PYEOF' || true
+          import json, os, urllib.request
+          msg = (
+              f"[RPG Maker] ⚠️ 작업 실패 알림\n"
+              f"- 브랜치: {os.environ.get('BR', '')}\n"
+              f"- 로그 확인: {os.environ.get('RUN_URL', '')}"
+          )
+          payload = json.dumps({"content": msg}).encode("utf-8")
+          req = urllib.request.Request(
+              os.environ["DISCORD_WEBHOOK_URL"],
+              data=payload,
+              headers={"Content-Type": "application/json", "User-Agent": "GitHub-Actions"}
+          )
+          urllib.request.urlopen(req, timeout=10)
+          PYEOF
+          fi
