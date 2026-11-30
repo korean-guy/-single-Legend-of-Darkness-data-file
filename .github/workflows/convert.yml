@@ -120,6 +120,7 @@ jobs:
           os.makedirs("upload/game data", exist_ok=True)
           os.makedirs("_unzip_tmp", exist_ok=True)
           os.makedirs("_pkg_tmp", exist_ok=True)
+          os.makedirs("_diff_pkg_tmp", exist_ok=True)
           summary = []
           uploaded_any = False
           type_tags = []
@@ -151,7 +152,7 @@ jobs:
           protected_prefixes = (
               "source code/", "data/",
               "upload/", "release_out/", "release_assets/", "release_maps/",
-              "_unzip_tmp/", "_pkg_tmp/",
+              "_unzip_tmp/", "_pkg_tmp/", "_diff_pkg_tmp/",
               ".git/", ".github/"
           )
           protected_exact = {"README.md", ".gitignore"}
@@ -163,7 +164,7 @@ jobs:
               and p not in protected_exact
           ]
 
-          # 분할 압축(.001, .002 등 또는 .part1.zip 등) 병합
+          # 분할 압축(.001, .002 등) 병합
           split_groups = {}
           for p in base_files:
               m = re.match(r"^(.*?\.zip)\.(\d{3,})$", p, re.IGNORECASE)
@@ -421,6 +422,7 @@ jobs:
           if has_maps:
               shutil.make_archive("release_assets/maps", "zip", "release_maps")
 
+          # 전체 패키지: Legend of Darkness.zip
           for p in glob.glob("game data/**/*", recursive=True):
               if os.path.isfile(p):
                   rel_p = os.path.relpath(p, "game data")
@@ -438,6 +440,45 @@ jobs:
 
           if any(os.path.isfile(p) for p in glob.glob("_pkg_tmp/**/*", recursive=True)):
               shutil.make_archive("release_assets/Legend of Darkness", "zip", "_pkg_tmp")
+
+          # 추가/수정된 파일만 폴더 경로 유지하여 update file.zip 생성
+          has_prev = subprocess.run(["git", "rev-parse", "--verify", "HEAD~1"], capture_output=True).returncode == 0
+          if has_prev:
+              diff_out = subprocess.run(
+                  ["git", "diff", "--name-only", "--diff-filter=AMR", "HEAD~1", "HEAD"],
+                  capture_output=True, text=True, encoding="utf-8"
+              ).stdout.splitlines()
+              changed_paths = [p.strip().replace("\\", "/") for p in diff_out if p.strip()]
+              diff_added = False
+
+              for cp in changed_paths:
+                  if cp.startswith("game data/") and os.path.isfile(cp):
+                      rel_p = os.path.relpath(cp, "game data")
+                      dst_p = os.path.join("_diff_pkg_tmp", rel_p)
+                      os.makedirs(os.path.dirname(dst_p), exist_ok=True)
+                      shutil.copy2(cp, dst_p)
+                      diff_added = True
+                  elif cp.startswith("source code/map_parts/"):
+                      parts = cp.split("/")
+                      if len(parts) >= 4:
+                          map_key = parts[2]
+                          lmu_src = os.path.join("release_maps", f"{map_key}.lmu")
+                          if os.path.exists(lmu_src):
+                              shutil.copy2(lmu_src, os.path.join("_diff_pkg_tmp", f"{map_key}.lmu"))
+                              diff_added = True
+                  elif cp.startswith("source code/db_parts/"):
+                      ldb_src = os.path.join("release_out", "RPG_RT.ldb")
+                      if os.path.exists(ldb_src):
+                          shutil.copy2(ldb_src, os.path.join("_diff_pkg_tmp", "RPG_RT.ldb"))
+                          diff_added = True
+                  elif cp.startswith("source code/lmt_parts/"):
+                      lmt_src = os.path.join("release_out", "RPG_RT.lmt")
+                      if os.path.exists(lmt_src):
+                          shutil.copy2(lmt_src, os.path.join("_diff_pkg_tmp", "RPG_RT.lmt"))
+                          diff_added = True
+
+              if diff_added:
+                  shutil.make_archive("release_assets/update file", "zip", "_diff_pkg_tmp")
           EOF
 
       - name: Commit, Auto PR & Release All
@@ -503,7 +544,7 @@ jobs:
             fi
           elif [ "$BR" = "main" ] && [ -n "$(ls -A release_assets 2>/dev/null)" ]; then
             gh release delete latest --yes || true
-            gh release create latest release_assets/* --title "Latest RPG Maker Data" --notes "PR 병합이 완료된 최신 데이터입니다. (RPG_RT.ldb, RPG_RT.lmt, maps.zip 및 원본 .lmu가 포함된 Legend of Darkness.zip)"
+            gh release create latest release_assets/* --title "Latest RPG Maker Data" --notes "PR 병합이 완료된 최신 데이터입니다. (RPG_RT.ldb, RPG_RT.lmt, maps.zip, Legend of Darkness.zip 및 변경분 update file.zip)"
             MSG_REL="[RPG Maker] 메인(main) 병합 완료! 최신 릴리스(latest) 파일이 갱신되었습니다.
           - 다운로드: $REPO_URL/releases/tag/latest"
             send_discord "$MSG_REL"
@@ -521,7 +562,7 @@ jobs:
       - name: Clean upload folder on failure or completion
         if: always()
         run: |
-          rm -rf upload release_out release_assets release_maps _unzip_tmp _pkg_tmp
+          rm -rf upload release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp
           mkdir -p upload "upload/game data"
 
       - name: Notify Discord on Failure
