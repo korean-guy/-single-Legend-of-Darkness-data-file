@@ -1,0 +1,4281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<commonevents>
+  <CommonEvent id="0151">
+    <name>메세지 출력 system</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>설정값</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16181 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16182 0 0 0 122</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16183 0 0 0 120</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16184 0 0 0 100</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16185 0 0 0 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>60 = 1초</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16186 0 0 0 180</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16187 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>오프닝맵 제외</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16 0 0 0 0 0 1094795585 1094795585 1094795585 1094795585 1094795585 1094795585 1312768321 285344258 33554727 1312752177 285344258 33554727 1312752150 285344258 33554727 1312752131 285344258 33554727 1312752133 285344258 33554727 1312752135 285344258 33554727 1312752137 285344258 33554727 1312752139 285344258 33554727 1312752141 285344258 33554727 1312752143 285344258 33554727 1312752172 285344258 33554727 1312752173 285344258 33554727 1312752115 285344258 33554727 1312752117 285344258 33554727 1312752118 285344258 33554727 1312752119 285344258 33554727 1312752120 285344258 33554727 1312752121 285344258 33554727 1312752122 285344258 33554727 1312752170 285344258 33554727 1312752171 285344258 33554727 1312752151 285344258 33554727 1312752152 285344258 33554727 1312752153 285344258 33554727 1312752154 285344258 33554727 1312752155 285344258 33554727 1312752156 285344258 33554727 541</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>출력 할 메세지 유무 확인</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>1</indent>
+        <string />
+        <parameters>15 0 150 0 1 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>출력 된 메세지가 있는지 확인</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>2</indent>
+        <string />
+        <parameters>15 0 149 0 1 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>메세지창에 다른 메세지가 있으면 줄바꿈 후 연결하기</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>3</indent>
+        <string>
+</string>
+        <parameters>256 149 0 1537 1 150 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>3</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>메세지창이 비어 있으면 덮어씌기</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>3</indent>
+        <string />
+        <parameters>16 149 0 0 150 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>3</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>메세지 출력 후 초기화</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 150 0 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 4060 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>출력 된 메세지가 몇줄인지 체크</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string />
+        <parameters>16 148 0 0 149 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12210</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 148 0 8 148 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 16187 0 1 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>2</indent>
+        <string />
+        <parameters>15 0 148 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>비어있으면 루프중단</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12220</code>
+        <indent>3</indent>
+        <string />
+        <parameters>0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>3</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22210</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>출력된 메세지가 7줄을 초과 하는지 체크</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 16187 1 16185 3 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>메세지 초과 시 최상단 제거</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 149 0 8 149 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 4060 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>배경 및 메세지 출력</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3007</code>
+        <indent>1</indent>
+        <string>massgegalmuri7 Regular</string>
+        <parameters>16842768 998 16181 16182 100 70 100 100 100 100 0 0 0 69888 1 7 0 97 16183 16184 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16182 0 1 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3007</code>
+        <indent>1</indent>
+        <string>\t[149]massgegalmuri7 Regular</string>
+        <parameters>16842768 999 16181 16182 100 0 100 100 100 100 0 0 0 102400 1 7 0 97 16183 16184 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 256 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0152">
+    <name>메세지 제거 처리</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>오프닝맵 제외</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16 0 0 0 0 0 1094795585 1094795585 1094795585 1094795585 1094795585 1094795585 1312768321 285344258 33554727 1312752177 285344258 33554727 1312752150 285344258 33554727 1312752131 285344258 33554727 1312752133 285344258 33554727 1312752135 285344258 33554727 1312752137 285344258 33554727 1312752139 285344258 33554727 1312752141 285344258 33554727 1312752143 285344258 33554727 1312752172 285344258 33554727 1312752173 285344258 33554727 1312752115 285344258 33554727 1312752117 285344258 33554727 1312752118 285344258 33554727 1312752119 285344258 33554727 1312752120 285344258 33554727 1312752121 285344258 33554727 1312752122 285344258 33554727 1312752170 285344258 33554727 1312752171 285344258 33554727 1312752151 285344258 33554727 1312752152 285344258 33554727 1312752153 285344258 33554727 1312752154 285344258 33554727 1312752155 285344258 33554727 1312752156 285344258 33554727 541</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>메세지 변동이 있는지 확인</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 4060 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>메세지 변동 확인 시 프레임 카운트 초기화</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 16188 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 4060 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 256 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16188 0 1 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>설정 시간마다 1줄씩 제거</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 16188 1 16186 1 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 149 0 8 149 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 16188 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0153">
+    <name>■■■■■■■■■■■■■</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0154">
+    <name>일반 메세지 출력</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>T[145]에 출력할 메세지 입력 후 [커먼이벤트 154] 호출</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12110</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>15 0 150 0 1 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>이전 메세지가 출력 전이면 대기처리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 256 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12120</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16 150 0 0 145 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 145 0 0 0 0 0</parameters>
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0155">
+    <name>아이템 지급 및 메세지 처리</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>v[16431]에 획득한 아이템 ID, v[16432]에 획득 수량 입력 후 [커먼이벤트 155] 호출</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>획득수량이 0 일때 '[아이템이름] 획득' 출력 , 1이상 '[아이템이름] n개 획득' 출력</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12110</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>15 0 150 0 1 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>이전 메세지가 출력 전이면 대기처리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 256 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12120</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10320</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 1 16431 1 16432</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16432 0 1 3 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>\c[\v[16445]]</string>
+        <parameters>0 185 0 262144 13 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string />
+        <parameters>256 185 0 769 2 16431 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string> </string>
+        <parameters>0 185 0 262145 1 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string />
+        <parameters>16 185 0 257 16432 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>개 획득\c[0]</string>
+        <parameters>0 185 0 262145 12 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>\c[\v[16445]]</string>
+        <parameters>0 185 0 262144 13 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string />
+        <parameters>256 185 0 769 2 16431 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string> </string>
+        <parameters>0 185 0 262145 1 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>획득\c[0]</string>
+        <parameters>0 185 0 262145 9 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16 150 0 0 185 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>입력값 초기화</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16431 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16432 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 185 0 0 0 0 0</parameters>
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0156">
+    <name>경험치 지급 및 메세지 처리</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>v[16433]에 획득한 경험치 입력 후 [커먼이벤트 156] 호출</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12110</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>15 0 150 0 1 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>이전 메세지가 출력 전이면 대기처리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 256 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12120</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10410</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 0 0 1 16433 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>4 257 0 0 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>\c[\v[16442]]\v[16433] AB_EXP 획득\c[0]</string>
+        <parameters>0 185 0 262144 39 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>1</indent>
+        <string />
+        <parameters>4 27 0 0 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>2</indent>
+        <string>\c[\v[16442]]\v[16433] AB_EXP 획득\c[0]</string>
+        <parameters>0 185 0 262144 39 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>2</indent>
+        <string>\c[\v[16442]]\v[16433] EXP 획득\c[0]</string>
+        <parameters>0 185 0 262144 36 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16 150 0 0 185 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>입력값 초기화</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16433 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 185 0 0 0 0 0</parameters>
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0157">
+    <name>경험치북 지급 및 메세지 처리</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>v[16431]에 획득한 아이템 ID, v[16432]에 획득 수량 입력 후 [커먼이벤트 155] 호출</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>획득수량이 0 일때 '[아이템이름] 획득' 출력 , 1이상 '[아이템이름] n개 획득' 출력</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12110</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>15 0 150 0 1 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>이전 메세지가 출력 전이면 대기처리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 256 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12120</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10320</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 1 16431 1 16432</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16432 0 1 3 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>\c[\v[16443]]</string>
+        <parameters>0 185 0 262144 13 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string />
+        <parameters>256 185 0 769 2 16431 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string> </string>
+        <parameters>0 185 0 262145 1 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string />
+        <parameters>16 185 0 257 16432 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>개 획득\c[0]</string>
+        <parameters>0 185 0 262145 12 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>\c[\v[16443]]</string>
+        <parameters>0 185 0 262144 13 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string />
+        <parameters>256 185 0 769 2 16431 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string> </string>
+        <parameters>0 185 0 262145 1 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>획득\c[0]</string>
+        <parameters>0 185 0 262145 9 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16 150 0 0 185 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>입력값 초기화</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16431 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16432 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 185 0 0 0 0 0</parameters>
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0158">
+    <name>퀘스트 아이템 지급 메세지 처리</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>v[16431]에 획득한 아이템 ID, v[16432]에 획득 수량 입력 후 [커먼이벤트 155] 호출</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>획득수량이 0 일때 '[아이템이름] 획득' 출력 , 1이상 '[아이템이름] n개 획득' 출력</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12110</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>15 0 150 0 1 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>이전 메세지가 출력 전이면 대기처리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 256 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12120</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10320</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 1 16431 1 16432</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16432 0 1 3 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>\c[\v[16444]]</string>
+        <parameters>0 185 0 262144 13 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string />
+        <parameters>256 185 0 769 2 16431 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string> </string>
+        <parameters>0 185 0 262145 1 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string />
+        <parameters>16 185 0 257 16432 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>개 획득\c[0]</string>
+        <parameters>0 185 0 262145 12 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>\c[\v[16444]]</string>
+        <parameters>0 185 0 262144 13 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string />
+        <parameters>256 185 0 769 2 16431 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string> </string>
+        <parameters>0 185 0 262145 1 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>획득\c[0]</string>
+        <parameters>0 185 0 262145 9 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16 150 0 0 185 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>입력값 초기화</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16431 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16432 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 185 0 0 0 0 0</parameters>
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0159">
+    <name>골드 지급 및 메세지 처리</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>v[16433]에 획득한 경험치 입력 후 [커먼이벤트 156] 호출</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12110</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>15 0 150 0 1 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>이전 메세지가 출력 전이면 대기처리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 256 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12120</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10310</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 1 16434</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string>\c[\v[16441]]\v[16434]Ｇ 획득\c[0]</string>
+        <parameters>0 185 0 262144 34 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16 150 0 0 185 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>입력값 초기화</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16433 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 185 0 0 0 0 0</parameters>
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0160">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0161">
+    <name>■■■■■■■■■■■■■</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>3008</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 2 0 16052 16065 0 0 0</parameters>
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0162">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0163">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0164">
+    <name>■■■■■■■■■■■■■</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>3008</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 2 0 16052 16065 0 0 0</parameters>
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0165">
+    <name>특수 던전 경험치 테이블</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>초기화</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 202 0 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>맵 체크 및 분류</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16 0 0 0 0 0 1077952576 977289280 33686094 75537 973155842 33686094 75537 973156098 33686094 75537 973156354 33686094 75537 973156610 33686094 75537 973160962 33686094 75537 973161218 33686094 75537 973187330 33686094 75537 135426</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>endor</string>
+        <parameters>0 202 0 0 5 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>경험치 북 지급</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>2055</code>
+        <indent>0</indent>
+        <string>/\t[202]/\v[2965]/book</string>
+        <parameters>0 2 1 201 0 1 0 2966 0 22 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 1 2966 0 2967</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>2055</code>
+        <indent>1</indent>
+        <string>/\t[202]/\v[2965]/book/\v[2967]/id</string>
+        <parameters>0 0 1 201 0 1 0 16431 0 34 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>2055</code>
+        <indent>1</indent>
+        <string>/\t[202]/\v[2965]/book/\v[2967]/count</string>
+        <parameters>0 0 1 201 0 1 0 16432 0 37 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 3173 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 16432 0 3 1 3000</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 157 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 1 2966 0 2967</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0166">
+    <name>소울드레이너</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string>소울드레이너 발동!</string>
+        <parameters>0 145 0 0 18 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 154 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>119 10001 1 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16431 0 0 0 2090</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 155 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>4 257 1 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>1</indent>
+        <string />
+        <parameters>4 27 1 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 16433 0 0 0 1000</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 156 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10410</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 0 0 0 1000 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10320</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 0 2090 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 1676 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 54 54 0 4 2090 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 54 0 20 1 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16484 0 0 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>1</indent>
+        <string>늑대영혼석 20개를 모두 모았다.
+피에트마을 메사라에게 가보자.</string>
+        <parameters>0 145 0 0 60 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 154 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>1</indent>
+        <string />
+        <parameters>5 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10810</code>
+        <indent>1</indent>
+        <string />
+        <parameters>97 61 3 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12310</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0167">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0168">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0169">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0170">
+    <name>■■■■■■■■■■■■■</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0171">
+    <name>이벤트 말풍선 처리[대상:이이벤트]</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>v[16070] = 말풍선 Y축 좌표 보정값(필요 시 입력)</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>v[16069] 출력 대상 이벤트 ID</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>t[511] 출력 메세지 입력 후 커먼 171 호출</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>출력대상 ID : 10005 -&gt; 이이벤트</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16069 0 0 0 10005</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 177 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 179 0</parameters>
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0172">
+    <name>이벤트 말풍선 처리[대상 지정]</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>v[16070] = 말풍선 Y축 좌표 보정값(필요 시 입력)</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>v[16069] 출력 대상 이벤트 ID</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>t[511] 출력 메세지 입력 후 커먼 172 호출</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 177 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 179 0</parameters>
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0173">
+    <name>이벤트 말풍선 처리[대상 : 주인공]</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>v[16070] = 말풍선 Y축 좌표 보정값(필요 시 입력)</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>v[16069] 출력 대상 이벤트 ID</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>t[511] 출력 메세지 입력 후 커먼 173 호출</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 177 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>출력대상 ID : 10001 -&gt; 주인공</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16069 0 0 0 10001</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>주인공 이름 자동 입력 처리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string>[</string>
+        <parameters>0 512 0 0 1 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 512 0 769 0 1 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string>]
+</string>
+        <parameters>0 512 0 1 2 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16 512 0 1 511 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16 511 0 0 512 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 179 0</parameters>
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0174">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0175">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0176">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0177">
+    <name>말풍선 이미지 번호 지정</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>이미지 번호 지정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16051 0 0 0 992</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16052 0 0 0 993</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16053 0 0 0 994</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16054 0 0 0 995</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>말풍선 꼬리 초기화</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16075 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0178">
+    <name>UI 충돌 검사</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>말풍선과 ui 충돌 검사</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>UI 충돌 판정용 플래그 및 타입 초기화</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16086 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16087 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>[게이지바 충돌 검사](상단 마진 8픽셀 확장)</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16078 1 16080 5 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>1</indent>
+        <string />
+        <parameters>16 0 0 0 0 0 1027686721 1053426184 1053688328 -922613698 -805173186 34094398 137445064 20893442 34094600 34094791 16081</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 16086 0 0 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 16087 0 0 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>[미니맵 충돌 검사](상하 마진 8픽셀 확장)</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16082 1 16084 5 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>1</indent>
+        <string />
+        <parameters>16 0 0 0 0 0 1027686721 1053426184 1053950472 -922613698 -738064322 34094398 137445064 20894466 34094600 34094791 16085</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 16086 0 0 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 16087 0 0 0 2</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0179">
+    <name>말풍선 시스템</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>이동 감지</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>출력 할 대상이 정지 상태일때 출력</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16059 0 0 21 6 38678836 -989722622 1308885310 302121474 17039655 16</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16060 0 0 21 6 38678836 -989722622 1308950846 302121474 17105191 16</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>1</indent>
+        <string />
+        <parameters>16 0 0 0 0 0 34093633 81595 -1140717510 318</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>이동 완료 시 루프 종료</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>이동중일때는 대기</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 256 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>활성화된 UI 영역 정보 획득</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16078 16081 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 2503 1 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>게이지바가 켜져있을 때</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 1 2 5 16078 16079 16080 16081</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16079 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16082 16085 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16 0 0 0 0 0 34159169 16846783 -1442707398 318</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>미니맵이 출력 중 일 때</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 1 2 16008 16082 16083 16084 16085</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>상단 출력 시도</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16061 0 0 21 3 134349390 20890882 4</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16062 0 0 21 5 38678832 -989722622 17105214 -972945376 62</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>텍스트 출력</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3007</code>
+        <indent>0</indent>
+        <string>\t[511]speech bubbleGalmuri7 Regular</string>
+        <parameters>100663313 16053 16061 16062 100 0 100 100 100 100 0 0 0 4096 1 7 0 97 0 0 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>X, Y, W, H 획득</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 2 0 16053 16067 16068 16063 16064</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>텍스트의 상하좌우 좌표 획득</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 2 2 16053 16073 16071 16074 16072</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>상단 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16071 0 1 0 9</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 178 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16 0 0 0 0 1 34093889 81607 -704509894 318</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16075 0 0 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>우측 출력 시도(상단 경계 초과)</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>말풍선을 출력 할 타겟의 좌표 처리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16061 0 0 21 6 38678576 -989722622 17039678 240005902 -972945407 131390</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16062 0 0 21 5 38678832 -989722622 17105214 -972945368 62</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>텍스트 출력</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3007</code>
+        <indent>1</indent>
+        <string>\t[511]speech bubbleGalmuri7 Regular</string>
+        <parameters>16777233 16053 16061 16062 100 0 100 100 100 100 0 0 0 4096 1 7 0 97 0 0 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>X, Y, W, H 획득</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 2 0 16053 16067 16068 16063 16064</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>말풍선 크기 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16063 0 2 0 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16064 0 2 0 16</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>텍스트의 상하좌우 좌표 획득</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 2 2 16053 16073 16071 16074 16072</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>상단 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16071 0 1 0 9</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 178 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>1</indent>
+        <string />
+        <parameters>16 0 0 0 0 1 34094145 1073888970 34093569 81622</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 16075 0 0 0 2</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>좌측 출력 시도(우측 경계 초과)</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>말풍선을 출력 할 타겟의 좌표 처리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 16061 0 0 21 8 1311846705 34079234 67190469 34082305 1311981247 34078990 33636038 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 16062 0 0 21 5 38678832 -989722622 17105214 -972945368 62</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>텍스트 출력</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3007</code>
+        <indent>2</indent>
+        <string>\t[511]speech bubbleGalmuri7 Regular</string>
+        <parameters>16777233 16053 16061 16062 100 0 100 100 100 100 0 0 0 4096 1 7 0 97 0 0 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>X, Y, W, H 획득</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>2</indent>
+        <string />
+        <parameters>1 2 0 16053 16067 16068 16063 16064</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>텍스트의 상하좌우 좌표 획득</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>2</indent>
+        <string />
+        <parameters>1 2 2 16053 16073 16071 16074 16072</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>상단 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 16071 0 1 0 9</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 178 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>2</indent>
+        <string />
+        <parameters>16 0 0 0 0 1 34093889 81609 -704509894 318</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>3</indent>
+        <string />
+        <parameters>0 16075 0 0 0 3</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>3</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>하단 출력 시도(좌측 경계 초과)</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>말풍선을 출력 할 타겟의 좌표 처리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>3</indent>
+        <string />
+        <parameters>0 16061 0 0 21 3 33705521 1053098504 234947585</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>3</indent>
+        <string />
+        <parameters>0 16062 0 0 21 5 38678832 -989722622 17105214 -972945392 62</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>텍스트 출력</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3007</code>
+        <indent>3</indent>
+        <string>\t[511]speech bubbleGalmuri7 Regular</string>
+        <parameters>100663313 16053 16061 16062 100 0 100 100 100 100 0 0 0 4096 1 7 0 97 0 0 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>X, Y, W, H 획득</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>3</indent>
+        <string />
+        <parameters>1 2 0 16053 16067 16068 16063 16064</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>텍스트의 상하좌우 좌표 획득</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>3</indent>
+        <string />
+        <parameters>1 2 2 16053 16073 16071 16074 16072</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>상단 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>3</indent>
+        <string />
+        <parameters>0 16071 0 1 0 9</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>3</indent>
+        <string />
+        <parameters>0 16075 0 0 0 4</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>하단 출력 시점의 정확한 UI 충돌 검사 재실행 (잔여 타입 방지)</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>3</indent>
+        <string />
+        <parameters>0 178 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>하단출력 기본 Y좌표 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>3</indent>
+        <string />
+        <parameters>0 16062 0 2 0 32</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>UI충돌 시 높이만큼 Y추가 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>3</indent>
+        <string />
+        <parameters>0 16088 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>3</indent>
+        <string />
+        <parameters>1 16087 0 1 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10110</code>
+        <indent>4</indent>
+        <string>\v[16087]</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>4</indent>
+        <string />
+        <parameters>0 2 1 5 0 0 0 16088</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>4</indent>
+        <string />
+        <parameters>0 16062 0 1 1 16088</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>4</indent>
+        <string />
+        <parameters>0 16062 0 2 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>4</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>3</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>3</indent>
+        <string />
+        <parameters>1 16087 0 2 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10110</code>
+        <indent>4</indent>
+        <string>\v[16087]</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>4</indent>
+        <string />
+        <parameters>1 2 1 16008 0 0 0 16088</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>4</indent>
+        <string />
+        <parameters>0 16062 0 1 1 16088</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>4</indent>
+        <string />
+        <parameters>0 16062 0 2 0 22</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>4</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>3</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>3</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>3</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>화면 경계 보정 (좌/우/상/하)</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16073 0 0 4 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>경계를 벗어나지 않도록 좌표 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16061 0 1 18 16073 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16074 0 320 3 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>경계를 벗어나지 않도록 좌표 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16061 0 2 21 3 17714737 1053426184 81922</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16071 0 0 4 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>경계를 벗어나지 않도록 좌표 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16062 0 1 18 16071 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16072 0 240 3 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>경계를 벗어나지 않도록 좌표 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16062 0 2 21 3 17714737 1053295112 61441</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string> 보정된 좌표로 최종 텍스트 재출력 및 정보 갱신</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16075 0 1 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>좌표 보정 후 재출력</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3007</code>
+        <indent>1</indent>
+        <string>\t[511]speech bubbleGalmuri7 Regular</string>
+        <parameters>100663313 16053 16061 16062 100 0 100 100 100 100 0 0 0 4096 1 7 0 97 0 0 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 16075 0 4 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>좌표 보정 후 재출력</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3007</code>
+        <indent>2</indent>
+        <string>\t[511]speech bubbleGalmuri7 Regular</string>
+        <parameters>83886097 16053 16061 16062 100 0 100 100 100 100 0 0 0 4096 1 7 0 97 0 0 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>2</indent>
+        <string>좌표 보정 후 재출력</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3007</code>
+        <indent>2</indent>
+        <string>\t[511]speech bubbleGalmuri7 Regular</string>
+        <parameters>16777233 16053 16061 16062 100 0 100 100 100 100 0 0 0 4096 1 7 0 97 0 0 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 2 0 16053 16067 16068 16063 16064</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>말풍선 배경 및 외곽선 출력</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>말풍선 크기 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16063 0 2 0 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16064 0 2 0 16</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3007</code>
+        <indent>0</indent>
+        <string>speech bubbleGalmuri7 Regular</string>
+        <parameters>65553 16051 16067 16068 100 30 100 100 100 100 0 0 0 4352 1 7 0 97 16063 16064 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3007</code>
+        <indent>0</indent>
+        <string>speech bubbleGalmuri7 Regular</string>
+        <parameters>65553 16052 16067 16068 100 0 100 100 100 100 0 0 0 0 1 7 0 97 16063 16064 10</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>말풍선 꼬리 출력 (V[16075:bubble dir] 기준)</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16075 0 1 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>상단 출력 -&gt; 말풍선 하단에 꼬리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16065 0 0 21 3 134349390 20890882 4</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 2 2 16052 0 0 0 16066</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11110</code>
+        <indent>1</indent>
+        <string>UI\speech bubble tail</string>
+        <parameters>16054 1281 16065 16066 256 100 0 1 100 100 100 100 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16075 0 2 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>우측 출력 -&gt; 말풍선 좌측에 꼬리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 2 2 16052 16065 16076 0 16077</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>말풍선 상하 중간점 계산</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16066 0 0 21 2 -872282064 524606</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>X축 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16065 0 1 21 1 1025</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11110</code>
+        <indent>1</indent>
+        <string>UI\speech bubble tail</string>
+        <parameters>16054 2049 16065 16066 256 100 0 1 100 100 100 100 3 90 0 1 0 1 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16075 0 3 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>우측 출력 -&gt; 말풍선 좌측에 꼬리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 2 2 16052 0 16076 16065 16077</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>말풍선 상하 중간점 계산</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16066 0 0 21 2 -872282064 524606</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>X축 보정</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16065 0 2 21 1 1025</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11110</code>
+        <indent>1</indent>
+        <string>UI\speech bubble tail</string>
+        <parameters>16054 1793 16065 16066 256 100 0 1 100 100 100 100 3 270 0 1 0 1 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 16075 0 4 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>1</indent>
+        <string>상단 출력 -&gt; 말풍선 하단에 꼬리</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>1</indent>
+        <string />
+        <parameters>0 16065 0 0 6 16069 4 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3008</code>
+        <indent>1</indent>
+        <string />
+        <parameters>1 2 2 16052 0 16066 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11110</code>
+        <indent>1</indent>
+        <string>UI\speech bubble tail</string>
+        <parameters>16054 1537 16065 16066 256 100 0 1 100 100 100 100 0 0 8192 1 0 1 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>0</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>출력 후 잠시 대기</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>확인키 입력 대기</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 1 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>초기화 및 이미지 삭제</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16069 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16070 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 16075 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11130</code>
+        <indent>0</indent>
+        <string />
+        <parameters>16051 3 16054</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>3020</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 511 0 0 0 0 0</parameters>
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0180">
+    <name>■■■■■■■■■■■■■</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0181">
+    <name>베크나탑 패배</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10320</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 0 2339 0 99</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10320</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 0 2337 0 99</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10320</code>
+        <indent>0</indent>
+        <string />
+        <parameters>1 0 2338 0 99</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 633 633 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 634 634 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 635 635 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 636 636 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 637 637 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 638 638 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 639 639 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 640 640 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 641 641 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 642 642 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 643 643 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 644 644 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 645 645 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 646 646 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 647 647 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 648 648 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 649 649 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 650 650 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 651 651 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 652 652 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 653 653 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 654 654 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 655 655 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 656 656 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 657 657 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 658 658 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 659 659 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 623 623 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 625 625 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 627 627 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 629 629 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 632 632 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10810</code>
+        <indent>0</indent>
+        <string />
+        <parameters>126 19 19 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12410</code>
+        <indent>0</indent>
+        <string>===================================================</string>
+        <parameters />
+      </EventCommand>
+    </event_commands>
+  </CommonEvent>
+  <CommonEvent id="0182">
+    <name>■■■■■■■■■■■■■</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0183">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0184">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0185">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0186">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0187">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0188">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0189">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0190">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0191">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0192">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0193">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0194">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0195">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0196">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0197">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0198">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0199">
+    <name />
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+  <CommonEvent id="0200">
+    <name>■■■특수상황조치■■■</name>
+    <trigger>5</trigger>
+    <switch_flag>F</switch_flag>
+    <switch_id>1</switch_id>
+    <event_commands />
+  </CommonEvent>
+</commonevents>

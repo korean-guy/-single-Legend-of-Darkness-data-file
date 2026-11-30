@@ -1,0 +1,353 @@
+//몬스터 체력 표시
+
+
+@comment "==================================================="
+@comment "set transparency"
+v[1068] = 20
+@comment "==================================================="
+@btl.getInfo .troop .alive .dst v[1051]
+v[1056..1066] = 0
+@loop v[1051] .dst v[1052] {
+    @comment "get enemy ID, name"
+    v[1059] = enemy[v[1052]].id
+    t[1004] .asg  .enemy[v[1059]].name
+    @comment "==================================================="
+    @comment "data processing"
+    @comment "==================================================="
+    @comment "reset count"
+    v[1041] = 0
+    @comment "load data"
+    t[1007] .asg  .file "..\data\data", .sjis
+    @loop .inf() {
+        @comment "Check the number of data lines for infinite loop protection"
+        t[1007] .popLine t[1008]
+        v[1041] += 1
+        @if t[1007] .eq "" {
+            @comment "If empty, roof brake"
+            @break
+            
+        }
+        
+    }
+    
+    @comment "reload data"
+    t[1007] .asg  .file "..\data\data", .sjis
+    @comment "Repeat as many times as the data counter"
+    @loop v[1041] {
+        t[1007] .popLine t[1008]
+        t[1008] .split ",", t[1009], v[0]
+        t[1008] .inStr t[1004], v[1042],  .beg 0
+        @if v[1042] != -1 {
+            @comment "-1 = Failed to find"
+            @break
+            
+        }
+        t[1009..1010] .asg ""
+        
+    }
+    
+    @comment "==================================================="
+    @comment "Numbering images"
+    @comment "==================================================="
+    @comment "Assign 12 image numbers to each enemy"
+    @comment "Image numbers are assigned from 601 to 700"
+    v[1056] = (v[1052] + 1) * 12 - 12 + 601
+    v[1058] = v[1056]
+    @comment "==================================================="
+    @comment "get enemy info."
+    @btl.getInfo .enemy[v[1052]] .misc .dst v[1071]
+    @msg.show "\v[1071],\v[1072]
+\v[1073],\v[1074],\v[1075],\v[1076]"
+    v[1053] = enemy[v[1052]].hp
+    v[1054] = enemy[v[1052]].mhp
+    @comment "==================================================="
+    @comment "Normal Monster (blank)"
+    @comment "Characters other than spaces = Not used (except boss, named)"
+    @comment "==================================================="
+    @if t[1009] .eq "" {
+        v[1055] = v[1053] * 100 / v[1054] / 4 + 1
+        v[1072] += 40
+        @pic[v[1056]].show {
+            "UI\gauge\hp bar 26"
+            .pos v[1071], v[1072] .center
+            .chromakey 1
+            .scale 100
+            .trans v[1068]
+            .rgbs 100, 100, 100, 100
+            .rotate 0
+            .grid 1, 26 .cell v[1055]
+            .battleLayer 2
+            .eraseWhenTransfer
+        }
+        v[1056] += 1
+        @btl.getInfo .enemy[v[1052]] .state .dst v[1301]
+        @comment "get states data"
+        @loop v[1301] .dst v[1057] {
+            @if v[1057] == 0 {
+                @comment "reset variable"
+                t[1005] .asg ""
+                t[1006] .asg ""
+                
+            }
+            v[1057] += 1
+            @if `v[1301 + v[1057]] == 1 {
+                t[1005] .asg  .state[v[1057]].name
+                t[1006] .cat  .subs t[1005], 0, 2
+                
+            }
+            
+        }
+        
+        v[1072] += 10
+        @pic[v[1056]].strpic {
+            "\t[1006]"
+            .pos v[1071], v[1072] .center
+            .size 0, 0            .chromakey 1
+            .scale 100
+            .trans v[1068]
+            .rgbs 100, 100, 100, 100
+            .font "Galmuri7 Regular", 10
+            .spacing 0, 4
+            .skin "system_n" .nobg .noframe .noPadding
+            .battleLayer 2
+            .eraseWhenEndBattle
+        }
+        
+    }
+    @comment "==================================================="
+    @comment "Boss Monster"
+    @comment "==================================================="
+    @if t[1009] .eq "boss" {
+        v[1055] = v[1053] * 100 / v[1054] + 1
+        @comment "set boss X, Y"
+        v[1061] = 10
+        v[1062] = 10
+        @comment "==================================================="
+        @comment "name output"
+        @pic[v[1056]].strpic {
+            "\t[1004]"
+            .pos v[1061], v[1062] .left
+            .size 0, 0            .chromakey 1
+            .scale 100
+            .trans 0
+            .rgbs 100, 100, 100, 100
+            .font "Galmuri7 Regular", 10
+            .spacing 0, 4
+            .skin "system_n" .nobg .noframe .noPadding
+            .battleLayer 2
+            .eraseWhenEndBattle
+        }
+        @pic[v[1056]].getInfo .xywh .currentRect v[0], v[0], v[1064], v[1065]
+        v[1064] += 4
+        v[1065] += 1
+        v[1067] = v[1065]
+        @comment "name background"
+        @pic[v[1056]].strpic {
+            ""
+            .pos v[1061], v[1062] .left
+            .size v[1064], v[1065]            .chromakey 1
+            .scale 100
+            .trans v[1068]
+            .rgbs 100, 100, 100, 100
+            .font "Galmuri7 Regular", 10
+            .spacing 0, 4
+            .skin "system_n" .tiled .noPadding
+            .battleLayer 2
+            .eraseWhenEndBattle
+        }
+        v[1056] += 1
+        v[1061] += 3
+        v[1062] += 1
+        @pic[v[1056]].getInfo .xywh .currentRect v[0], v[0], v[0], v[1067]
+        @pic[v[1056]].strpic {
+            "\t[1004]"
+            .pos v[1061], v[1062] .left
+            .size 0, 0            .chromakey 1
+            .scale 100
+            .trans v[1068]
+            .rgbs 100, 100, 100, 100
+            .font "Galmuri7 Regular", 10
+            .spacing 0, 4
+            .skin "system_n" .nobg .noframe .noPadding
+            .battleLayer 2
+            .eraseWhenEndBattle
+        }
+        @comment "==================================================="
+        @comment "gauge output"
+        v[1061] -= 3
+        v[1062] += 8
+        v[1056] += 1
+        @pic[v[1056]].show {
+            "UI\gauge\hp bar 101"
+            .pos v[1061], v[1062] .left
+            .chromakey 1
+            .scale 100
+            .trans v[1068]
+            .rgbs 100, 100, 100, 100
+            .rotate 0
+            .grid 1, 101 .cell v[1055]
+            .battleLayer 2
+            .eraseWhenTransfer
+        }
+        @pic[v[1056]].getInfo .ltrb .currentRect v[0], v[0], v[1063], v[0]
+        @comment "==================================================="
+        @comment "get states data"
+        @btl.getInfo .enemy[v[1052]] .state .dst v[1301]
+        @loop v[1301] .dst v[1057] {
+            @if v[1057] == 0 {
+                @comment "reset variable"
+                t[1005] .asg ""
+                t[1006] .asg ""
+                
+            }
+            v[1057] += 1
+            @if `v[1301 + v[1057]] == 1 {
+                t[1005] .asg  .state[v[1057]].name
+                t[1006] .cat  .subs t[1005], 0, 2
+                
+            }
+            
+        }
+        
+        @comment "states output"
+        v[1056] += 1
+        @pic[v[1056]].strpic {
+            "\t[1006]"
+            .pos v[1063], v[1062] .left
+            .size 0, 0            .chromakey 1
+            .scale 100
+            .trans v[1068]
+            .rgbs 100, 100, 100, 100
+            .font "Galmuri7 Regular", 10
+            .spacing 0, 4
+            .skin "system_n" .nobg .noframe .noPadding
+            .battleLayer 2
+            .eraseWhenEndBattle
+        }
+        v[1060] += 1
+        
+    }
+    @comment "==================================================="
+    @comment "named"
+    @comment "==================================================="
+    @if t[1009] .eq "named" {
+        v[1055] = v[1053] * 100 / v[1054] / 2 + 1
+        @comment "set boss X, Y"
+        v[1061] = 10
+        v[1062] = 10 + v[1060] * (v[1065] + 10)
+        @comment "==================================================="
+        @comment "name output"
+        @pic[v[1056]].strpic {
+            "\t[1004]"
+            .pos v[1061], v[1062] .left
+            .size 0, 0            .chromakey 1
+            .scale 100
+            .trans 0
+            .rgbs 100, 100, 100, 100
+            .font "Galmuri7 Regular", 10
+            .spacing 0, 4
+            .skin "system_n" .nobg .noframe .noPadding
+            .battleLayer 2
+            .eraseWhenEndBattle
+        }
+        @pic[v[1056]].getInfo .xywh .currentRect v[0], v[0], v[1064], v[1065]
+        v[1064] += 4
+        v[1065] += 1
+        v[1067] = v[1065]
+        @comment "name background"
+        @pic[v[1056]].strpic {
+            ""
+            .pos v[1061], v[1062] .left
+            .size v[1064], v[1065]            .chromakey 1
+            .scale 100
+            .trans v[1068]
+            .rgbs 100, 100, 100, 100
+            .font "Galmuri7 Regular", 10
+            .spacing 0, 4
+            .skin "system_n" .tiled .noPadding
+            .battleLayer 2
+            .eraseWhenEndBattle
+        }
+        v[1056] += 1
+        v[1061] += 3
+        v[1062] += 1
+        @pic[v[1056]].getInfo .xywh .currentRect v[0], v[0], v[0], v[1067]
+        @pic[v[1056]].strpic {
+            "\t[1004]"
+            .pos v[1061], v[1062] .left
+            .size 0, 0            .chromakey 1
+            .scale 100
+            .trans v[1068]
+            .rgbs 100, 100, 100, 100
+            .font "Galmuri7 Regular", 10
+            .spacing 0, 4
+            .skin "system_n" .nobg .noframe .noPadding
+            .battleLayer 2
+            .eraseWhenEndBattle
+        }
+        @comment "==================================================="
+        @comment "gauge output"
+        v[1061] -= 3
+        v[1062] += 8
+        v[1056] += 1
+        @pic[v[1056]].show {
+            "UI\gauge\hp bar 51"
+            .pos v[1061], v[1062] .left
+            .chromakey 1
+            .scale 100
+            .trans v[1068]
+            .rgbs 100, 100, 100, 100
+            .rotate 0
+            .grid 1, 51 .cell v[1055]
+            .battleLayer 2
+            .eraseWhenTransfer
+        }
+        @pic[v[1056]].getInfo .ltrb .currentRect v[0], v[0], v[1063], v[0]
+        @comment "==================================================="
+        @comment "get states data"
+        @btl.getInfo .enemy[v[1052]] .state .dst v[1301]
+        @loop v[1301] .dst v[1057] {
+            @if v[1057] == 0 {
+                @comment "reset variable"
+                t[1005] .asg ""
+                t[1006] .asg ""
+                
+            }
+            v[1057] += 1
+            @if `v[1301 + v[1057]] == 1 {
+                t[1005] .asg  .state[v[1057]].name
+                t[1006] .cat  .subs t[1005], 0, 2
+                
+            }
+            
+        }
+        
+        @comment "states output"
+        v[1056] += 1
+        @pic[v[1056]].strpic {
+            "\t[1006]"
+            .pos v[1063], v[1062] .left
+            .size 0, 0            .chromakey 1
+            .scale 100
+            .trans v[1068]
+            .rgbs 100, 100, 100, 100
+            .font "Galmuri7 Regular", 10
+            .spacing 0, 4
+            .skin "system_n" .nobg .noframe .noPadding
+            .battleLayer 2
+            .eraseWhenEndBattle
+        }
+        v[1060] += 1
+        
+    }
+    @comment "==================================================="
+    @comment "Delete image if monster's HP is 0"
+    @if v[1053] <= 0 {
+        @pic[v[1058]..v[1056]].erase
+        
+    }
+    @comment "==================================================="
+    
+}
+
+@wait 0
