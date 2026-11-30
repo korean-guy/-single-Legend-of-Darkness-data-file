@@ -2156,12 +2156,6 @@
             <string />
             <parameters>0 0 24</parameters>
           </EventCommand>
-          <EventCommand>
-            <code>11410</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1 0 0</parameters>
-          </EventCommand>
         </event_commands>
       </TroopPage>
     </pages>
@@ -3355,12 +3349,6 @@
             <indent>0</indent>
             <string />
             <parameters>0 0 24</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>11410</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1 0 0</parameters>
           </EventCommand>
         </event_commands>
       </TroopPage>
@@ -5497,75 +5485,58 @@
     </pages>
   </Troop>
   <Troop id="2008">
-    <name>---빼빼롱이벤트----</name>
+    <name>-------노비스-------</name>
     <members>
       <TroopMember id="0001">
-        <enemy_id>1796</enemy_id>
-        <x>48</x>
-        <y>116</y>
+        <enemy_id>1</enemy_id>
+        <x>99</x>
+        <y>82</y>
         <invisible>F</invisible>
       </TroopMember>
-    </members>
-    <auto_alignment>F</auto_alignment>
-    <terrain_set />
-    <appear_randomly>F</appear_randomly>
-    <pages>
-      <TroopPage id="0001">
-        <condition>
-          <TroopPageCondition>
-            <flags>
-              <TroopPageCondition_Flags>
-                <switch_a>F</switch_a>
-                <switch_b>F</switch_b>
-                <variable>F</variable>
-                <turn>T</turn>
-                <fatigue>F</fatigue>
-                <enemy_hp>F</enemy_hp>
-                <actor_hp>F</actor_hp>
-                <turn_enemy>F</turn_enemy>
-                <turn_actor>F</turn_actor>
-                <command_actor>F</command_actor>
-              </TroopPageCondition_Flags>
-            </flags>
-            <switch_a_id>1</switch_a_id>
-            <switch_b_id>1</switch_b_id>
-            <variable_id>1</variable_id>
-            <variable_value>0</variable_value>
-            <turn_a>0</turn_a>
-            <turn_b>0</turn_b>
-            <fatigue_min>0</fatigue_min>
-            <fatigue_max>100</fatigue_max>
-            <enemy_id>0</enemy_id>
-            <enemy_hp_min>0</enemy_hp_min>
-            <enemy_hp_max>100</enemy_hp_max>
-            <actor_id>1</actor_id>
-            <actor_hp_min>0</actor_hp_min>
-            <actor_hp_max>100</actor_hp_max>
-            <turn_enemy_id>0</turn_enemy_id>
-            <turn_enemy_a>0</turn_enemy_a>
-            <turn_enemy_b>0</turn_enemy_b>
-            <turn_actor_id>1</turn_actor_id>
-            <turn_actor_a>0</turn_actor_a>
-            <turn_actor_b>0</turn_actor_b>
-            <command_actor_id>1</command_actor_id>
-            <command_id>1</command_id>
-          </TroopPageCondition>
-        </condition>
-        <event_commands />
-      </TroopPage>
-    </pages>
-  </Troop>
-  <Troop id="2009">
-    <name>푸딩슬라임</name>
-    <members>
-      <TroopMember id="0001">
-        <enemy_id>1796</enemy_id>
+      <TroopMember id="0002">
+        <enemy_id>1</enemy_id>
+        <x>99</x>
+        <y>94</y>
+        <invisible>F</invisible>
+      </TroopMember>
+      <TroopMember id="0003">
+        <enemy_id>1</enemy_id>
+        <x>93</x>
+        <y>107</y>
+        <invisible>F</invisible>
+      </TroopMember>
+      <TroopMember id="0004">
+        <enemy_id>1</enemy_id>
+        <x>93</x>
+        <y>120</y>
+        <invisible>F</invisible>
+      </TroopMember>
+      <TroopMember id="0005">
+        <enemy_id>1</enemy_id>
         <x>40</x>
-        <y>124</y>
+        <y>88</y>
+        <invisible>F</invisible>
+      </TroopMember>
+      <TroopMember id="0006">
+        <enemy_id>1</enemy_id>
+        <x>40</x>
+        <y>101</y>
+        <invisible>F</invisible>
+      </TroopMember>
+      <TroopMember id="0007">
+        <enemy_id>1</enemy_id>
+        <x>35</x>
+        <y>114</y>
+        <invisible>F</invisible>
+      </TroopMember>
+      <TroopMember id="0008">
+        <enemy_id>1</enemy_id>
+        <x>35</x>
+        <y>126</y>
         <invisible>F</invisible>
       </TroopMember>
     </members>
-    <auto_alignment>F</auto_alignment>
+    <auto_alignment>T</auto_alignment>
     <terrain_set />
     <appear_randomly>F</appear_randomly>
     <pages>
@@ -5612,33 +5583,33 @@
         </condition>
         <event_commands>
           <EventCommand>
-            <code>11510</code>
+            <code>3020</code>
             <indent>0</indent>
-            <string>어둠의전설 우드랜드</string>
-            <parameters>0 100 100 50 0 0</parameters>
+            <string>포테의숲</string>
+            <parameters>0 40 0 0 8 0 0</parameters>
+          </EventCommand>
+          <EventCommand>
+            <code>3019</code>
+            <indent>0</indent>
+            <string>\t[40]</string>
+            <parameters>4144 13210 5 0 40</parameters>
           </EventCommand>
           <EventCommand>
             <code>10110</code>
             <indent>0</indent>
-            <string>- 푸딩슬라임 -</string>
+            <string>- 샌드백 - x 4</string>
+            <parameters />
+          </EventCommand>
+          <EventCommand>
+            <code>10110</code>
+            <indent>0</indent>
+            <string>모든 속성방어 최하 기준</string>
             <parameters />
           </EventCommand>
           <EventCommand>
             <code>20110</code>
             <indent>0</indent>
-            <string />
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>Lv : 35</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>HP : 75             \c[4]취약속성 : 토</string>
+            <string>모든 상태방어 최하 기준</string>
             <parameters />
           </EventCommand>
         </event_commands>
@@ -5704,718 +5675,6 @@
             <parameters>1475</parameters>
           </EventCommand>
         </event_commands>
-      </TroopPage>
-    </pages>
-  </Troop>
-  <Troop id="2010">
-    <name>초코케이크</name>
-    <members>
-      <TroopMember id="0001">
-        <enemy_id>1797</enemy_id>
-        <x>52</x>
-        <y>108</y>
-        <invisible>F</invisible>
-      </TroopMember>
-    </members>
-    <auto_alignment>F</auto_alignment>
-    <terrain_set />
-    <appear_randomly>F</appear_randomly>
-    <pages>
-      <TroopPage id="0001">
-        <condition>
-          <TroopPageCondition>
-            <flags>
-              <TroopPageCondition_Flags>
-                <switch_a>F</switch_a>
-                <switch_b>F</switch_b>
-                <variable>F</variable>
-                <turn>T</turn>
-                <fatigue>F</fatigue>
-                <enemy_hp>F</enemy_hp>
-                <actor_hp>F</actor_hp>
-                <turn_enemy>F</turn_enemy>
-                <turn_actor>F</turn_actor>
-                <command_actor>F</command_actor>
-              </TroopPageCondition_Flags>
-            </flags>
-            <switch_a_id>1</switch_a_id>
-            <switch_b_id>1</switch_b_id>
-            <variable_id>1</variable_id>
-            <variable_value>0</variable_value>
-            <turn_a>0</turn_a>
-            <turn_b>0</turn_b>
-            <fatigue_min>0</fatigue_min>
-            <fatigue_max>100</fatigue_max>
-            <enemy_id>0</enemy_id>
-            <enemy_hp_min>0</enemy_hp_min>
-            <enemy_hp_max>100</enemy_hp_max>
-            <actor_id>1</actor_id>
-            <actor_hp_min>0</actor_hp_min>
-            <actor_hp_max>100</actor_hp_max>
-            <turn_enemy_id>0</turn_enemy_id>
-            <turn_enemy_a>0</turn_enemy_a>
-            <turn_enemy_b>0</turn_enemy_b>
-            <turn_actor_id>1</turn_actor_id>
-            <turn_actor_a>0</turn_actor_a>
-            <turn_actor_b>0</turn_actor_b>
-            <command_actor_id>1</command_actor_id>
-            <command_id>1</command_id>
-          </TroopPageCondition>
-        </condition>
-        <event_commands>
-          <EventCommand>
-            <code>11510</code>
-            <indent>0</indent>
-            <string>어둠의전설 운디네마을</string>
-            <parameters>0 100 100 50 0 0</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>10110</code>
-            <indent>0</indent>
-            <string>- 초코케이크 -</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string />
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>Lv : 52</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>HP : 156             \c[4]취약속성 : 토</string>
-            <parameters />
-          </EventCommand>
-        </event_commands>
-      </TroopPage>
-      <TroopPage id="0002">
-        <condition>
-          <TroopPageCondition>
-            <flags>
-              <TroopPageCondition_Flags>
-                <switch_a>F</switch_a>
-                <switch_b>F</switch_b>
-                <variable>T</variable>
-                <turn>F</turn>
-                <fatigue>F</fatigue>
-                <enemy_hp>F</enemy_hp>
-                <actor_hp>F</actor_hp>
-                <turn_enemy>F</turn_enemy>
-                <turn_actor>F</turn_actor>
-                <command_actor>F</command_actor>
-              </TroopPageCondition_Flags>
-            </flags>
-            <switch_a_id>1</switch_a_id>
-            <switch_b_id>1</switch_b_id>
-            <variable_id>1</variable_id>
-            <variable_value>0</variable_value>
-            <turn_a>0</turn_a>
-            <turn_b>0</turn_b>
-            <fatigue_min>0</fatigue_min>
-            <fatigue_max>100</fatigue_max>
-            <enemy_id>0</enemy_id>
-            <enemy_hp_min>0</enemy_hp_min>
-            <enemy_hp_max>100</enemy_hp_max>
-            <actor_id>1</actor_id>
-            <actor_hp_min>0</actor_hp_min>
-            <actor_hp_max>100</actor_hp_max>
-            <turn_enemy_id>0</turn_enemy_id>
-            <turn_enemy_a>0</turn_enemy_a>
-            <turn_enemy_b>0</turn_enemy_b>
-            <turn_actor_id>1</turn_actor_id>
-            <turn_actor_a>0</turn_actor_a>
-            <turn_actor_b>0</turn_actor_b>
-            <command_actor_id>1</command_actor_id>
-            <command_id>1</command_id>
-          </TroopPageCondition>
-        </condition>
-        <event_commands>
-          <EventCommand>
-            <code>1005</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1476</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>1005</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1474</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>1005</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1475</parameters>
-          </EventCommand>
-        </event_commands>
-      </TroopPage>
-    </pages>
-  </Troop>
-  <Troop id="2011">
-    <name>마카롱미믹</name>
-    <members>
-      <TroopMember id="0001">
-        <enemy_id>1798</enemy_id>
-        <x>56</x>
-        <y>112</y>
-        <invisible>F</invisible>
-      </TroopMember>
-    </members>
-    <auto_alignment>F</auto_alignment>
-    <terrain_set />
-    <appear_randomly>F</appear_randomly>
-    <pages>
-      <TroopPage id="0001">
-        <condition>
-          <TroopPageCondition>
-            <flags>
-              <TroopPageCondition_Flags>
-                <switch_a>F</switch_a>
-                <switch_b>F</switch_b>
-                <variable>F</variable>
-                <turn>T</turn>
-                <fatigue>F</fatigue>
-                <enemy_hp>F</enemy_hp>
-                <actor_hp>F</actor_hp>
-                <turn_enemy>F</turn_enemy>
-                <turn_actor>F</turn_actor>
-                <command_actor>F</command_actor>
-              </TroopPageCondition_Flags>
-            </flags>
-            <switch_a_id>1</switch_a_id>
-            <switch_b_id>1</switch_b_id>
-            <variable_id>1</variable_id>
-            <variable_value>0</variable_value>
-            <turn_a>0</turn_a>
-            <turn_b>0</turn_b>
-            <fatigue_min>0</fatigue_min>
-            <fatigue_max>100</fatigue_max>
-            <enemy_id>0</enemy_id>
-            <enemy_hp_min>0</enemy_hp_min>
-            <enemy_hp_max>100</enemy_hp_max>
-            <actor_id>1</actor_id>
-            <actor_hp_min>0</actor_hp_min>
-            <actor_hp_max>100</actor_hp_max>
-            <turn_enemy_id>0</turn_enemy_id>
-            <turn_enemy_a>0</turn_enemy_a>
-            <turn_enemy_b>0</turn_enemy_b>
-            <turn_actor_id>1</turn_actor_id>
-            <turn_actor_a>0</turn_actor_a>
-            <turn_actor_b>0</turn_actor_b>
-            <command_actor_id>1</command_actor_id>
-            <command_id>1</command_id>
-          </TroopPageCondition>
-        </condition>
-        <event_commands>
-          <EventCommand>
-            <code>11510</code>
-            <indent>0</indent>
-            <string>어둠의전설 운디네마을</string>
-            <parameters>0 100 100 50 0 0</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>10110</code>
-            <indent>0</indent>
-            <string>- 마카롱미믹 -</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string />
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>Lv : 54</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>HP : 167             \c[4]취약속성 : 화</string>
-            <parameters />
-          </EventCommand>
-        </event_commands>
-      </TroopPage>
-      <TroopPage id="0002">
-        <condition>
-          <TroopPageCondition>
-            <flags>
-              <TroopPageCondition_Flags>
-                <switch_a>F</switch_a>
-                <switch_b>F</switch_b>
-                <variable>T</variable>
-                <turn>F</turn>
-                <fatigue>F</fatigue>
-                <enemy_hp>F</enemy_hp>
-                <actor_hp>F</actor_hp>
-                <turn_enemy>F</turn_enemy>
-                <turn_actor>F</turn_actor>
-                <command_actor>F</command_actor>
-              </TroopPageCondition_Flags>
-            </flags>
-            <switch_a_id>1</switch_a_id>
-            <switch_b_id>1</switch_b_id>
-            <variable_id>1</variable_id>
-            <variable_value>0</variable_value>
-            <turn_a>0</turn_a>
-            <turn_b>0</turn_b>
-            <fatigue_min>0</fatigue_min>
-            <fatigue_max>100</fatigue_max>
-            <enemy_id>0</enemy_id>
-            <enemy_hp_min>0</enemy_hp_min>
-            <enemy_hp_max>100</enemy_hp_max>
-            <actor_id>1</actor_id>
-            <actor_hp_min>0</actor_hp_min>
-            <actor_hp_max>100</actor_hp_max>
-            <turn_enemy_id>0</turn_enemy_id>
-            <turn_enemy_a>0</turn_enemy_a>
-            <turn_enemy_b>0</turn_enemy_b>
-            <turn_actor_id>1</turn_actor_id>
-            <turn_actor_a>0</turn_actor_a>
-            <turn_actor_b>0</turn_actor_b>
-            <command_actor_id>1</command_actor_id>
-            <command_id>1</command_id>
-          </TroopPageCondition>
-        </condition>
-        <event_commands>
-          <EventCommand>
-            <code>1005</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1476</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>1005</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1474</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>1005</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1475</parameters>
-          </EventCommand>
-        </event_commands>
-      </TroopPage>
-    </pages>
-  </Troop>
-  <Troop id="2012">
-    <name>쿠키고렘</name>
-    <members>
-      <TroopMember id="0001">
-        <enemy_id>1799</enemy_id>
-        <x>56</x>
-        <y>116</y>
-        <invisible>F</invisible>
-      </TroopMember>
-    </members>
-    <auto_alignment>F</auto_alignment>
-    <terrain_set />
-    <appear_randomly>F</appear_randomly>
-    <pages>
-      <TroopPage id="0001">
-        <condition>
-          <TroopPageCondition>
-            <flags>
-              <TroopPageCondition_Flags>
-                <switch_a>F</switch_a>
-                <switch_b>F</switch_b>
-                <variable>F</variable>
-                <turn>T</turn>
-                <fatigue>F</fatigue>
-                <enemy_hp>F</enemy_hp>
-                <actor_hp>F</actor_hp>
-                <turn_enemy>F</turn_enemy>
-                <turn_actor>F</turn_actor>
-                <command_actor>F</command_actor>
-              </TroopPageCondition_Flags>
-            </flags>
-            <switch_a_id>1</switch_a_id>
-            <switch_b_id>1</switch_b_id>
-            <variable_id>1</variable_id>
-            <variable_value>0</variable_value>
-            <turn_a>0</turn_a>
-            <turn_b>0</turn_b>
-            <fatigue_min>0</fatigue_min>
-            <fatigue_max>100</fatigue_max>
-            <enemy_id>0</enemy_id>
-            <enemy_hp_min>0</enemy_hp_min>
-            <enemy_hp_max>100</enemy_hp_max>
-            <actor_id>1</actor_id>
-            <actor_hp_min>0</actor_hp_min>
-            <actor_hp_max>100</actor_hp_max>
-            <turn_enemy_id>0</turn_enemy_id>
-            <turn_enemy_a>0</turn_enemy_a>
-            <turn_enemy_b>0</turn_enemy_b>
-            <turn_actor_id>1</turn_actor_id>
-            <turn_actor_a>0</turn_actor_a>
-            <turn_actor_b>0</turn_actor_b>
-            <command_actor_id>1</command_actor_id>
-            <command_id>1</command_id>
-          </TroopPageCondition>
-        </condition>
-        <event_commands>
-          <EventCommand>
-            <code>11510</code>
-            <indent>0</indent>
-            <string>어둠의전설 우드랜드</string>
-            <parameters>0 100 100 50 0 0</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>10110</code>
-            <indent>0</indent>
-            <string>- 쿠키고렘 -</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string />
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>Lv : 71</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>HP : 225             \c[4]취약속성 : 풍</string>
-            <parameters />
-          </EventCommand>
-        </event_commands>
-      </TroopPage>
-      <TroopPage id="0002">
-        <condition>
-          <TroopPageCondition>
-            <flags>
-              <TroopPageCondition_Flags>
-                <switch_a>F</switch_a>
-                <switch_b>F</switch_b>
-                <variable>T</variable>
-                <turn>F</turn>
-                <fatigue>F</fatigue>
-                <enemy_hp>F</enemy_hp>
-                <actor_hp>F</actor_hp>
-                <turn_enemy>F</turn_enemy>
-                <turn_actor>F</turn_actor>
-                <command_actor>F</command_actor>
-              </TroopPageCondition_Flags>
-            </flags>
-            <switch_a_id>1</switch_a_id>
-            <switch_b_id>1</switch_b_id>
-            <variable_id>1</variable_id>
-            <variable_value>0</variable_value>
-            <turn_a>0</turn_a>
-            <turn_b>0</turn_b>
-            <fatigue_min>0</fatigue_min>
-            <fatigue_max>100</fatigue_max>
-            <enemy_id>0</enemy_id>
-            <enemy_hp_min>0</enemy_hp_min>
-            <enemy_hp_max>100</enemy_hp_max>
-            <actor_id>1</actor_id>
-            <actor_hp_min>0</actor_hp_min>
-            <actor_hp_max>100</actor_hp_max>
-            <turn_enemy_id>0</turn_enemy_id>
-            <turn_enemy_a>0</turn_enemy_a>
-            <turn_enemy_b>0</turn_enemy_b>
-            <turn_actor_id>1</turn_actor_id>
-            <turn_actor_a>0</turn_actor_a>
-            <turn_actor_b>0</turn_actor_b>
-            <command_actor_id>1</command_actor_id>
-            <command_id>1</command_id>
-          </TroopPageCondition>
-        </condition>
-        <event_commands>
-          <EventCommand>
-            <code>1005</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1476</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>1005</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1474</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>1005</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1475</parameters>
-          </EventCommand>
-        </event_commands>
-      </TroopPage>
-    </pages>
-  </Troop>
-  <Troop id="2013">
-    <name>초코곰</name>
-    <members>
-      <TroopMember id="0001">
-        <enemy_id>1800</enemy_id>
-        <x>48</x>
-        <y>100</y>
-        <invisible>F</invisible>
-      </TroopMember>
-    </members>
-    <auto_alignment>F</auto_alignment>
-    <terrain_set />
-    <appear_randomly>F</appear_randomly>
-    <pages>
-      <TroopPage id="0001">
-        <condition>
-          <TroopPageCondition>
-            <flags>
-              <TroopPageCondition_Flags>
-                <switch_a>F</switch_a>
-                <switch_b>F</switch_b>
-                <variable>F</variable>
-                <turn>T</turn>
-                <fatigue>F</fatigue>
-                <enemy_hp>F</enemy_hp>
-                <actor_hp>F</actor_hp>
-                <turn_enemy>F</turn_enemy>
-                <turn_actor>F</turn_actor>
-                <command_actor>F</command_actor>
-              </TroopPageCondition_Flags>
-            </flags>
-            <switch_a_id>1</switch_a_id>
-            <switch_b_id>1</switch_b_id>
-            <variable_id>1</variable_id>
-            <variable_value>0</variable_value>
-            <turn_a>0</turn_a>
-            <turn_b>0</turn_b>
-            <fatigue_min>0</fatigue_min>
-            <fatigue_max>100</fatigue_max>
-            <enemy_id>0</enemy_id>
-            <enemy_hp_min>0</enemy_hp_min>
-            <enemy_hp_max>100</enemy_hp_max>
-            <actor_id>1</actor_id>
-            <actor_hp_min>0</actor_hp_min>
-            <actor_hp_max>100</actor_hp_max>
-            <turn_enemy_id>0</turn_enemy_id>
-            <turn_enemy_a>0</turn_enemy_a>
-            <turn_enemy_b>0</turn_enemy_b>
-            <turn_actor_id>1</turn_actor_id>
-            <turn_actor_a>0</turn_actor_a>
-            <turn_actor_b>0</turn_actor_b>
-            <command_actor_id>1</command_actor_id>
-            <command_id>1</command_id>
-          </TroopPageCondition>
-        </condition>
-        <event_commands>
-          <EventCommand>
-            <code>11510</code>
-            <indent>0</indent>
-            <string>어둠의전설 우드랜드</string>
-            <parameters>0 100 100 50 0 0</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>10110</code>
-            <indent>0</indent>
-            <string>- 초코곰 -</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string />
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>Lv : 98</string>
-            <parameters />
-          </EventCommand>
-          <EventCommand>
-            <code>20110</code>
-            <indent>0</indent>
-            <string>HP : 500             \c[4]취약속성 : 풍</string>
-            <parameters />
-          </EventCommand>
-        </event_commands>
-      </TroopPage>
-      <TroopPage id="0002">
-        <condition>
-          <TroopPageCondition>
-            <flags>
-              <TroopPageCondition_Flags>
-                <switch_a>F</switch_a>
-                <switch_b>F</switch_b>
-                <variable>T</variable>
-                <turn>F</turn>
-                <fatigue>F</fatigue>
-                <enemy_hp>F</enemy_hp>
-                <actor_hp>F</actor_hp>
-                <turn_enemy>F</turn_enemy>
-                <turn_actor>F</turn_actor>
-                <command_actor>F</command_actor>
-              </TroopPageCondition_Flags>
-            </flags>
-            <switch_a_id>1</switch_a_id>
-            <switch_b_id>1</switch_b_id>
-            <variable_id>1</variable_id>
-            <variable_value>0</variable_value>
-            <turn_a>0</turn_a>
-            <turn_b>0</turn_b>
-            <fatigue_min>0</fatigue_min>
-            <fatigue_max>100</fatigue_max>
-            <enemy_id>0</enemy_id>
-            <enemy_hp_min>0</enemy_hp_min>
-            <enemy_hp_max>100</enemy_hp_max>
-            <actor_id>1</actor_id>
-            <actor_hp_min>0</actor_hp_min>
-            <actor_hp_max>100</actor_hp_max>
-            <turn_enemy_id>0</turn_enemy_id>
-            <turn_enemy_a>0</turn_enemy_a>
-            <turn_enemy_b>0</turn_enemy_b>
-            <turn_actor_id>1</turn_actor_id>
-            <turn_actor_a>0</turn_actor_a>
-            <turn_actor_b>0</turn_actor_b>
-            <command_actor_id>1</command_actor_id>
-            <command_id>1</command_id>
-          </TroopPageCondition>
-        </condition>
-        <event_commands>
-          <EventCommand>
-            <code>1005</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1476</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>1005</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1474</parameters>
-          </EventCommand>
-          <EventCommand>
-            <code>1005</code>
-            <indent>0</indent>
-            <string />
-            <parameters>1475</parameters>
-          </EventCommand>
-        </event_commands>
-      </TroopPage>
-    </pages>
-  </Troop>
-  <Troop id="2014">
-    <name />
-    <members />
-    <auto_alignment>F</auto_alignment>
-    <terrain_set />
-    <appear_randomly>F</appear_randomly>
-    <pages>
-      <TroopPage id="0001">
-        <condition>
-          <TroopPageCondition>
-            <flags>
-              <TroopPageCondition_Flags>
-                <switch_a>F</switch_a>
-                <switch_b>F</switch_b>
-                <variable>F</variable>
-                <turn>F</turn>
-                <fatigue>F</fatigue>
-                <enemy_hp>F</enemy_hp>
-                <actor_hp>F</actor_hp>
-                <turn_enemy>F</turn_enemy>
-                <turn_actor>F</turn_actor>
-                <command_actor>F</command_actor>
-              </TroopPageCondition_Flags>
-            </flags>
-            <switch_a_id>1</switch_a_id>
-            <switch_b_id>1</switch_b_id>
-            <variable_id>1</variable_id>
-            <variable_value>0</variable_value>
-            <turn_a>0</turn_a>
-            <turn_b>0</turn_b>
-            <fatigue_min>0</fatigue_min>
-            <fatigue_max>100</fatigue_max>
-            <enemy_id>0</enemy_id>
-            <enemy_hp_min>0</enemy_hp_min>
-            <enemy_hp_max>100</enemy_hp_max>
-            <actor_id>1</actor_id>
-            <actor_hp_min>0</actor_hp_min>
-            <actor_hp_max>100</actor_hp_max>
-            <turn_enemy_id>0</turn_enemy_id>
-            <turn_enemy_a>0</turn_enemy_a>
-            <turn_enemy_b>0</turn_enemy_b>
-            <turn_actor_id>1</turn_actor_id>
-            <turn_actor_a>0</turn_actor_a>
-            <turn_actor_b>0</turn_actor_b>
-            <command_actor_id>1</command_actor_id>
-            <command_id>1</command_id>
-          </TroopPageCondition>
-        </condition>
-        <event_commands />
-      </TroopPage>
-    </pages>
-  </Troop>
-  <Troop id="2015">
-    <name />
-    <members />
-    <auto_alignment>F</auto_alignment>
-    <terrain_set />
-    <appear_randomly>F</appear_randomly>
-    <pages>
-      <TroopPage id="0001">
-        <condition>
-          <TroopPageCondition>
-            <flags>
-              <TroopPageCondition_Flags>
-                <switch_a>F</switch_a>
-                <switch_b>F</switch_b>
-                <variable>F</variable>
-                <turn>F</turn>
-                <fatigue>F</fatigue>
-                <enemy_hp>F</enemy_hp>
-                <actor_hp>F</actor_hp>
-                <turn_enemy>F</turn_enemy>
-                <turn_actor>F</turn_actor>
-                <command_actor>F</command_actor>
-              </TroopPageCondition_Flags>
-            </flags>
-            <switch_a_id>1</switch_a_id>
-            <switch_b_id>1</switch_b_id>
-            <variable_id>1</variable_id>
-            <variable_value>0</variable_value>
-            <turn_a>0</turn_a>
-            <turn_b>0</turn_b>
-            <fatigue_min>0</fatigue_min>
-            <fatigue_max>100</fatigue_max>
-            <enemy_id>0</enemy_id>
-            <enemy_hp_min>0</enemy_hp_min>
-            <enemy_hp_max>100</enemy_hp_max>
-            <actor_id>1</actor_id>
-            <actor_hp_min>0</actor_hp_min>
-            <actor_hp_max>100</actor_hp_max>
-            <turn_enemy_id>0</turn_enemy_id>
-            <turn_enemy_a>0</turn_enemy_a>
-            <turn_enemy_b>0</turn_enemy_b>
-            <turn_actor_id>1</turn_actor_id>
-            <turn_actor_a>0</turn_actor_a>
-            <turn_actor_b>0</turn_actor_b>
-            <command_actor_id>1</command_actor_id>
-            <command_id>1</command_id>
-          </TroopPageCondition>
-        </condition>
-        <event_commands />
       </TroopPage>
     </pages>
   </Troop>

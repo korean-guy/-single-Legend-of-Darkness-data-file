@@ -303,7 +303,7 @@
     </event_commands>
   </CommonEvent>
   <CommonEvent id="0952">
-    <name>■■■■■■■■■■■■■■</name>
+    <name />
     <trigger>5</trigger>
     <switch_flag>F</switch_flag>
     <switch_id>1</switch_id>
@@ -352,7 +352,7 @@
     <event_commands />
   </CommonEvent>
   <CommonEvent id="0959">
-    <name>■■■■히야트던전■■■■</name>
+    <name />
     <trigger>5</trigger>
     <switch_flag>F</switch_flag>
     <switch_id>1</switch_id>
@@ -379,7 +379,7 @@
       <EventCommand>
         <code>10140</code>
         <indent>0</indent>
-        <string />
+        <string>어빌리티 경험치/EXP 경험치/히야트 무기/다음 -&gt;</string>
         <parameters>5</parameters>
       </EventCommand>
       <EventCommand>
@@ -709,44 +709,86 @@
       <EventCommand>
         <code>20140</code>
         <indent>0</indent>
-        <string>금전</string>
+        <string>다음 -&gt;</string>
         <parameters>3</parameters>
       </EventCommand>
       <EventCommand>
-        <code>10110</code>
+        <code>10140</code>
         <indent>1</indent>
+        <string>금전/취소</string>
+        <parameters>2</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>20140</code>
+        <indent>1</indent>
+        <string>금전</string>
+        <parameters>0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10110</code>
+        <indent>2</indent>
         <string>- '금전' 20만전을 얻다. -</string>
         <parameters />
       </EventCommand>
       <EventCommand>
         <code>20110</code>
-        <indent>1</indent>
+        <indent>2</indent>
         <string>- '론' 20개를 얻다. -</string>
         <parameters />
       </EventCommand>
       <EventCommand>
         <code>20110</code>
-        <indent>1</indent>
+        <indent>2</indent>
         <string>- '폐' 10개를 얻다. -</string>
         <parameters />
       </EventCommand>
       <EventCommand>
         <code>10320</code>
-        <indent>1</indent>
+        <indent>2</indent>
         <string />
         <parameters>0 0 2372 0 20</parameters>
       </EventCommand>
       <EventCommand>
         <code>10320</code>
-        <indent>1</indent>
+        <indent>2</indent>
         <string />
         <parameters>0 0 2373 0 10</parameters>
       </EventCommand>
       <EventCommand>
         <code>10310</code>
-        <indent>1</indent>
+        <indent>2</indent>
         <string />
         <parameters>0 0 200000</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>20140</code>
+        <indent>1</indent>
+        <string>취소</string>
+        <parameters>1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10320</code>
+        <indent>2</indent>
+        <string />
+        <parameters>0 0 2728 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>2</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>20141</code>
+        <indent>1</indent>
+        <string />
+        <parameters />
       </EventCommand>
       <EventCommand>
         <code>10</code>
@@ -759,12 +801,6 @@
         <indent>0</indent>
         <string />
         <parameters>4</parameters>
-      </EventCommand>
-      <EventCommand>
-        <code>10320</code>
-        <indent>1</indent>
-        <string />
-        <parameters>0 0 2728 0 1</parameters>
       </EventCommand>
       <EventCommand>
         <code>10</code>
@@ -787,7 +823,7 @@
     </event_commands>
   </CommonEvent>
   <CommonEvent id="0961">
-    <name>■■■■■■■■■■■■■■</name>
+    <name />
     <trigger>5</trigger>
     <switch_flag>F</switch_flag>
     <switch_id>1</switch_id>
