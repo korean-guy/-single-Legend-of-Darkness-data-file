@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0038">
-  <name>니암[boss]</name>
-  <x>32</x>
-  <y>34</y>
+  <name>EV0038</name>
+  <x>26</x>
+  <y>57</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -36,11 +36,11 @@
       <translucent>F</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
-      <trigger>0</trigger>
+      <trigger>3</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
       <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -48,7 +48,164 @@
           <skippable>F</skippable>
         </MoveRoute>
       </move_route>
-      <event_commands />
+      <event_commands>
+        <EventCommand>
+          <code>12010</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 1383 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 1384 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12320</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 1390 1390 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 265 265 0 3 1 2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>2</indent>
+          <string />
+          <parameters>1 265 0 1 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 1390 1390 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>3</indent>
+          <string />
+          <parameters>1 265 0 2 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12320</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12320</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+      </event_commands>
     </EventPage>
     <EventPage id="0002">
       <condition>
@@ -64,7 +221,7 @@
               <timer2>F</timer2>
             </EventPageCondition_Flags>
           </flags>
-          <switch_a_id>3200</switch_a_id>
+          <switch_a_id>1390</switch_a_id>
           <switch_b_id>1</switch_b_id>
           <variable_id>1</variable_id>
           <variable_value>0</variable_value>
@@ -75,18 +232,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>$어둠의전설 달빛마녀 니암(30x38)</character_name>
-      <character_index>0</character_index>
-      <character_direction>3</character_direction>
+      <character_name>어둠의전설 주인공 투구착용(메카닉1)</character_name>
+      <character_index>2</character_index>
+      <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
-      <move_type>0</move_type>
-      <move_frequency>3</move_frequency>
-      <trigger>0</trigger>
+      <move_type>4</move_type>
+      <move_frequency>8</move_frequency>
+      <trigger>1</trigger>
       <layer>1</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>1</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>0</animation_type>
+      <move_speed>4</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -96,574 +253,82 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>11030</code>
+          <code>10130</code>
           <indent>0</indent>
-          <string />
-          <parameters>40 40 40 40 10 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>0</indent>
-          <string>가-대화창</string>
-          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>0</indent>
-          <string>206.-달빛마녀니암_출력</string>
-          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>1 2 1 1</parameters>
+          <string>셀라임</string>
+          <parameters>0 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>\c[2][달빛마녀 니암]\c[0]</string>
+          <string>[메데니아 자경단 : 궁사(남)]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>후후.. 기다리고 있었어.</string>
+          <string>안녕하십니까. 메데니아 자경단</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>일원 입니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>\c[2][달빛마녀 니암]\c[0]</string>
+          <string>[메데니아 자경단 : 궁사(남)]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>아무래도 계속 날 쫓아오며 방해할 것</string>
+          <string>당신은 현재 마이소시아 대륙의</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>같아서, 여기서 널 확실하게 없애고</string>
+          <string>호엔은행에서 불법도박 행위로</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>타바리 마을에 들어가려고.</string>
+          <string>수배되어 있습니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>\c[2][달빛마녀 니암]\c[0]</string>
+          <string>[메데니아 자경단 : 궁사(남)]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>인정할게. 지금까지 나를 </string>
+          <string>당신을 불법도박 혐의로 긴급</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>쫓아왔던 인간들 중에서는...</string>
+          <string>체포합니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>\c[2][달빛마녀 니암]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>네가 가장 강해.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>\c[2][달빛마녀 니암]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>그래서 이번에는 좀 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>다르게 놀아주려고.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
+          <code>10810</code>
           <indent>0</indent>
           <string />
-          <parameters>0 2 1 1</parameters>
+          <parameters>326 7 10 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>11120</code>
+          <code>10130</code>
           <indent>0</indent>
           <string />
-          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>0</indent>
-          <string />
-          <parameters>100 100 100 100 5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11410</code>
-          <indent>0</indent>
-          <string />
-          <parameters>5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11210</code>
-          <indent>0</indent>
-          <string />
-          <parameters>1163 42 1 0 0 0 0 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>0</indent>
-          <string />
-          <parameters>0 3205 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11210</code>
-          <indent>0</indent>
-          <string />
-          <parameters>255 10001 1 0 0 0 0 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>0</indent>
-          <string />
-          <parameters>40 40 40 40 10 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>0</indent>
-          <string>가-대화창</string>
-          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>0</indent>
-          <string>206.-달빛마녀니암_출력</string>
-          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>1 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>\c[2][달빛마녀 니암]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>이번에는 둘이서 놀아주기로 했어.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>\c[2][달빛마녀 니암]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>나도 조금은 진지하게 해야 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>하지 않겠어? 이번에는 쉽게</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>끝나지 않을 거야.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>\c[2][달빛마녀 니암]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>한쪽이 너에게 잡힌다 해도....</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>\c[2][달빛마녀 니암]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>다른 쪽이 널 잡아버릴 테니까!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>0</indent>
-          <string />
-          <parameters>100 100 100 100 5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11410</code>
-          <indent>0</indent>
-          <string />
-          <parameters>5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10710</code>
-          <indent>0</indent>
-          <string />
-          <parameters>0 1997 2 0 1 0 2 1 27 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20710</code>
-          <indent>0</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11210</code>
-          <indent>1</indent>
-          <string />
-          <parameters>1166 42 1 0 0 0 0 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 3206 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>1</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>1</indent>
-          <string>- \c[4]'월광마카롱'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 0 331 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>1</indent>
-          <string />
-          <parameters>40 40 40 40 10 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>1</indent>
-          <string>가-대화창</string>
-          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>1</indent>
-          <string>206.-달빛마녀니암_출력</string>
-          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>1 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>1</indent>
-          <string>\c[2][달빛마녀 니암]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>하하... 역시.... 강한데....?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>1</indent>
-          <string>\c[2][달빛마녀 니암]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>내 소중...한... 분신들을...</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>1</indent>
-          <string>\c[2][달빛마녀 니암]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>전...</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>1</indent>
-          <string>\c[2][달빛마녀 니암]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>부...</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>1</indent>
-          <string />
-          <parameters>100 100 100 100 5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11410</code>
-          <indent>1</indent>
-          <string />
-          <parameters>5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>1</indent>
-          <string />
-          <parameters>19999</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>1</indent>
-          <string />
-          <parameters>20000</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11210</code>
-          <indent>1</indent>
-          <string />
-          <parameters>1166 38 1 0 0 0 0 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 3204 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>1</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>1</indent>
-          <string>- \c[4]'검은달초콜릿'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 0 332 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>1</indent>
-          <string>- 분신을 해치웠다.. 분신을 해치우고 얻은</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>\c[4]월광마카롱\c[0]과 \c[4]검은달초콜릿\c[0]을 사용해서 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>계속 \c[2]니암을 추적해 보자. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20712</code>
-          <indent>0</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12330</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 1643 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 3205 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20713</code>
-          <indent>0</indent>
-          <string />
-          <parameters />
+          <parameters>0 0 0</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -681,7 +346,7 @@
               <timer2>F</timer2>
             </EventPageCondition_Flags>
           </flags>
-          <switch_a_id>3204</switch_a_id>
+          <switch_a_id>1384</switch_a_id>
           <switch_b_id>1</switch_b_id>
           <variable_id>1</variable_id>
           <variable_value>0</variable_value>
@@ -694,12 +359,12 @@
       </condition>
       <character_name />
       <character_index>0</character_index>
-      <character_direction>3</character_direction>
+      <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
-      <move_type>0</move_type>
-      <move_frequency>3</move_frequency>
-      <trigger>0</trigger>
+      <move_type>4</move_type>
+      <move_frequency>8</move_frequency>
+      <trigger>1</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
       <animation_type>0</animation_type>

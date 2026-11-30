@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0001">
-  <name>피에트던전도우미[npc]</name>
+  <name>피에트던전도우미</name>
   <x>3</x>
   <y>24</y>
   <pages>
@@ -83,25 +83,25 @@
           <code>11110</code>
           <indent>1</indent>
           <string>가-대화창</string>
-          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>1</indent>
           <string>3. 제조도유미 튜토리얼 퇴장</string>
-          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 1347574894 0 544367979 0 0 1667846236 0 0 0 0 36 106745788 28 106692608 7 0 97</parameters>
+          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 1347574894 0 544367979 0 0 1667846236 0 0 0 0 36 106745788 28 106692608 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -148,7 +148,7 @@
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>단 돈 100골드에 당신이 선택</string>
+          <string>단 돈 1000골드에 당신이 선택</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -179,30 +179,330 @@
           <code>12010</code>
           <indent>2</indent>
           <string />
-          <parameters>4 21 0 0 0 1</parameters>
+          <parameters>3 1000 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>3</indent>
-          <string>\c[9][지하묘지도우미]\c[0]</string>
+          <string>\c[9][피에트던전도우미]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>3</indent>
-          <string>당신은 깊은 곳으로 가시기엔 아직</string>
+          <string>1000골드면 싼거에요. 호호호</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>3</indent>
+          <string>\c[9][피에트던전도우미]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>3</indent>
-          <string>많이 약하군요. 2써클 이상부터 깊은</string>
+          <string>어느 곳으로 가고 싶으세요?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>3</indent>
+          <string>피에트던전 4층/피에트던전 7층/피에트던전 10층/다음 -&gt;</string>
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>3</indent>
+          <string>피에트던전 4층</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>4</indent>
+          <string>\c[9][피에트던전도우미]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
+          <indent>4</indent>
+          <string>이제 보내드릴께요. 그러나 조심</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>4</indent>
+          <string>하세요. 어디서 어느순간에 몬스</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>4</indent>
+          <string>터가 덮칠지 몰라요.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10310</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 0 1000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10810</code>
+          <indent>4</indent>
+          <string />
+          <parameters>147 36 11 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
           <indent>3</indent>
-          <string>던전으로 이동할 수 있습니다.</string>
+          <string>피에트던전 7층</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>4</indent>
+          <string>\c[9][피에트던전도우미]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>4</indent>
+          <string>이제 보내드릴께요. 그러나 조심</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>4</indent>
+          <string>하세요. 어디서 어느순간에 몬스</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>4</indent>
+          <string>터가 덮칠지 몰라요.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10310</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 0 1000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10810</code>
+          <indent>4</indent>
+          <string />
+          <parameters>147 150 20 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>3</indent>
+          <string>피에트던전 10층</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>4</indent>
+          <string>\c[9][피에트던전도우미]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>4</indent>
+          <string>이제 보내드릴께요. 그러나 조심</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>4</indent>
+          <string>하세요. 어디서 어느순간에 몬스</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>4</indent>
+          <string>터가 덮칠지 몰라요.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10310</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 0 1000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10810</code>
+          <indent>4</indent>
+          <string />
+          <parameters>147 96 60 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>3</indent>
+          <string>다음 -&gt;</string>
+          <parameters>3</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10140</code>
+          <indent>4</indent>
+          <string>피에트던전 13층/피에트던전 15층/취소</string>
+          <parameters>3</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>4</indent>
+          <string>피에트던전 13층</string>
+          <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][피에트던전도우미]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>이제 보내드릴께요. 그러나 조심</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>하세요. 어디서 어느순간에 몬스</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>터가 덮칠지 몰라요.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10310</code>
+          <indent>5</indent>
+          <string />
+          <parameters>1 0 1000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10810</code>
+          <indent>5</indent>
+          <string />
+          <parameters>147 47 109 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>4</indent>
+          <string>피에트던전 15층</string>
+          <parameters>1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>5</indent>
+          <string>\c[9][피에트던전도우미]\c[0]</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>이제 보내드릴께요. 그러나 조심</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>하세요. 어디서 어느순간에 몬스</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>터가 덮칠지 몰라요.</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10310</code>
+          <indent>5</indent>
+          <string />
+          <parameters>1 0 1000</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10810</code>
+          <indent>5</indent>
+          <string />
+          <parameters>147 156 109 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>4</indent>
+          <string>취소</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>3</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>3</indent>
+          <string />
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -218,603 +518,27 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>12010</code>
+          <code>10110</code>
           <indent>3</indent>
-          <string />
-          <parameters>3 100 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>4</indent>
           <string>\c[9][피에트던전도우미]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
-          <string>100골드면 싼거에요. 호호호</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>4</indent>
-          <string>\c[9][피에트던전도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>4</indent>
-          <string>어느 곳으로 가고 싶으세요?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>4</indent>
-          <string>피에트던전 4층/피에트던전 7층/피에트던전 10층/다음 -&gt;</string>
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string>피에트던전 4층</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][피에트던전도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>이제 보내드릴께요. 그러나 조심</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>하세요. 어디서 어느순간에 몬스</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>터가 덮칠지 몰라요.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10310</code>
-          <indent>5</indent>
-          <string />
-          <parameters>1 0 100</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 505 0 0 0 2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10810</code>
-          <indent>5</indent>
-          <string />
-          <parameters>147 36 11 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string>피에트던전 7층</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][피에트던전도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>이제 보내드릴께요. 그러나 조심</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>하세요. 어디서 어느순간에 몬스</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>터가 덮칠지 몰라요.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10310</code>
-          <indent>5</indent>
-          <string />
-          <parameters>1 0 100</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 505 0 0 0 5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10810</code>
-          <indent>5</indent>
-          <string />
-          <parameters>147 150 20 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string>피에트던전 10층</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][피에트던전도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>이제 보내드릴께요. 그러나 조심</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>하세요. 어디서 어느순간에 몬스</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>터가 덮칠지 몰라요.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10310</code>
-          <indent>5</indent>
-          <string />
-          <parameters>1 0 100</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 505 0 0 0 3</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10810</code>
-          <indent>5</indent>
-          <string />
-          <parameters>608 96 11 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string>다음 -&gt;</string>
-          <parameters>3</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string>피에트던전 13층/피에트던전 15층/취소</string>
-          <parameters>3</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>피에트던전 13층</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>4 21 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][지하묘지도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>이 곳은 3써클 이상 유저만</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>입장할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>7</indent>
-          <string />
-          <parameters>4 22 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][지하묘지도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>이 곳은 3써클 이상 유저만</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>입장할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][지하묘지도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>이제 보내드릴께요. 그러나 조심</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>하세요. 어디서 어느순간에 몬스</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>터가 덮칠지 몰라요.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10310</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 0 100</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 505 0 0 0 6</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10810</code>
-          <indent>8</indent>
-          <string />
-          <parameters>608 47 80 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>피에트던전 15층</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>4 21 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][지하묘지도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>이 곳은 3써클 이상 유저만</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>입장할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>7</indent>
-          <string />
-          <parameters>4 22 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][지하묘지도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>이 곳은 3써클 이상 유저만</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>입장할 수 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][지하묘지도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>이제 보내드릴께요. 그러나 조심</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>하세요. 어디서 어느순간에 몬스</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>터가 덮칠지 몰라요.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10310</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 0 100</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 505 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10810</code>
-          <indent>8</indent>
-          <string />
-          <parameters>610 13 11 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>취소</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
           <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>4</indent>
-          <string>\c[9][피에트던전도우미]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>4</indent>
           <string>어머머!!! 돈도 없으시면서...</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>3</indent>
           <string>\c[9][피에트던전도우미]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
-          <string>다음에 또 이용해 주세요.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
           <indent>3</indent>
-          <string />
+          <string>다음에 또 이용해 주세요.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -893,13 +617,13 @@
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -917,13 +641,13 @@
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>19999</parameters>
+          <parameters>5</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>20000</parameters>
+          <parameters>6</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>

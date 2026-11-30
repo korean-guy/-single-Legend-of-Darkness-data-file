@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0026">
-  <name>아줌마[npc]</name>
+  <name>아줌마</name>
   <x>64</x>
   <y>11</y>
   <pages>
@@ -29,7 +29,7 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 NPC4</character_name>
+      <character_name>일반4</character_name>
       <character_index>5</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
@@ -75,7 +75,7 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 NPC4</character_name>
+      <character_name>일반4</character_name>
       <character_index>5</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
@@ -96,45 +96,9 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>11030</code>
-          <indent>0</indent>
-          <string />
-          <parameters>40 40 40 40 10 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>0</indent>
-          <string>가-대화창</string>
-          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>0</indent>
-          <string>149. 농부마누라</string>
-          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>1 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>\c[9][운디네식당아줌마]\c[0]</string>
+          <string>[운디네식당아줌마]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -164,92 +128,56 @@
         <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>\c[9][운디네식당아줌마]\c[0]</string>
+          <string>[운디네식당아줌마]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>고대서적? 아.. 그 오래된 </string>
+          <string>고대서적? 아.. 그 오래된 종이를 말씀하시는군요?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>종이를 말씀하시는군요?</string>
+          <string>저도 뭔가 귀해보여서 들고는 있었지만 들고 있길</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>1</indent>
+          <string>잘한것 같군요!</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>\c[9][운디네식당아줌마]\c[0]</string>
+          <string>[운디네식당아줌마]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>저도 뭔가 귀해보여서 들고는 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>있었지만 들고 있길 잘한 것 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>같군요!</string>
+          <string>하지만 저도 조건이 필요하답니다..</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>\c[9][운디네식당아줌마]\c[0]</string>
+          <string>[운디네식당아줌마]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>하지만 저도 조건이 </string>
+          <string>요즘 가게에 설탕 10통만 구해주신다면</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>필요하답니다..</string>
+          <string>바로 그 서적 페이지를 드리도록 하죠!</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>1</indent>
-          <string>\c[9][운디네식당아줌마]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>요즘 가게에 \c[4]설탕 10통\c[0]만 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>구해주신다면 바로 그 서적 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>페이지를 드리도록 하죠!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>1</indent>
-          <string>10효과선택</string>
-          <parameters>100 100 50 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
@@ -272,7 +200,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>\c[9][운디네식당아줌마]\c[0]</string>
+          <string>[운디네식당아줌마]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -292,48 +220,6 @@
           <indent>0</indent>
           <string />
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>0</indent>
-          <string />
-          <parameters>100 100 100 100 5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11410</code>
-          <indent>0</indent>
-          <string />
-          <parameters>5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -362,7 +248,7 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 NPC4</character_name>
+      <character_name>일반4</character_name>
       <character_index>5</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
@@ -383,42 +269,6 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>11030</code>
-          <indent>0</indent>
-          <string />
-          <parameters>40 40 40 40 10 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>0</indent>
-          <string>가-대화창</string>
-          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>0</indent>
-          <string>149. 농부마누라</string>
-          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>1 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
           <code>10220</code>
           <indent>0</indent>
           <string />
@@ -433,19 +283,13 @@
         <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>\c[9][운디네식당아줌마]\c[0]</string>
+          <string>[운디네식당아줌마]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>멀리 가야할 수고를 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>덜었네요 고맙습니다!</string>
+          <string>멀리 가야할 수고를 덜었네요 고맙습니다!</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -464,91 +308,73 @@
           <code>10320</code>
           <indent>1</indent>
           <string />
+          <parameters>1 0 2058 0 10</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>1</indent>
+          <string />
           <parameters>0 0 990 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>\c[9][운디네식당아줌마]\c[0]</string>
+          <string>[운디네식당아줌마]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>수오미 보석 상점의 \c[4]티파니\c[0]도 비슷한 </string>
+          <string>수오미 보석 상점의 \c[4]티파니\c[0]도 비슷한 종이를 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>종이를 가지고 있었던걸 봤습니다. </string>
+          <string>가지고 있었던걸 봤습니다. 저흰 가끔 모임을 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>저흰 가끔 모임을 하거든요.</string>
+          <string>하거든요.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>\c[9][운디네식당아줌마]\c[0]</string>
+          <string>[운디네식당아줌마]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>수오미 보석 상점의 \c[4]티파니\c[0]를 </string>
+          <string>수오미 보석 상점의 \c[4]티파니\c[0]를 찾아가보세요! </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>찾아가보세요! 그 페이지를 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>얻을 수 있을겁니다.</string>
+          <string>그 페이지를 얻을 수 있을겁니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>\c[9][운디네식당아줌마]\c[0]</string>
+          <string>[운디네식당아줌마]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>당신의 모험에 신의 </string>
+          <string>당신의 모험에 신의 가호가 있기를!</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>가호가 있기를!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>1</indent>
-          <string>10효과선택</string>
-          <parameters>100 100 50 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
           <indent>1</indent>
           <string />
           <parameters>0 2013 2013 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>1</indent>
-          <string />
-          <parameters>1 0 2058 0 10</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -565,25 +391,19 @@
         <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>\c[9][운디네식당아줌마]\c[0]</string>
+          <string>[운디네식당아줌마]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>요즘 가게에 \c[4]설탕 10통\c[0]만 </string>
+          <string>요즘 가게에 설탕 10통만 구해주신다면</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>구해주신다면 바로 그 서적 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>페이지를 드리도록 하죠!</string>
+          <string>바로 그 서적 페이지를 드리도록 하죠!</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -597,48 +417,6 @@
           <indent>0</indent>
           <string />
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>0</indent>
-          <string />
-          <parameters>100 100 100 100 5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11410</code>
-          <indent>0</indent>
-          <string />
-          <parameters>5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -667,7 +445,7 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 NPC4</character_name>
+      <character_name>일반4</character_name>
       <character_index>5</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
@@ -688,124 +466,34 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>11030</code>
-          <indent>0</indent>
-          <string />
-          <parameters>40 40 40 40 10 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>0</indent>
-          <string>가-대화창</string>
-          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>0</indent>
-          <string>149. 농부마누라</string>
-          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>1 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>\c[9][운디네식당아줌마]\c[0]</string>
+          <string>[운디네식당아줌마]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>수오미 보석 상점의 \c[4]티파니\c[0]를 </string>
+          <string>수오미 보석 상점의 \c[4]티파니\c[0]를 찾아가보세요! </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>찾아가보세요! 그 페이지를 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>얻을 수 있을겁니다.</string>
+          <string>그 페이지를 얻을 수 있을겁니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>\c[9][운디네식당아줌마]\c[0]</string>
+          <string>[운디네식당아줌마]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>당신의 모험에 신의 </string>
+          <string>당신의 모험에 신의 가호가 있기를!</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>가호가 있기를!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>0</indent>
-          <string />
-          <parameters>100 100 100 100 5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11410</code>
-          <indent>0</indent>
-          <string />
-          <parameters>5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>0</indent>
-          <string />
-          <parameters>19999</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>0</indent>
-          <string />
-          <parameters>20000</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -834,7 +522,7 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 NPC4</character_name>
+      <character_name>일반4</character_name>
       <character_index>5</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
