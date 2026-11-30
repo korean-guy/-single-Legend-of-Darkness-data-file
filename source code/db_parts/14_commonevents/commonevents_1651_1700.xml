@@ -18881,54 +18881,6 @@
         <string />
         <parameters>223 0 0</parameters>
       </EventCommand>
-      <EventCommand>
-        <code>12410</code>
-        <indent>0</indent>
-        <string>===================================================</string>
-        <parameters />
-      </EventCommand>
-      <EventCommand>
-        <code>12410</code>
-        <indent>0</indent>
-        <string>가호 종료 메세지 출력</string>
-        <parameters />
-      </EventCommand>
-      <EventCommand>
-        <code>12410</code>
-        <indent>0</indent>
-        <string>===================================================</string>
-        <parameters />
-      </EventCommand>
-      <EventCommand>
-        <code>12010</code>
-        <indent>0</indent>
-        <string />
-        <parameters>15 0 150 0 1 0</parameters>
-      </EventCommand>
-      <EventCommand>
-        <code>11410</code>
-        <indent>1</indent>
-        <string />
-        <parameters>3 256 0</parameters>
-      </EventCommand>
-      <EventCommand>
-        <code>10</code>
-        <indent>1</indent>
-        <string />
-        <parameters />
-      </EventCommand>
-      <EventCommand>
-        <code>22011</code>
-        <indent>0</indent>
-        <string />
-        <parameters />
-      </EventCommand>
-      <EventCommand>
-        <code>3020</code>
-        <indent>0</indent>
-        <string>\c[3][세오의 가호]가 종료 되었습니다.\c[0]</string>
-        <parameters>0 150 0 0 42 0 0</parameters>
-      </EventCommand>
     </event_commands>
   </CommonEvent>
   <CommonEvent id="1699">
@@ -18939,23 +18891,11 @@
     <event_commands />
   </CommonEvent>
   <CommonEvent id="1700">
-    <name>json 통합 로드 및 기본세팅</name>
+    <name>json 통합 로드</name>
     <trigger>5</trigger>
     <switch_flag>F</switch_flag>
     <switch_id>1</switch_id>
     <event_commands>
-      <EventCommand>
-        <code>12410</code>
-        <indent>0</indent>
-        <string>핀 스위치</string>
-        <parameters />
-      </EventCommand>
-      <EventCommand>
-        <code>10210</code>
-        <indent>0</indent>
-        <string />
-        <parameters>0 4100 0 0</parameters>
-      </EventCommand>
       <EventCommand>
         <code>12410</code>
         <indent>0</indent>
@@ -19043,26 +18983,14 @@
       <EventCommand>
         <code>3020</code>
         <indent>0</indent>
-        <string>..\data\json\monster_info.json</string>
-        <parameters>0 181 0 3072 30 1 0</parameters>
-      </EventCommand>
-      <EventCommand>
-        <code>3020</code>
-        <indent>0</indent>
-        <string>..\data\json\drop_table.json</string>
-        <parameters>0 182 0 3072 28 1 0</parameters>
-      </EventCommand>
-      <EventCommand>
-        <code>3020</code>
-        <indent>0</indent>
         <string>..\data\json\shop_data.json</string>
         <parameters>0 151 0 3072 27 1 0</parameters>
       </EventCommand>
       <EventCommand>
-        <code>3020</code>
+        <code>10210</code>
         <indent>0</indent>
-        <string>..\data\json\Special exp table.json</string>
-        <parameters>0 201 0 3072 35 1 0</parameters>
+        <string />
+        <parameters>0 4100 0 0</parameters>
       </EventCommand>
       <EventCommand>
         <code>12410</code>
@@ -19402,7 +19330,7 @@
         <code>10450</code>
         <indent>2</indent>
         <string />
-        <parameters>0 0 1 5 0</parameters>
+        <parameters>1 1 1 5 0</parameters>
       </EventCommand>
       <EventCommand>
         <code>10210</code>
@@ -19439,30 +19367,6 @@
         <indent>0</indent>
         <string />
         <parameters />
-      </EventCommand>
-      <EventCommand>
-        <code>12410</code>
-        <indent>0</indent>
-        <string>===================================================</string>
-        <parameters />
-      </EventCommand>
-      <EventCommand>
-        <code>12410</code>
-        <indent>0</indent>
-        <string>메세지 시스템 색상 로드</string>
-        <parameters />
-      </EventCommand>
-      <EventCommand>
-        <code>12410</code>
-        <indent>0</indent>
-        <string>===================================================</string>
-        <parameters />
-      </EventCommand>
-      <EventCommand>
-        <code>12330</code>
-        <indent>0</indent>
-        <string />
-        <parameters>0 149 0</parameters>
       </EventCommand>
     </event_commands>
   </CommonEvent>
