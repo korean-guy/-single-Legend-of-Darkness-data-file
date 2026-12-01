@@ -3,6 +3,7 @@ name: Auto PR, Release & Issue Notify
 on:
   push:
     paths:
+      - '.github/workflows/convert.yml'
       - '**.ldb'
       - '**.LDB'
       - '**.lmt'
@@ -123,15 +124,20 @@ jobs:
               with open(fp, "w", encoding="utf-8") as o:
                   o.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(el, encoding="unicode"))
 
-          def move_into_upload(candidates, sub_dir=""):
+          def move_into_upload(candidates, sub_dir="", strip_prefix=""):
               moved = []
               target_root = os.path.join("upload", sub_dir) if sub_dir else "upload"
               os.makedirs(target_root, exist_ok=True)
               for src in candidates:
                   if not os.path.exists(src):
                       continue
-                  base = os.path.basename(src)
-                  dst = os.path.join(target_root, base)
+                  norm_src = src.replace("\\", "/")
+                  if strip_prefix and norm_src.startswith(strip_prefix):
+                      rel_part = norm_src[len(strip_prefix):].lstrip("/")
+                  else:
+                      rel_part = os.path.basename(norm_src)
+                  dst = os.path.join(target_root, rel_part)
+                  os.makedirs(os.path.dirname(dst), exist_ok=True)
                   if os.path.abspath(src) != os.path.abspath(dst):
                       if os.path.exists(dst):
                           os.remove(dst)
@@ -217,7 +223,7 @@ jobs:
           ]
 
           isolated_data_files = move_into_upload(raw_data_candidates)
-          isolated_gamedata_files = move_into_upload(raw_gamedata_candidates, "game data")
+          isolated_gamedata_files = move_into_upload(raw_gamedata_candidates, "game data", strip_prefix="game data/")
           shutil.rmtree("_unzip_tmp", ignore_errors=True)
 
           ldb_files = [p for p in isolated_data_files if p.lower().endswith(".ldb")]
@@ -321,7 +327,9 @@ jobs:
                   type_tags.append("GAMEDATA")
               for gd_src in isolated_gamedata_files:
                   if os.path.exists(gd_src):
-                      dst_gd = os.path.join("game data", os.path.basename(gd_src))
+                      rel_gd = os.path.relpath(gd_src, "upload/game data").replace("\\", "/")
+                      dst_gd = os.path.join("game data", rel_gd)
+                      os.makedirs(os.path.dirname(dst_gd), exist_ok=True)
                       shutil.move(gd_src, dst_gd)
               summary.append(f"* 게임 데이터 추가/갱신: {len(isolated_gamedata_files)}개 파일 (game data/)")
 
