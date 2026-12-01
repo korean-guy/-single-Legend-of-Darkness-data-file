@@ -515,12 +515,25 @@ jobs:
             mkdir -p _prev_rel release_assets
             echo "Before prev download, release_assets:"
             ls -la release_assets || true
-            gh release download latest --dir _prev_rel 2>/dev/null || true
-            for prev_f in "Legend of Darkness.zip" "update file.zip" "RPG_RT.ldb" "RPG_RT.lmt" "maps.zip"; do
-              if [ ! -f "release_assets/$prev_f" ] && [ -f "_prev_rel/$prev_f" ]; then
-                cp "_prev_rel/$prev_f" "release_assets/$prev_f"
+            if gh release view latest >/dev/null 2>&1; then
+              # 기존 Release가 확인되면 다운로드 실패 시 Release 삭제 단계로 진행하지 않는다.
+              if ! gh release download latest --dir _prev_rel; then
+                echo "ERROR: 기존 latest Release 파일을 다운로드하지 못했습니다. 기존 Release를 보존하기 위해 중단합니다." >&2
+                exit 1
               fi
-            done
+            else
+              echo "기존 latest Release가 없습니다. 새 Release를 생성합니다."
+            fi
+            # 이전 Release의 모든 파일을 복원한다.
+            # 특정 파일명 목록에 의존하지 않아 Legend.of.Darkness.zip 같은 이름도 보존한다.
+            if [ -d "_prev_rel" ]; then
+              find _prev_rel -maxdepth 1 -type f -print0 | while IFS= read -r -d '' prev_path; do
+                prev_name=$(basename "$prev_path")
+                if [ ! -e "release_assets/$prev_name" ]; then
+                  cp -p "$prev_path" "release_assets/$prev_name"
+                fi
+              done
+            fi
             echo "After prev merge, release_assets:"
             ls -la release_assets || true
 
@@ -572,8 +585,15 @@ jobs:
                           shutil.copyfileobj(src_f, dst_f)
 
           if any(os.path.isfile(os.path.join(root, f)) for root, _, files in os.walk(package_root) for f in files):
-              shutil.make_archive("release_assets/Legend of Darkness", "zip", package_root)
-              print("Legend of Darkness.zip regenerated from current game data and release assets.")
+              # 기존 ZIP의 파일명을 유지한다. 점 표기와 공백 표기를 모두 지원한다.
+              if os.path.isfile("release_assets/Legend.of.Darkness.zip"):
+                  legend_base = "release_assets/Legend.of.Darkness"
+              elif os.path.isfile("release_assets/Legend of Darkness.zip"):
+                  legend_base = "release_assets/Legend of Darkness"
+              else:
+                  legend_base = "release_assets/Legend of Darkness"
+              shutil.make_archive(legend_base, "zip", package_root)
+              print(f"{os.path.basename(legend_base)}.zip regenerated from current game data and release assets.")
           else:
               print("No files available for Legend of Darkness.zip; previous asset will be retained if present.")
           PYEOF
