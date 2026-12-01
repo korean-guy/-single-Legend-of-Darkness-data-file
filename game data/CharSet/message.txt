@@ -1,0 +1,246 @@
+// 파티 맴버 용 문자열 변수 이름
+tname[1001]"party member name"
+tname[1002]"get member states"
+tname[1003]"output member states"
+
+// 적 몬스터 용 문자열 변수 이름
+tname[1004]"enemy name"
+tname[1005]"get enemy states"
+tname[1006]"output enemy states"
+tname[1007]"mob data"
+tname[1008]"pop line"
+tname[1009]"type"
+tname[1010]"name"
+
+// 파티 맴버 용 변수 이름
+vname[1001]"X pos."
+vname[1002]"Y pos."
+vname[1003]"X offset"
+vname[1004]"Y oiffset"
+vname[1005]"Check party member count"
+vname[1006]"member index"
+vname[1007]"states index"
+vname[1008]"HP"
+vname[1009]"MaxHP"
+vname[1010]"MP"
+vname[1011]"MaxMP"
+vname[1012]"ATB"
+vname[1013]"HP index"
+vname[1014]"MP index"
+vname[1015]"ATB index"
+vname[1016]"img No."
+// 적 몬스터 용 변수 이름
+vname[1041]"data count"
+vname[1041]"Check Find"
+vname[1051]"Check enemy member count."
+vname[1052]"enemy index."
+vname[1053]"enemy HP"
+vname[1054]"enemy MaxHP"
+vname[1055]"HP index."
+vname[1056]"img No"
+vname[1057]"states index"
+vname[1058]"del NO."
+vname[1059]"mob ID"
+vname[1060]"big gauge count"
+vname[1061]"X"
+vname[1062]"Y"
+vname[1063]"img X pos."
+vname[1064]"W"
+vname[1065]"H"
+vname[1066]"gauge bar right pos."
+vname[1067]"Y pos. base value"
+vname[1068]"transparency"
+vname[1069]""
+vname[1070]""
+vname[1071]"X"
+vname[1072]"Y"
+vname[1073]"unused data"
+vname[1074]"unused data"
+vname[1075]"unused data"
+vname[1076]"unused data"
+
+//states 종류 최대 199개 적용가능
+
+//파티 맴버의 상태이상 정보 저장구간
+vname[1101]"member states count"
+def start_var_no_1 = 1102
+__loop 199 $loop_index {
+    vname [start_var_no_1 + $loop_index] "member states data"
+}
+//적 몬스터의 상태이상 정보 저장구간
+vname[1301]"enemy states count"
+def start_var_no_2 = 1302
+__loop 199 $loop_index {
+    vname [start_var_no_2 + $loop_index] "enemy states data"
+}
+
+
+//유저 체력 표시
+
+@comment "==================================================="
+@comment "set pos."
+v[1001] = 45
+v[1002] = 208
+@comment "==================================================="
+@btl.getInfo .party .list .dst v[1005]
+@loop v[1005] .dst v[1006] {
+    @comment "==================================================="
+    @comment "get member info."
+    v[1008] = member[v[1006]].hp
+    v[1009] = member[v[1006]].mhp
+    v[1010] = member[v[1006]].mp
+    v[1011] = member[v[1006]].mmp
+    v[1012] = member[v[1006]].gauge
+    @comment "==================================================="
+    @comment "Assign 25 image numbers to each member"
+    @comment "Image numbers are assigned from 501 to 600"
+    v[1016] = (v[1006] + 1) * 25 - 25 + 501
+    v[1013] = v[1008] * 100 / v[1009] / 2 + 1
+    v[1014] = v[1010] * 100 / v[1011] / 2 + 1
+    @comment "==================================================="
+    @comment "unused atb"
+    v[1015] = v[1012] / 4 + 1
+    @comment "==================================================="
+    @comment "HP bar"
+    v[1003] = v[1001]
+    v[1004] = v[1002]
+    @pic[v[1016]].show {
+        "UI\gauge\hp bar 51"
+        .pos v[1003], v[1004] .center
+        .chromakey 1
+        .scale 100
+        .trans 0
+        .rgbs 100, 100, 100, 100
+        .grid 1, 51 .cell v[1013]
+        .battleLayer 2
+        .eraseWhenTransfer
+    }
+    @comment "==================================================="
+    @comment "HP figure"
+    v[1016] += 1
+    v[1003] = v[1001] - 3
+    @pic[v[1016]].strpic {
+        "\v[1008]/\v[1009]"
+        .pos v[1003], v[1004] .center
+        .size 0, 0        .chromakey 1
+        .scale 100
+        .trans 0
+        .rgbs 100, 100, 100, 100
+        .font "pixel_nunber", 6
+        .spacing 0, 4
+        .skin "" .nobg .noframe
+        .battleLayer 2
+        .eraseWhenEndBattle
+    }
+    @comment "==================================================="
+    @comment "MP bar"
+    v[1003] = v[1001]
+    v[1004] = v[1002] + 8
+    v[1016] += 1
+    @pic[v[1016]].show {
+        "UI\gauge\mp bar 51"
+        .pos v[1003], v[1004] .center
+        .chromakey 1
+        .scale 100
+        .trans 0
+        .rgbs 100, 100, 100, 100
+        .grid 1, 51 .cell v[1014]
+        .battleLayer 2
+        .eraseWhenTransfer
+    }
+    @comment "==================================================="
+    @comment "MP figure"
+    v[1016] += 1
+    v[1003] = v[1001] - 3
+    @pic[v[1016]].strpic {
+        "\v[1010]/\v[1011]"
+        .pos v[1003], v[1004] .center
+        .size 0, 0        .chromakey 1
+        .scale 100
+        .trans 0
+        .rgbs 100, 100, 100, 100
+        .font "pixel_nunber", 6
+        .spacing 0, 4
+        .skin "" .nobg .noframe
+        .battleLayer 2
+        .eraseWhenEndBattle
+    }
+    @comment "==================================================="
+    @comment "name background"
+    v[1016] += 1
+    v[1003] = v[1001] - 5
+    v[1004] = v[1002] - 10
+    @pic[v[1016]].show {
+        "UI\gauge\name bar"
+        .pos v[1003], v[1004] .center
+        .chromakey 1
+        .scale 100
+        .trans 0
+        .rgbs 100, 100, 100, 100
+        .rotate 0
+        .battleLayer 2
+        .eraseWhenTransfer
+    }
+    @comment "==================================================="
+    @comment "get states"
+    v[1016] += 1
+    @btl.getInfo .member[v[1006]] .state .dst v[1101]
+    @loop v[1101] .dst v[1007] {
+        @if v[1007] == 0 {
+            t[1002] .asg ""
+            t[1003] .asg ""
+            
+        }
+        v[1007] += 1
+        @if `v[1101 + v[1007]] == 1 {
+            t[1002] .asg  .state[v[1007]].name
+            t[1003] .cat  .subs t[1002], 0, 2
+            
+        }
+        
+    }
+    
+    @comment "get name"
+    t[1001] .asg  .member[v[1006]].name .dynamic
+    @comment "==================================================="
+    @comment "name"
+    v[1016] += 1
+    @pic[v[1016]].strpic {
+        "\t[1001]"
+        .pos v[1003], v[1004] .center
+        .size 0, 0        .chromakey 1
+        .scale 100
+        .trans 0
+        .rgbs 100, 100, 100, 100
+        .font "Galmuri7 Regular", 10
+        .spacing 0, 4
+        .skin "" .nobg .noframe
+        .battleLayer 2
+        .eraseWhenEndBattle
+    }
+    @comment "==================================================="
+    @comment "states"
+    v[1016] += 1
+    v[1003] = v[1001] - 29
+    v[1004] = v[1002] - 17
+    @pic[v[1016]].strpic {
+        "\t[1003]"
+        .pos v[1003], v[1004] .bottomLeft
+        .size 0, 0        .chromakey 1
+        .scale 100
+        .trans 0
+        .rgbs 100, 100, 100, 100
+        .font "Galmuri7 Regular", 10
+        .spacing 0, 4
+        .skin "system_n" .tiled .noframe .noPadding
+        .battleLayer 2
+        .eraseWhenEndBattle
+    }
+    @comment "==================================================="
+    @comment "reset pos."
+    v[1001] = 45 + 80 * (v[1006] + 1)
+    v[1002] = 208
+    
+}
+
+@wait 0
