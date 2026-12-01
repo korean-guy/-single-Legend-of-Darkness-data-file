@@ -458,20 +458,24 @@ jobs:
                 git push -u origin "$NEW_BR"
                 if [ "$SKIP_PR" -eq 0 ]; then
                   gh pr create --base main --head "$NEW_BR" --title "RPG 데이터 수정 반영 ($NEW_BR)" --body-file commit_msg.txt || true
-                  send_discord "[RPG Maker] 새 PR이 생성되었습니다.
-- 브랜치: $NEW_BR
-- 요약:
-${SUMMARY_TEXT:-변경 내역 확인 필요}
-- PR 목록: $REPO_URL/pulls"
+                  BODY_SUMMARY="${SUMMARY_TEXT:-변경 내역 확인 필요}"
+                  MSG_PR="[RPG Maker] 새 PR이 생성되었습니다.
+          - 브랜치: $NEW_BR
+          - 요약:
+          $BODY_SUMMARY
+          - PR 목록: $REPO_URL/pulls"
+                  send_discord "$MSG_PR"
                 fi
               else
                 git commit -F commit_msg.txt && git push
                 if [ "$SKIP_PR" -eq 0 ]; then
                   gh pr create --base main --head "$BR" --title "RPG 데이터 수정 반영 ($BR)" --body-file commit_msg.txt || true
-                  send_discord "[RPG Maker] 브랜치($BR)에 변경사항이 반영되고 PR이 갱신되었습니다.
-- 요약:
-${SUMMARY_TEXT:-변경 내역 확인 필요}
-- PR 목록: $REPO_URL/pulls"
+                  BODY_SUMMARY="${SUMMARY_TEXT:-변경 내역 확인 필요}"
+                  MSG_UPD="[RPG Maker] 브랜치($BR)에 변경사항이 반영되고 PR이 갱신되었습니다.
+          - 요약:
+          $BODY_SUMMARY
+          - PR 목록: $REPO_URL/pulls"
+                  send_discord "$MSG_UPD"
                 fi
               fi
             fi
@@ -487,8 +491,9 @@ ${SUMMARY_TEXT:-변경 내역 확인 필요}
               ls -la release_assets
               gh release delete latest --yes || true
               gh release create latest release_assets/* --title "Latest RPG Maker Data" --notes "Latest merged RPG Maker data."
-              send_discord "[RPG Maker] 메인(main) 병합 완료! 최신 릴리스(latest) 파일이 갱신되었습니다.
-- 다운로드: $REPO_URL/releases/tag/latest"
+              MSG_REL="[RPG Maker] 메인(main) 병합 완료! 최신 릴리스(latest) 파일이 갱신되었습니다.
+          - 다운로드: $REPO_URL/releases/tag/latest"
+              send_discord "$MSG_REL"
             else
               echo "release_assets is empty; skipping gh release create"
             fi
