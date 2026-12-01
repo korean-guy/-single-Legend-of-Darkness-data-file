@@ -114,7 +114,7 @@ jobs:
           protected_prefixes = (
               "source code/", "data/", "game data/",
               "upload/", "release_out/", "release_assets/", "release_maps/",
-              "_unzip_tmp/", "_pkg_tmp/", "_diff_pkg_tmp/", "_prev_rel/",
+              "_unzip_tmp/", "_pkg_tmp/", "_diff_pkg_tmp/", "_prev_rel/", "_legend_pkg_tmp/",
               ".git/", ".github/"
           )
           protected_exact = {"README.md", ".gitignore"}
@@ -398,25 +398,6 @@ jobs:
               gamedata_deleted_paths = [p.strip().replace("\\", "/") for p in gd_del if p.strip()]
 
           if len(gamedata_changed_paths) > 0:
-              for p in glob.glob("game data/**", recursive=True):
-                  if os.path.isfile(p):
-                      rel_p = os.path.relpath(p, "game data").replace("\\", "/")
-                      if rel_p.lower().endswith(".zip"):
-                          continue
-                      dst_p = os.path.join("_pkg_tmp", rel_p)
-                      os.makedirs(os.path.dirname(dst_p), exist_ok=True)
-                      shutil.copy2(p, dst_p)
-
-              for bin_name in ("RPG_RT.ldb", "RPG_RT.lmt"):
-                  bin_src = os.path.join("release_out", bin_name)
-                  if os.path.exists(bin_src):
-                      shutil.copy2(bin_src, os.path.join("_pkg_tmp", bin_name))
-
-              for lmu_src in sorted(glob.glob("release_maps/*.lmu")):
-                  shutil.copy2(lmu_src, os.path.join("_pkg_tmp", os.path.basename(lmu_src)))
-
-              # 실제 Legend of Darkness.zip 생성은 이전 Release 파일을 복원한 뒤
-              # Commit, PR & Release 단계에서 수행한다.
               open("gamedata_changed.flag", "w").close()
 
               diff_added = False
@@ -516,70 +497,68 @@ jobs:
             echo "Before prev download, release_assets:"
             ls -la release_assets || true
             gh release download latest --dir _prev_rel 2>/dev/null || true
-            for prev_f in "Legend of Darkness.zip" "update file.zip" "RPG_RT.ldb" "RPG_RT.lmt" "maps.zip"; do
+
+            for prev_f in "RPG_RT.ldb" "RPG_RT.lmt" "maps.zip"; do
               if [ ! -f "release_assets/$prev_f" ] && [ -f "_prev_rel/$prev_f" ]; then
                 cp "_prev_rel/$prev_f" "release_assets/$prev_f"
               fi
             done
-            echo "After prev merge, release_assets:"
-            ls -la release_assets || true
 
-            # game data/ 파일이 변경된 경우에만 Legend ZIP을 새로 만든다.
-            # 변경되지 않았다면 위에서 이전 Release의 Legend ZIP을 그대로 보존한다.
             if [ -f "gamedata_changed.flag" ]; then
               rm -rf _legend_pkg_tmp
               mkdir -p _legend_pkg_tmp
-
               python3 - << 'PYEOF'
-          import os, shutil, zipfile
+              import os, shutil, zipfile
 
-          source_root = "game data"
-          package_root = "_legend_pkg_tmp"
-          os.makedirs(package_root, exist_ok=True)
+              source_root = "game data"
+              package_root = "_legend_pkg_tmp"
+              os.makedirs(package_root, exist_ok=True)
 
-          # 현재 game data 폴더의 파일을 전체 복사한다. 삭제된 파일은 포함되지 않는다.
-          for root, dirs, files in os.walk(source_root):
-              dirs[:] = [d for d in dirs if d.lower() not in (".git",)]
-              for filename in files:
-                  src = os.path.join(root, filename)
-                  rel = os.path.relpath(src, source_root)
-                  if rel.lower().endswith(".zip"):
-                      continue
-                  dst = os.path.join(package_root, rel)
-                  os.makedirs(os.path.dirname(dst), exist_ok=True)
-                  shutil.copy2(src, dst)
-
-          # 직전 Release에서 복원되었거나 이번 실행에서 갱신된 게임 실행 데이터
-          for filename in ("RPG_RT.ldb", "RPG_RT.lmt"):
-              src = os.path.join("release_assets", filename)
-              if os.path.isfile(src):
-                  shutil.copy2(src, os.path.join(package_root, filename))
-
-          # maps.zip 내부의 LMU를 기존 Legend ZIP과 같은 최상위 구조로 포함한다.
-          maps_zip = os.path.join("release_assets", "maps.zip")
-          if os.path.isfile(maps_zip):
-              with zipfile.ZipFile(maps_zip, "r") as zf:
-                  for info in zf.infolist():
-                      if info.is_dir():
+              for root, dirs, files in os.walk(source_root):
+                  dirs[:] = [d for d in dirs if d.lower() not in (".git",)]
+                  for filename in files:
+                      src = os.path.join(root, filename)
+                      rel = os.path.relpath(src, source_root)
+                      if rel.lower().endswith(".zip"):
                           continue
-                      rel = info.filename.replace("\\", "/").lstrip("/")
-                      if not rel or rel.startswith("../") or "/../" in rel:
-                          continue
-                      if not rel.lower().endswith(".lmu"):
-                          continue
-                      dst = os.path.join(package_root, os.path.basename(rel))
-                      with zf.open(info) as src_f, open(dst, "wb") as dst_f:
-                          shutil.copyfileobj(src_f, dst_f)
+                      dst = os.path.join(package_root, rel)
+                      os.makedirs(os.path.dirname(dst), exist_ok=True)
+                      shutil.copy2(src, dst)
 
-          if any(os.path.isfile(os.path.join(root, f)) for root, _, files in os.walk(package_root) for f in files):
-              shutil.make_archive("release_assets/Legend of Darkness", "zip", package_root)
-              print("Legend of Darkness.zip regenerated from current game data and release assets.")
-          else:
-              print("No files available for Legend of Darkness.zip; previous asset will be retained if present.")
-          PYEOF
+              for filename in ("RPG_RT.ldb", "RPG_RT.lmt"):
+                  src = os.path.join("release_assets", filename)
+                  if os.path.isfile(src):
+                      shutil.copy2(src, os.path.join(package_root, filename))
+
+              maps_zip = os.path.join("release_assets", "maps.zip")
+              if os.path.isfile(maps_zip):
+                  with zipfile.ZipFile(maps_zip, "r") as zf:
+                      for info in zf.infolist():
+                          if info.is_dir():
+                              continue
+                          rel = info.filename.replace("\\", "/").lstrip("/")
+                          if not rel or rel.startswith("../") or "/../" in rel:
+                              continue
+                          if not rel.lower().endswith(".lmu"):
+                              continue
+                          dst = os.path.join(package_root, os.path.basename(rel))
+                          with zf.open(info) as src_f, open(dst, "wb") as dst_f:
+                              shutil.copyfileobj(src_f, dst_f)
+
+              if any(os.path.isfile(os.path.join(root, f)) for root, _, files in os.walk(package_root) for f in files):
+                  shutil.make_archive("release_assets/Legend of Darkness", "zip", package_root)
+                  print("Legend of Darkness.zip regenerated from current game data and release assets.")
+              else:
+                  print("No files available for Legend of Darkness.zip.")
+              PYEOF
               rm -rf _legend_pkg_tmp gamedata_changed.flag
+            elif [ -f "_prev_rel/Legend of Darkness.zip" ]; then
+              cp "_prev_rel/Legend of Darkness.zip" "release_assets/Legend of Darkness.zip"
+              echo "Preserved previous Legend of Darkness.zip because game data did not change."
             fi
 
+            echo "After prev merge, release_assets:"
+            ls -la release_assets || true
             if [ -n "$(ls -A release_assets 2>/dev/null)" ]; then
               gh release delete latest --yes --cleanup-tag || gh release delete latest --yes || true
               gh release create latest release_assets/* --title "Latest RPG Maker Data" --notes "Latest merged RPG Maker data."
