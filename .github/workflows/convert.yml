@@ -359,6 +359,7 @@ jobs:
           has_prev = subprocess.run(["git", "rev-parse", "--verify", "HEAD~1"], capture_output=True).returncode == 0
           gamedata_changed_paths = []
           gamedata_amr_paths = []
+          gamedata_deleted_paths = []
           if has_prev:
               gd_diff = subprocess.run(
                   ["git", "diff", "--name-only", "--diff-filter=ACMRD", "HEAD~1", "HEAD", "--", "game data"],
@@ -371,6 +372,12 @@ jobs:
                   capture_output=True, text=True, encoding="utf-8"
               ).stdout.splitlines()
               gamedata_amr_paths = [p.strip().replace("\\", "/") for p in gd_amr if p.strip()]
+
+              gd_del = subprocess.run(
+                  ["git", "diff", "--name-only", "--diff-filter=D", "HEAD~1", "HEAD", "--", "game data"],
+                  capture_output=True, text=True, encoding="utf-8"
+              ).stdout.splitlines()
+              gamedata_deleted_paths = [p.strip().replace("\\", "/") for p in gd_del if p.strip()]
 
           if len(gamedata_changed_paths) > 0:
               for p in glob.glob("game data/**", recursive=True):
@@ -404,7 +411,19 @@ jobs:
                       shutil.copy2(cp, dst_p)
                       diff_added = True
 
-              if diff_added:
+              deleted_rel_paths = []
+              for dp in gamedata_deleted_paths:
+                  if dp.startswith("game data/"):
+                      rel_d = os.path.relpath(dp, "game data").replace("\\", "/")
+                      if rel_d and not rel_d.lower().endswith(".zip"):
+                          deleted_rel_paths.append(rel_d)
+
+              if deleted_rel_paths:
+                  os.makedirs("_diff_pkg_tmp", exist_ok=True)
+                  with open(os.path.join("_diff_pkg_tmp", "deleted_files.txt"), "w", encoding="utf-8") as df:
+                      df.write("\n".join(sorted(set(deleted_rel_paths))) + "\n")
+
+              if diff_added or len(deleted_rel_paths) > 0:
                   shutil.make_archive("release_assets/update file", "zip", "_diff_pkg_tmp")
           EOF
 
