@@ -507,50 +507,52 @@ jobs:
             if [ -f "gamedata_changed.flag" ]; then
               rm -rf _legend_pkg_tmp
               mkdir -p _legend_pkg_tmp
-              python3 - << 'PYEOF'
-              import os, shutil, zipfile
+              cat << 'PYEOF' > _build_legend_pkg.py
+          import os, shutil, zipfile
 
-              source_root = "game data"
-              package_root = "_legend_pkg_tmp"
-              os.makedirs(package_root, exist_ok=True)
+          source_root = "game data"
+          package_root = "_legend_pkg_tmp"
+          os.makedirs(package_root, exist_ok=True)
 
-              for root, dirs, files in os.walk(source_root):
-                  dirs[:] = [d for d in dirs if d.lower() not in (".git",)]
-                  for filename in files:
-                      src = os.path.join(root, filename)
-                      rel = os.path.relpath(src, source_root)
-                      if rel.lower().endswith(".zip"):
+          for root, dirs, files in os.walk(source_root):
+              dirs[:] = [d for d in dirs if d.lower() not in (".git",)]
+              for filename in files:
+                  src = os.path.join(root, filename)
+                  rel = os.path.relpath(src, source_root)
+                  if rel.lower().endswith(".zip"):
+                      continue
+                  dst = os.path.join(package_root, rel)
+                  os.makedirs(os.path.dirname(dst), exist_ok=True)
+                  shutil.copy2(src, dst)
+
+          for filename in ("RPG_RT.ldb", "RPG_RT.lmt"):
+              src = os.path.join("release_assets", filename)
+              if os.path.isfile(src):
+                  shutil.copy2(src, os.path.join(package_root, filename))
+
+          maps_zip = os.path.join("release_assets", "maps.zip")
+          if os.path.isfile(maps_zip):
+              with zipfile.ZipFile(maps_zip, "r") as zf:
+                  for info in zf.infolist():
+                      if info.is_dir():
                           continue
-                      dst = os.path.join(package_root, rel)
-                      os.makedirs(os.path.dirname(dst), exist_ok=True)
-                      shutil.copy2(src, dst)
+                      rel = info.filename.replace("\\", "/").lstrip("/")
+                      if not rel or rel.startswith("../") or "/../" in rel:
+                          continue
+                      if not rel.lower().endswith(".lmu"):
+                          continue
+                      dst = os.path.join(package_root, os.path.basename(rel))
+                      with zf.open(info) as src_f, open(dst, "wb") as dst_f:
+                          shutil.copyfileobj(src_f, dst_f)
 
-              for filename in ("RPG_RT.ldb", "RPG_RT.lmt"):
-                  src = os.path.join("release_assets", filename)
-                  if os.path.isfile(src):
-                      shutil.copy2(src, os.path.join(package_root, filename))
-
-              maps_zip = os.path.join("release_assets", "maps.zip")
-              if os.path.isfile(maps_zip):
-                  with zipfile.ZipFile(maps_zip, "r") as zf:
-                      for info in zf.infolist():
-                          if info.is_dir():
-                              continue
-                          rel = info.filename.replace("\\", "/").lstrip("/")
-                          if not rel or rel.startswith("../") or "/../" in rel:
-                              continue
-                          if not rel.lower().endswith(".lmu"):
-                              continue
-                          dst = os.path.join(package_root, os.path.basename(rel))
-                          with zf.open(info) as src_f, open(dst, "wb") as dst_f:
-                              shutil.copyfileobj(src_f, dst_f)
-
-              if any(os.path.isfile(os.path.join(root, f)) for root, _, files in os.walk(package_root) for f in files):
-                  shutil.make_archive("release_assets/Legend of Darkness", "zip", package_root)
-                  print("Legend of Darkness.zip regenerated from current game data and release assets.")
-              else:
-                  print("No files available for Legend of Darkness.zip.")
-              PYEOF
+          if any(os.path.isfile(os.path.join(root, f)) for root, _, files in os.walk(package_root) for f in files):
+              shutil.make_archive("release_assets/Legend of Darkness", "zip", package_root)
+              print("Legend of Darkness.zip regenerated from current game data and release assets.")
+          else:
+              print("No files available for Legend of Darkness.zip.")
+PYEOF
+              python3 _build_legend_pkg.py
+              rm -f _build_legend_pkg.py
               rm -rf _legend_pkg_tmp gamedata_changed.flag
             elif [ -f "_prev_rel/Legend of Darkness.zip" ]; then
               cp "_prev_rel/Legend of Darkness.zip" "release_assets/Legend of Darkness.zip"
@@ -573,5 +575,5 @@ jobs:
       - name: Cleanup temp files
         if: always()
         run: |
-          rm -rf upload release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _prev_rel _legend_pkg_tmp commit_msg.txt gamedata_changed.flag
+          rm -rf upload release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _prev_rel _legend_pkg_tmp _build_legend_pkg.py commit_msg.txt gamedata_changed.flag
           mkdir -p upload "upload/game data"
