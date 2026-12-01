@@ -460,11 +460,7 @@ jobs:
                 if [ "$SKIP_PR" -eq 0 ]; then
                   gh pr create --base main --head "$NEW_BR" --title "RPG 데이터 수정 반영 ($NEW_BR)" --body-file commit_msg.txt || true
                   BODY_SUMMARY="${SUMMARY_TEXT:-변경 내역 확인 필요}"
-                  MSG_PR="[RPG Maker] 새 PR이 생성되었습니다.
-- 브랜치: $NEW_BR
-- 요약:
-  $BODY_SUMMARY
-- PR 목록: $REPO_URL/pulls"
+                  printf -v MSG_PR '[RPG Maker] 새 PR이 생성되었습니다.\n- 브랜치: %s\n- 요약:\n%s\n- PR 목록: %s/pulls' "$NEW_BR" "$BODY_SUMMARY" "$REPO_URL"
                   send_discord "$MSG_PR"
                 fi
               else
@@ -472,10 +468,7 @@ jobs:
                 if [ "$SKIP_PR" -eq 0 ]; then
                   gh pr create --base main --head "$BR" --title "RPG 데이터 수정 반영 ($BR)" --body-file commit_msg.txt || true
                   BODY_SUMMARY="${SUMMARY_TEXT:-변경 내역 확인 필요}"
-                  MSG_UPD="[RPG Maker] 브랜치($BR)에 변경사항이 반영되고 PR이 갱신되었습니다.
-- 요약:
-  $BODY_SUMMARY
-- PR 목록: $REPO_URL/pulls"
+                  printf -v MSG_UPD '[RPG Maker] 브랜치(%s)에 변경사항이 반영되고 PR이 갱신되었습니다.\n- 요약:\n%s\n- PR 목록: %s/pulls' "$BR" "$BODY_SUMMARY" "$REPO_URL"
                   send_discord "$MSG_UPD"
                 fi
               fi
@@ -495,8 +488,7 @@ jobs:
             if [ -n "$(ls -A release_assets 2>/dev/null)" ]; then
               gh release delete latest --yes --cleanup-tag || gh release delete latest --yes || true
               gh release create latest release_assets/* --title "Latest RPG Maker Data" --notes "Latest merged RPG Maker data."
-              MSG_REL="[RPG Maker] 메인(main) 병합 완료! 최신 릴리스(latest) 파일이 갱신되었습니다.
-- 다운로드: $REPO_URL/releases/tag/latest"
+              printf -v MSG_REL '[RPG Maker] 메인(main) 병합 완료! 최신 릴리스(latest) 파일이 갱신되었습니다.\n- 다운로드: %s/releases/tag/latest' "$REPO_URL"
               send_discord "$MSG_REL"
             else
               echo "release_assets is empty; skipping gh release create"
