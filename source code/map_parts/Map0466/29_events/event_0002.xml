@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0002">
-  <name>드레이크</name>
+  <name>드레이크[npc]</name>
   <x>8</x>
   <y>7</y>
   <pages>
@@ -584,18 +584,6 @@
           <parameters>0 0 1006 0 1</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10320</code>
-          <indent>0</indent>
-          <string />
-          <parameters>1 0 1004 0 99</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>0</indent>
-          <string />
-          <parameters>1 0 2591 0 99</parameters>
-        </EventCommand>
-        <EventCommand>
           <code>10110</code>
           <indent>0</indent>
           <string>\c[4][안토니오]\c[0]</string>
@@ -614,10 +602,28 @@
           <parameters>58 53 45 0</parameters>
         </EventCommand>
         <EventCommand>
+          <code>11550</code>
+          <indent>0</indent>
+          <string>10효과선택</string>
+          <parameters>100 100 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10210</code>
           <indent>0</indent>
           <string />
           <parameters>0 2029 2029 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 0 1004 0 99</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 0 2591 0 99</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -817,16 +823,22 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10320</code>
+          <code>11550</code>
           <indent>1</indent>
-          <string />
-          <parameters>1 0 2311 0 30</parameters>
+          <string>10효과선택</string>
+          <parameters>100 100 50 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
           <indent>1</indent>
           <string />
           <parameters>0 2030 2030 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 0 2311 0 30</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>

@@ -29,18 +29,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name />
+      <character_name>!A</character_name>
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
-      <translucent>F</translucent>
+      <translucent>T</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>1</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>1</animation_type>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -50,97 +50,163 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>10810</code>
+          <code>12010</code>
           <indent>0</indent>
+          <string />
+          <parameters>5 1 2 71 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 505 0 0 0 2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10810</code>
+          <indent>1</indent>
           <string />
           <parameters>153 42 27 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>0</indent>
+          <indent>1</indent>
+          <string />
+          <parameters>4 23 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>2</indent>
           <string />
           <parameters>4 16 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>1</indent>
+          <indent>3</indent>
           <string />
           <parameters>5 37 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string>- 3써클 그룹이 해제 되었습니다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>1 0 37</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>1 0 38</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>0 1935 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>0 1938 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>1</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>5 38 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>1 0 37</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>1 0 38</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>0 1935 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>0 1938 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
           <indent>3</indent>
           <string />
           <parameters />
@@ -148,462 +214,450 @@
         <EventCommand>
           <code>22010</code>
           <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>0</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>1</indent>
+          <indent>3</indent>
           <string />
           <parameters>5 35 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string>- 3써클 그룹이 해제 되었습니다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>1 0 35</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>1 0 36</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>1 0 37</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>1 0 38</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>1 0 39</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>0 1934 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>0 1935 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>0 1936 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>0 1938 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>0 1940 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>1</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters>5 36 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string>- 3써클 그룹이 해제 되었습니다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>1 0 35</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>1 0 36</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>1 0 37</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>1 0 38</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>1 0 39</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>0 1934 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>0 1935 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>0 1936 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>0 1938 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>0 1940 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>2</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters>5 37 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string>- 3써클 그룹이 해제 되었습니다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string />
           <parameters>1 0 35</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string />
           <parameters>1 0 36</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string />
           <parameters>1 0 37</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string />
           <parameters>1 0 38</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string />
           <parameters>1 0 39</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string />
           <parameters>0 1934 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string />
           <parameters>0 1935 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string />
           <parameters>0 1936 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string />
           <parameters>0 1938 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string />
           <parameters>0 1940 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>3</indent>
+          <indent>5</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string />
           <parameters>5 38 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>5</indent>
+          <indent>7</indent>
           <string>- 3써클 그룹이 해제 되었습니다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>5</indent>
+          <indent>7</indent>
           <string />
           <parameters>1 0 35</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>5</indent>
+          <indent>7</indent>
           <string />
           <parameters>1 0 36</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>5</indent>
+          <indent>7</indent>
           <string />
           <parameters>1 0 37</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>5</indent>
+          <indent>7</indent>
           <string />
           <parameters>1 0 38</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>5</indent>
+          <indent>7</indent>
           <string />
           <parameters>1 0 39</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>5</indent>
+          <indent>7</indent>
           <string />
           <parameters>0 1934 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>5</indent>
+          <indent>7</indent>
           <string />
           <parameters>0 1935 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>5</indent>
+          <indent>7</indent>
           <string />
           <parameters>0 1936 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>5</indent>
+          <indent>7</indent>
           <string />
           <parameters>0 1938 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>5</indent>
+          <indent>7</indent>
           <string />
           <parameters>0 1940 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>5</indent>
+          <indent>7</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>4</indent>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>5</indent>
+          <indent>7</indent>
           <string />
           <parameters>5 39 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>6</indent>
+          <indent>8</indent>
           <string>- 3써클 그룹이 해제 되었습니다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>6</indent>
+          <indent>8</indent>
           <string />
           <parameters>1 0 35</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>6</indent>
+          <indent>8</indent>
           <string />
           <parameters>1 0 36</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>6</indent>
+          <indent>8</indent>
           <string />
           <parameters>1 0 37</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>6</indent>
+          <indent>8</indent>
           <string />
           <parameters>1 0 38</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
-          <indent>6</indent>
+          <indent>8</indent>
           <string />
           <parameters>1 0 39</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>6</indent>
+          <indent>8</indent>
           <string />
           <parameters>0 1934 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>6</indent>
+          <indent>8</indent>
           <string />
           <parameters>0 1935 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>6</indent>
+          <indent>8</indent>
           <string />
           <parameters>0 1936 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>6</indent>
+          <indent>8</indent>
           <string />
           <parameters>0 1938 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>6</indent>
+          <indent>8</indent>
           <string />
           <parameters>0 1940 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>6</indent>
+          <indent>8</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>5</indent>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>8</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>7</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
@@ -674,16 +728,34 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>22011</code>
+          <code>22010</code>
           <indent>0</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>12320</code>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>- 레벨 71 이상만 입장 가능합니다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11330</code>
+          <indent>1</indent>
+          <string />
+          <parameters>10001 8 0 0 2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
           <indent>0</indent>
           <string />
-          <parameters>0 0 0</parameters>
+          <parameters />
         </EventCommand>
       </event_commands>
     </EventPage>

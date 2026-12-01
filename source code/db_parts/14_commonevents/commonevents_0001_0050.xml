@@ -7395,10 +7395,16 @@
   </CommonEvent>
   <CommonEvent id="0023">
     <name>스피드부스터</name>
-    <trigger>4</trigger>
+    <trigger>3</trigger>
     <switch_flag>T</switch_flag>
     <switch_id>63</switch_id>
     <event_commands>
+      <EventCommand>
+        <code>10220</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 20400 0 0 0 0</parameters>
+      </EventCommand>
       <EventCommand>
         <code>12010</code>
         <indent>0</indent>
@@ -7472,22 +7478,124 @@
         <parameters>0</parameters>
       </EventCommand>
       <EventCommand>
-        <code>11210</code>
+        <code>12410</code>
         <indent>4</indent>
-        <string />
-        <parameters>1061 10001 1 0 0 0 0 0 0</parameters>
-      </EventCommand>
-      <EventCommand>
-        <code>11330</code>
-        <indent>4</indent>
-        <string />
-        <parameters>10001 8 0 0 28 28 28 29</parameters>
+        <string>이동속도를 절대 단계로 설정하고 실제 완료까지 대기</string>
+        <parameters />
       </EventCommand>
       <EventCommand>
         <code>10210</code>
         <indent>4</indent>
         <string />
-        <parameters>0 2781 0 0</parameters>
+        <parameters>0 4073 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12210</code>
+        <indent>4</indent>
+        <string />
+        <parameters>1 0 90 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11330</code>
+        <indent>5</indent>
+        <string />
+        <parameters>10001 8 0 0 29 29 29 29 29 28 28 28 28 32 149 93 33 159 105</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>5</indent>
+        <string />
+        <parameters>1 256 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>5</indent>
+        <string />
+        <parameters>0 4073 1 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12220</code>
+        <indent>6</indent>
+        <string />
+        <parameters>0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>6</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>5</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>5</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22210</code>
+        <indent>4</indent>
+        <string />
+        <parameters>1 0 90 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>4</indent>
+        <string />
+        <parameters>0 4073 0 0 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11330</code>
+        <indent>5</indent>
+        <string />
+        <parameters>10001 8 0 0 23</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>5</indent>
+        <string />
+        <parameters>0 4073 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10110</code>
+        <indent>5</indent>
+        <string>이동속도 변경을 적용하지 못했습니다. 다시 사용해 주세요.</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>5</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>4</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>11210</code>
+        <indent>5</indent>
+        <string />
+        <parameters>1061 10001 1 0 0 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>5</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>4</indent>
+        <string />
+        <parameters />
       </EventCommand>
       <EventCommand>
         <code>10</code>
@@ -7502,22 +7610,124 @@
         <parameters>1</parameters>
       </EventCommand>
       <EventCommand>
-        <code>11210</code>
+        <code>12410</code>
         <indent>4</indent>
-        <string />
-        <parameters>1061 10001 1 0 0 0 0 0 0</parameters>
-      </EventCommand>
-      <EventCommand>
-        <code>11330</code>
-        <indent>4</indent>
-        <string />
-        <parameters>10001 8 0 0 29 29 29 29 29 29 28 28 28 28 28</parameters>
+        <string>이동속도를 절대 단계로 설정하고 실제 완료까지 대기</string>
+        <parameters />
       </EventCommand>
       <EventCommand>
         <code>10210</code>
         <indent>4</indent>
         <string />
-        <parameters>0 2781 0 0</parameters>
+        <parameters>0 4073 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12210</code>
+        <indent>4</indent>
+        <string />
+        <parameters>1 0 90 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11330</code>
+        <indent>5</indent>
+        <string />
+        <parameters>10001 8 0 0 29 29 29 29 29 28 28 28 28 28 32 149 93 33 159 105</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>5</indent>
+        <string />
+        <parameters>1 256 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>5</indent>
+        <string />
+        <parameters>0 4073 1 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12220</code>
+        <indent>6</indent>
+        <string />
+        <parameters>0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>6</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>5</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>5</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22210</code>
+        <indent>4</indent>
+        <string />
+        <parameters>1 0 90 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>4</indent>
+        <string />
+        <parameters>0 4073 0 0 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11330</code>
+        <indent>5</indent>
+        <string />
+        <parameters>10001 8 0 0 23</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>5</indent>
+        <string />
+        <parameters>0 4073 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10110</code>
+        <indent>5</indent>
+        <string>이동속도 변경을 적용하지 못했습니다. 다시 사용해 주세요.</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>5</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>4</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>11210</code>
+        <indent>5</indent>
+        <string />
+        <parameters>1061 10001 1 0 0 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>5</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>4</indent>
+        <string />
+        <parameters />
       </EventCommand>
       <EventCommand>
         <code>10</code>
@@ -7568,22 +7778,124 @@
         <parameters>1</parameters>
       </EventCommand>
       <EventCommand>
-        <code>11210</code>
+        <code>12410</code>
         <indent>3</indent>
-        <string />
-        <parameters>421 10001 1 0 0 0 0 0 0</parameters>
-      </EventCommand>
-      <EventCommand>
-        <code>11330</code>
-        <indent>3</indent>
-        <string />
-        <parameters>10001 8 0 0 29 29 29 29 29 29 29 29 29 28 28 28</parameters>
+        <string>이동속도를 절대 단계로 설정하고 실제 완료까지 대기</string>
+        <parameters />
       </EventCommand>
       <EventCommand>
         <code>10210</code>
         <indent>3</indent>
         <string />
-        <parameters>0 2781 0 1</parameters>
+        <parameters>0 4073 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12210</code>
+        <indent>3</indent>
+        <string />
+        <parameters>1 0 90 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11330</code>
+        <indent>4</indent>
+        <string />
+        <parameters>10001 8 0 0 29 29 29 29 29 28 28 28 33 149 93 33 159 105</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11410</code>
+        <indent>4</indent>
+        <string />
+        <parameters>1 256 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>4</indent>
+        <string />
+        <parameters>0 4073 1 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12220</code>
+        <indent>5</indent>
+        <string />
+        <parameters>0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>5</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>4</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>4</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22210</code>
+        <indent>3</indent>
+        <string />
+        <parameters>1 0 90 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12010</code>
+        <indent>3</indent>
+        <string />
+        <parameters>0 4073 0 0 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>11330</code>
+        <indent>4</indent>
+        <string />
+        <parameters>10001 8 0 0 23</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10210</code>
+        <indent>4</indent>
+        <string />
+        <parameters>0 4073 0 1</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10110</code>
+        <indent>4</indent>
+        <string>이동속도 변경을 적용하지 못했습니다. 다시 사용해 주세요.</string>
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>4</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22010</code>
+        <indent>3</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>11210</code>
+        <indent>4</indent>
+        <string />
+        <parameters>421 10001 1 0 0 0 0 0 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>10</code>
+        <indent>4</indent>
+        <string />
+        <parameters />
+      </EventCommand>
+      <EventCommand>
+        <code>22011</code>
+        <indent>3</indent>
+        <string />
+        <parameters />
       </EventCommand>
       <EventCommand>
         <code>10</code>
@@ -7709,7 +8021,7 @@
         <code>10210</code>
         <indent>0</indent>
         <string />
-        <parameters>0 63 63 2</parameters>
+        <parameters>0 63 0 1</parameters>
       </EventCommand>
     </event_commands>
   </CommonEvent>
@@ -10098,6 +10410,12 @@
         <indent>0</indent>
         <string />
         <parameters>0 0 0 1 2956 0</parameters>
+      </EventCommand>
+      <EventCommand>
+        <code>12330</code>
+        <indent>0</indent>
+        <string />
+        <parameters>0 1677 0</parameters>
       </EventCommand>
       <EventCommand>
         <code>12410</code>

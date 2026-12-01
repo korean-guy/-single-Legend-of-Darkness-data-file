@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0017">
-  <name>사기꾼</name>
+  <name>사기꾼[user]</name>
   <x>14</x>
   <y>16</y>
   <pages>
@@ -29,8 +29,8 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 주인공8</character_name>
-      <character_index>6</character_index>
+      <character_name>$어둠의전설NPC2(60x44)</character_name>
+      <character_index>4</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
@@ -94,7 +94,7 @@
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>'테라포밍!!'</string>
+          <string>'이레이즈!!'</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -474,6 +474,12 @@
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>11550</code>
+          <indent>2</indent>
+          <string>10효과선택</string>
+          <parameters>100 100 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10210</code>
           <indent>2</indent>
           <string />
@@ -508,6 +514,12 @@
           <indent>2</indent>
           <string>그래.. 아쉽구나..</string>
           <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 271 271 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -608,8 +620,8 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 주인공9</character_name>
-      <character_index>2</character_index>
+      <character_name>$어둠의전설NPC2(60x44)</character_name>
+      <character_index>5</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
@@ -801,6 +813,12 @@
           <indent>2</indent>
           <string>그럼 수고해줘!</string>
           <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>2</indent>
+          <string>10효과선택</string>
+          <parameters>100 100 50 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>

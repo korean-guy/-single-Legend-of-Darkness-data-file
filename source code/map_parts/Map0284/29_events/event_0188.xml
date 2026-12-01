@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0188">
   <name>EV0188</name>
-  <x>12</x>
-  <y>48</y>
+  <x>8</x>
+  <y>30</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -68,9 +68,15 @@
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
+          <code>11550</code>
+          <indent>1</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>- '도장'을 얻다. -</string>
+          <string>- \c[4]'도장'\c[0]을 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -181,9 +187,15 @@
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
+          <code>11550</code>
+          <indent>2</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>- '도장'을 얻다. -</string>
+          <string>- \c[4]'도장'\c[0]을 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>

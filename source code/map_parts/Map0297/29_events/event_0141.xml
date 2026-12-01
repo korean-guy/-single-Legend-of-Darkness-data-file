@@ -83,25 +83,25 @@
           <code>11110</code>
           <indent>1</indent>
           <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>1</indent>
           <string>67. 연무관</string>
-          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 56 0 1048577 0 0 0 0 0 0 0 2016 31 0 0 7 0 97</parameters>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 56 0 1048577 0 0 0 0 0 0 0 2016 31 0 0 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -148,32 +148,8 @@
         <EventCommand>
           <code>20140</code>
           <indent>2</indent>
-          <string>영월궁이 필요해요</string>
+          <string>화론 연무관 무기상</string>
           <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>이 곳에 팔고있는 영월궁이</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>필요하다라.. 아마 열화멸도</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>업그레이드 재료로 쓰고 싶은거겠지?</string>
-          <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
@@ -200,24 +176,6 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>영월궁은 20폐에 판매중이다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>사겠는가?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
           <code>10140</code>
           <indent>3</indent>
           <string />
@@ -226,115 +184,79 @@
         <EventCommand>
           <code>20140</code>
           <indent>3</indent>
-          <string>20폐를 주고 영월궁을 구매한다</string>
+          <string>물건 사기</string>
           <parameters>0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>4</indent>
+          <string>===================================================</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>4</indent>
+          <string>마을 코드</string>
+          <parameters />
         </EventCommand>
         <EventCommand>
           <code>10220</code>
           <indent>4</indent>
           <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
+          <parameters>0 20501 0 0 0 21</parameters>
         </EventCommand>
         <EventCommand>
-          <code>12010</code>
+          <code>12410</code>
+          <indent>4</indent>
+          <string>상점 코드</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
           <indent>4</indent>
           <string />
-          <parameters>1 242 0 20 1 1</parameters>
+          <parameters>0 20502 0 0 0 3</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
+          <code>12410</code>
+          <indent>4</indent>
+          <string>표시 할 보유 화폐 코드(2종씩 출력)</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>여기 영월궁이 있다모! 고맙다모!</string>
+          <code>22410</code>
+          <indent>4</indent>
+          <string>1 : 기본화폐, 수표</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>11550</code>
-          <indent>5</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>- \c[4]'영월궁'\c[0]을 얻다. -</string>
+          <code>22410</code>
+          <indent>4</indent>
+          <string>2 : 론, 폐</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10320</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 0 2596 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>5</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
+          <code>22410</code>
+          <indent>4</indent>
+          <string>3 : L포인트, [완성형]L포인트</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>22010</code>
+          <code>10220</code>
           <indent>4</indent>
           <string />
-          <parameters />
+          <parameters>0 20505 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>화론 화폐가 모자라다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>수 있다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
+          <code>12330</code>
           <indent>4</indent>
           <string />
+          <parameters>0 55 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>4</indent>
+          <string>===================================================</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -346,7 +268,7 @@
         <EventCommand>
           <code>20140</code>
           <indent>3</indent>
-          <string>구매하지 않는다</string>
+          <string>취소</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
@@ -508,1021 +430,79 @@
         <EventCommand>
           <code>20110</code>
           <indent>4</indent>
-          <string>환영합니다모.^^ 자자, 무엇을</string>
+          <string>환영합니다모.^^</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
+          <code>12410</code>
           <indent>4</indent>
-          <string>도와드릴까모?</string>
+          <string>===================================================</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10140</code>
+          <code>12410</code>
           <indent>4</indent>
-          <string>영월도 - 20폐/영월궁 - 20폐/영월충 - 20폐/다음 -&gt;</string>
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string>영월도 - 20폐</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
+          <string>마을 코드</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>달의힘을 받은 신비한 철광석을 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>화론의 비밀의 비법으로 재련한 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>검투사용 무기. </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>가격은 20폐 입니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>7</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>- \c[4]'영월도'\c[0]를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 0 2595 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
           <indent>4</indent>
-          <string>영월궁 - 20폐</string>
-          <parameters>1</parameters>
+          <string />
+          <parameters>0 20501 0 0 0 21</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
+          <code>12410</code>
+          <indent>4</indent>
+          <string>상점 코드</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>전문가들을 위해 특별히 만들</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>어진 궁수용 활, 달의 힘을 받은 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>신목으로 만들어졌다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>가격은 20폐!!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>7</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>- \c[4]'영월궁'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 0 2596 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
           <indent>4</indent>
-          <string>영월충 - 20폐</string>
-          <parameters>2</parameters>
+          <string />
+          <parameters>0 20502 0 0 0 3</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
+          <code>12410</code>
+          <indent>4</indent>
+          <string>표시 할 보유 화폐 코드(2종씩 출력)</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>정령을 다루는 소환사들을 </string>
+          <code>22410</code>
+          <indent>4</indent>
+          <string>1 : 기본화폐, 수표</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>위한 탁월한 선택! </string>
+          <code>22410</code>
+          <indent>4</indent>
+          <string>2 : 론, 폐</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>가격은 20폐!</string>
+          <code>22410</code>
+          <indent>4</indent>
+          <string>3 : L포인트, [완성형]L포인트</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>7</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>- \c[4]'영월충'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 0 2597 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string>다음 -&gt;</string>
-          <parameters>3</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string>비파 - 20폐, 영월권 - 20폐, 취소</string>
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>비파 - 20폐</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>성스러운 마법의 힘을 가지고</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>있는 바드용 비파,</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>음색 또한 일품!!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>가격은 20폐!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>6</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>6</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>8</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>- \c[4]'비파'\c[0]를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 0 2598 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>6</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>영월권 - 20폐</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>적들을 일격에 없애고 싶다!?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>그렇다면 바로 영월권!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>가격은 20폐!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>6</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>6</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>8</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>- \c[4]'영월권'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 0 254 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>6</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>취소</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
           <indent>4</indent>
           <string />
-          <parameters>4</parameters>
+          <parameters>0 20505 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
+          <code>12330</code>
           <indent>4</indent>
           <string />
+          <parameters>0 55 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>4</indent>
+          <string>===================================================</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -1799,19 +779,25 @@
           <code>10320</code>
           <indent>4</indent>
           <string />
-          <parameters>1 0 2664 0 1</parameters>
+          <parameters>0 0 2665 0 1</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10320</code>
+          <code>11550</code>
           <indent>4</indent>
-          <string />
-          <parameters>0 0 2665 0 1</parameters>
+          <string>10효과선택</string>
+          <parameters>100 100 50 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
           <indent>4</indent>
           <string />
           <parameters>0 3122 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>4</indent>
+          <string />
+          <parameters>1 0 2664 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -1931,13 +917,13 @@
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -1955,13 +941,13 @@
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>5</parameters>
+          <parameters>19999</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
         <EventCommand>
           <code>11330</code>
@@ -2062,25 +1048,25 @@
           <code>11110</code>
           <indent>1</indent>
           <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>1</indent>
           <string>67. 연무관</string>
-          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 56 0 1048577 0 0 0 0 0 0 0 2016 31 0 0 7 0 97</parameters>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 56 0 1048577 0 0 0 0 0 0 0 2016 31 0 0 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -2176,13 +1162,13 @@
           <code>11130</code>
           <indent>3</indent>
           <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>3</indent>
           <string>115. 화린_출력</string>
-          <parameters>7 0 250 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
+          <parameters>20001 0 250 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
@@ -2200,13 +1186,13 @@
           <code>11130</code>
           <indent>3</indent>
           <string />
-          <parameters>7 0 0</parameters>
+          <parameters>20001 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>3</indent>
           <string>67. 연무관</string>
-          <parameters>6 0 250 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
+          <parameters>20000 0 250 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
@@ -2299,6 +1285,12 @@
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>11550</code>
+          <indent>3</indent>
+          <string>10효과선택</string>
+          <parameters>100 100 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10210</code>
           <indent>3</indent>
           <string />
@@ -2313,32 +1305,8 @@
         <EventCommand>
           <code>20140</code>
           <indent>2</indent>
-          <string>영월궁이 필요해요</string>
+          <string>화론 연무관 무기상</string>
           <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>이 곳에 팔고있는 영월궁이</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>필요하다라.. 아마 열화멸도</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>업그레이드 재료로 쓰고 싶은거겠지?</string>
-          <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
@@ -2365,189 +1333,75 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
+          <code>12410</code>
           <indent>3</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
+          <string>===================================================</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
+          <code>12410</code>
           <indent>3</indent>
-          <string>영월궁은 20폐에 판매중이다모.</string>
+          <string>마을 코드</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>사겠는가?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>3</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>3</indent>
-          <string>20폐를 주고 영월궁을 구매한다</string>
-          <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
-          <indent>4</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>4</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>여기 영월궁이 있다모! 고맙다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>5</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>- \c[4]'영월궁'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 0 2596 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>5</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>화론 화폐가 모자라다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>수 있다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>3</indent>
-          <string>구매하지 않는다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>4</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>4</indent>
-          <string>필요할때 언제든지 오라모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
           <indent>3</indent>
           <string />
-          <parameters>4</parameters>
+          <parameters>0 20501 0 0 0 21</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
+          <code>12410</code>
+          <indent>3</indent>
+          <string>상점 코드</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20141</code>
+          <code>10220</code>
           <indent>3</indent>
           <string />
+          <parameters>0 20502 0 0 0 3</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>3</indent>
+          <string>표시 할 보유 화폐 코드(2종씩 출력)</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22410</code>
+          <indent>3</indent>
+          <string>1 : 기본화폐, 수표</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22410</code>
+          <indent>3</indent>
+          <string>2 : 론, 폐</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22410</code>
+          <indent>3</indent>
+          <string>3 : L포인트, [완성형]L포인트</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 20505 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 55 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>3</indent>
+          <string>===================================================</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -2599,813 +1453,303 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
           <code>12010</code>
-          <indent>1</indent>
+          <indent>2</indent>
           <string />
           <parameters>4 2416 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>2</indent>
+          <indent>3</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>2</indent>
+          <indent>3</indent>
           <string>안녕하세요. 무엇을 도와드릴까요모?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10140</code>
-          <indent>2</indent>
+          <indent>3</indent>
           <string>실수/연무관 문의/취소</string>
           <parameters>3</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>2</indent>
+          <indent>3</indent>
           <string>실수</string>
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>흠? 화대인의 실수라고요? </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>흠.. 나는 들은바 없다모.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>게다가 그분이 실수같은 걸 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>할리가 없다모. 뭔가 잘못알고 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>있는게 아니냐모?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>\c[4]- 음.. 짐작가는것도 없나요? -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>..뭘 원하는건지 모르겠다모.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>.......</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>하지만 오래전에 화대인이 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>땅의고장에서 오랫동안 머물</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>렀던 적이 있다고 들었다모.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>그때의 일이라면 나는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>당연히 모른다모..</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>\c[4]'촌장님'\c[0]이라면 뭔가 알고 계실</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>지도 모른다모. \c[4]'땅의고장'\c[0]의 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>일에 대해서 여쭤보라모.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10210</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string />
           <parameters>0 1109 1109 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>2</indent>
+          <indent>3</indent>
           <string>연무관 문의</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10140</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>화론 연무관 무기상/대화하기 - 연무관주인/취소</string>
           <parameters>3</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
-          <indent>3</indent>
+          <indent>4</indent>
           <string>화론 연무관 무기상</string>
           <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>저는 화론 연무관의 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>주인입니다모.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>물건을 사주는 사람은 누구든 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
-          <string>환영합니다모.^^ 자자, 무엇을</string>
+          <indent>5</indent>
+          <string>환영합니다모.^^</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
-          <indent>4</indent>
-          <string>도와드릴까모?</string>
+          <code>12410</code>
+          <indent>5</indent>
+          <string>===================================================</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10140</code>
-          <indent>4</indent>
-          <string>영월도 - 20폐/영월궁 - 20폐/영월충 - 20폐/다음 -&gt;</string>
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string>영월도 - 20폐</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
+          <code>12410</code>
           <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
+          <string>마을 코드</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>달의힘을 받은 신비한 철광석을 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>화론의 비밀의 비법으로 재련한 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>검투사용 무기. </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>가격은 20폐 입니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>7</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>- \c[4]'영월도'\c[0]를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 0 2595 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
           <indent>5</indent>
           <string />
+          <parameters>0 20501 0 0 0 21</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>5</indent>
+          <string>상점 코드</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string>영월궁 - 20폐</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>전문가들을 위해 특별히 만들</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>어진 궁수용 활, 달의 힘을 받은 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>신목으로 만들어졌다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>가격은 20폐!!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>7</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>- \c[4]'영월궁'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 0 2596 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
           <indent>5</indent>
           <string />
+          <parameters>0 20502 0 0 0 3</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>5</indent>
+          <string>표시 할 보유 화폐 코드(2종씩 출력)</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10</code>
+          <code>22410</code>
           <indent>5</indent>
-          <string />
+          <string>1 : 기본화폐, 수표</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string>영월충 - 20폐</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
+          <code>22410</code>
           <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
+          <string>2 : 론, 폐</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
+          <code>22410</code>
           <indent>5</indent>
-          <string>정령을 다루는 소환사들을 </string>
+          <string>3 : L포인트, [완성형]L포인트</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>위한 탁월한 선택! </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>가격은 20폐!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>7</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>- \c[4]'영월충'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 0 2597 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
           <indent>5</indent>
           <string />
+          <parameters>0 20505 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>5</indent>
+          <string />
+          <parameters>0 55 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>5</indent>
+          <string>===================================================</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -3417,629 +1761,209 @@
         <EventCommand>
           <code>20140</code>
           <indent>4</indent>
-          <string>다음 -&gt;</string>
-          <parameters>3</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string>비파 - 20폐, 영월권 - 20폐, 취소</string>
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>비파 - 20폐</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>성스러운 마법의 힘을 가지고</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>있는 바드용 비파,</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>음색 또한 일품!!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>가격은 20폐!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>6</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>6</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>8</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>- \c[4]'비파'\c[0]를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 0 2598 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>6</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>영월권 - 20폐</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>적들을 일격에 없애고 싶다!?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>그렇다면 바로 영월권!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>가격은 20폐!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>6</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>6</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>8</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>- \c[4]'영월권'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 0 254 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>6</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>취소</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>3</indent>
           <string>대화하기 - 연무관주인</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>오.. 촌장님의 인정을 받다니모.. </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>실력이 보통이 아닌 가보군모??</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>하지만 그걸로 여기 있는 무기</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>들을 쓸수 있다고 자신하는건 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>아니겠지?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>이 무기들을 쓰기 위해서는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>\c[4]'화룡의인장'\c[0]이라는 기술</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>이 필요하지모..</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>화론의 모든 아이템에는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>화룡신님의 힘이 깃들어 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>있단말이지모.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>그걸 어디서 배우냐고모? 뭐.. </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>촌장어르신의 인정도 받았겠다.. </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>저기 \c[4]왼쪽에 보이는 문\c[0]으로 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>들어가봐. 그 안에 우리 형이 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>기다리고 있을거야모.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>우리형은 화룡으로부터 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>인정받은 무술인이라고.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>\c[9][무기점주인]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>\c[4]화룡의 인장\c[0]을 배우고 나면 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>이제 이 무기들도 자네를</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>4</indent>
+          <indent>5</indent>
           <string>따를거야모.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20140</code>
+          <indent>4</indent>
+          <string>취소</string>
+          <parameters>2</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>5</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20141</code>
+          <indent>4</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
           <indent>4</indent>
           <string />
           <parameters />
@@ -4065,49 +1989,37 @@
         <EventCommand>
           <code>10</code>
           <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>2</indent>
-          <string>취소</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22010</code>
-          <indent>1</indent>
+          <indent>2</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
-          <indent>2</indent>
+          <indent>3</indent>
           <string>[무기점주인]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>2</indent>
+          <indent>3</indent>
           <string>촌장님은 건강해지셨나모?</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>2</indent>
+          <string />
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -4132,13 +2044,13 @@
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -4156,13 +2068,13 @@
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>5</parameters>
+          <parameters>19999</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
         <EventCommand>
           <code>11330</code>
@@ -4263,25 +2175,25 @@
           <code>11110</code>
           <indent>1</indent>
           <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>1</indent>
           <string>67. 연무관</string>
-          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 56 0 1048577 0 0 0 0 0 0 0 2016 31 0 0 7 0 97</parameters>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 56 0 1048577 0 0 0 0 0 0 0 2016 31 0 0 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -4328,32 +2240,8 @@
         <EventCommand>
           <code>20140</code>
           <indent>2</indent>
-          <string>영월궁이 필요해요</string>
+          <string>화론 연무관 무기상</string>
           <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>이 곳에 팔고있는 영월궁이</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>필요하다라.. 아마 열화멸도</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>업그레이드 재료로 쓰고 싶은거겠지?</string>
-          <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
@@ -4380,189 +2268,75 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
+          <code>12410</code>
           <indent>3</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
+          <string>===================================================</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
+          <code>12410</code>
           <indent>3</indent>
-          <string>영월궁은 20폐에 판매중이다모.</string>
+          <string>마을 코드</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>사겠는가?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>3</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>3</indent>
-          <string>20폐를 주고 영월궁을 구매한다</string>
-          <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
-          <indent>4</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>4</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>여기 영월궁이 있다모! 고맙다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>5</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>- \c[4]'영월궁'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 0 2596 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>5</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>화론 화폐가 모자라다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>수 있다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>3</indent>
-          <string>구매하지 않는다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>4</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>4</indent>
-          <string>필요할때 언제든지 오라모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
           <indent>3</indent>
           <string />
-          <parameters>4</parameters>
+          <parameters>0 20501 0 0 0 21</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
+          <code>12410</code>
+          <indent>3</indent>
+          <string>상점 코드</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20141</code>
+          <code>10220</code>
           <indent>3</indent>
           <string />
+          <parameters>0 20502 0 0 0 3</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>3</indent>
+          <string>표시 할 보유 화폐 코드(2종씩 출력)</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22410</code>
+          <indent>3</indent>
+          <string>1 : 기본화폐, 수표</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22410</code>
+          <indent>3</indent>
+          <string>2 : 론, 폐</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22410</code>
+          <indent>3</indent>
+          <string>3 : L포인트, [완성형]L포인트</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 20505 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 55 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>3</indent>
+          <string>===================================================</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -4686,1011 +2460,75 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10140</code>
+          <code>12410</code>
           <indent>4</indent>
-          <string>영월도 - 20폐/영월궁 - 20폐/영월충 - 20폐/다음 -&gt;</string>
-          <parameters>5</parameters>
+          <string>===================================================</string>
+          <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20140</code>
+          <code>12410</code>
           <indent>4</indent>
-          <string>영월도 - 20폐</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
+          <string>마을 코드</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>달의힘을 받은 신비한 철광석을 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>화론의 비밀의 비법으로 재련한 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>검투사용 무기. </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>가격은 20폐 입니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>7</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>- \c[4]'영월도'\c[0]를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 0 2595 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
           <indent>4</indent>
-          <string>영월궁 - 20폐</string>
-          <parameters>1</parameters>
+          <string />
+          <parameters>0 20501 0 0 0 21</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
+          <code>12410</code>
+          <indent>4</indent>
+          <string>상점 코드</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>전문가들을 위해 특별히 만들</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>어진 궁수용 활, 달의 힘을 받은 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>신목으로 만들어졌다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>가격은 20폐!!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>7</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>- \c[4]'영월궁'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 0 2596 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
           <indent>4</indent>
-          <string>영월충 - 20폐</string>
-          <parameters>2</parameters>
+          <string />
+          <parameters>0 20502 0 0 0 3</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
+          <code>12410</code>
+          <indent>4</indent>
+          <string>표시 할 보유 화폐 코드(2종씩 출력)</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>정령을 다루는 소환사들을 </string>
+          <code>22410</code>
+          <indent>4</indent>
+          <string>1 : 기본화폐, 수표</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>위한 탁월한 선택! </string>
+          <code>22410</code>
+          <indent>4</indent>
+          <string>2 : 론, 폐</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>가격은 20폐!</string>
+          <code>22410</code>
+          <indent>4</indent>
+          <string>3 : L포인트, [완성형]L포인트</string>
           <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>6</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>7</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>- \c[4]'영월충'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 0 2597 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>7</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>7</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>4</indent>
-          <string>다음 -&gt;</string>
-          <parameters>3</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>5</indent>
-          <string>비파 - 20폐, 영월권 - 20폐, 취소</string>
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>비파 - 20폐</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>성스러운 마법의 힘을 가지고</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>있는 바드용 비파,</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>음색 또한 일품!!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>가격은 20폐!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>6</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>6</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>8</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>- \c[4]'비파'\c[0]를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 0 2598 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>6</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>영월권 - 20폐</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>적들을 일격에 없애고 싶다!?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>그렇다면 바로 영월권!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>가격은 20폐!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>6</indent>
-          <string>구입한다/그만둔다</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>6</indent>
-          <string>구입한다</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10220</code>
-          <indent>7</indent>
-          <string />
-          <parameters>0 242 242 0 4 2373 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>7</indent>
-          <string />
-          <parameters>1 242 0 20 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>감사합니다모!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>8</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>- \c[4]'영월권'\c[0]을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>8</indent>
-          <string />
-          <parameters>0 0 254 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>8</indent>
-          <string />
-          <parameters>1 0 2373 0 20</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론 화폐가 모자랍니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>\c[9][무기점주인]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론 화폐는 메데니아 뱅크 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>화론폐 환전소에서 환전할 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>수 있습니다모.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>8</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>6</indent>
-          <string>그만둔다</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>7</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string>취소</string>
-          <parameters>2</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>5</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
           <indent>4</indent>
           <string />
-          <parameters>4</parameters>
+          <parameters>0 20505 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
+          <code>12330</code>
           <indent>4</indent>
           <string />
+          <parameters>0 55 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>4</indent>
+          <string>===================================================</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -6093,13 +2931,13 @@
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -6117,13 +2955,13 @@
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>5</parameters>
+          <parameters>19999</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
         <EventCommand>
           <code>11330</code>

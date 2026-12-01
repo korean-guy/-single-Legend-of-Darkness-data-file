@@ -82,7 +82,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[블러드조나단백작]</string>
+          <string>\c[2][블러드조나단백작]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -94,13 +94,13 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[블러드조나단백작]</string>
+          <string>\c[2][블러드조나단백작]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>날 방해하려는 댓가는 톡톡히 치뤄야할거다.</string>
+          <string>날 방해하려는 댓가는 톡톡히 치뤄야할 거다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -124,7 +124,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[블러드조나단백작]</string>
+          <string>\c[2][블러드조나단백작]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -144,6 +144,12 @@
           <indent>2</indent>
           <string />
           <parameters>0 2567 2567 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 2799 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10490</code>
@@ -182,6 +188,24 @@
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>- \c[4]'조나단백작의문장'\c[0]을 얻다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 0 2332 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10310</code>
           <indent>3</indent>
           <string />
@@ -210,6 +234,24 @@
           <indent>3</indent>
           <string>- 금전 '8만전'을 얻다. -</string>
           <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>- \c[4]'조나단백작의문장'\c[0]을 얻다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 0 2332 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10310</code>
@@ -278,10 +320,16 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>12420</code>
+          <code>10210</code>
           <indent>2</indent>
           <string />
-          <parameters />
+          <parameters>0 2799 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 1643 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -322,7 +370,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[블러드조나단백작]</string>
+          <string>\c[2][블러드조나단백작]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -344,6 +392,12 @@
           <parameters>0 2567 2567 0</parameters>
         </EventCommand>
         <EventCommand>
+          <code>10210</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 2799 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10490</code>
           <indent>2</indent>
           <string />
@@ -358,14 +412,20 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>- '라르' 10개를 얻다. -</string>
+          <string>- \c[4]'자아의조각'\c[0] 2개를 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10320</code>
+          <code>20110</code>
           <indent>2</indent>
-          <string />
-          <parameters>0 0 2982 0 10</parameters>
+          <string>- \c[4]'에테르'\c[0] 2개를 얻다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>- 금전 '16만전'을 얻다. -</string>
+          <parameters />
         </EventCommand>
         <EventCommand>
           <code>11550</code>
@@ -376,7 +436,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>- 금전 '16만전'을 얻다. -</string>
+          <string>- \c[4]'조나단백작의문장'\c[0]을 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -386,16 +446,16 @@
           <parameters>0 0 160000</parameters>
         </EventCommand>
         <EventCommand>
-          <code>11550</code>
+          <code>10320</code>
           <indent>2</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
+          <string />
+          <parameters>0 0 3159 0 2</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
+          <code>10320</code>
           <indent>2</indent>
-          <string>- \c[4]'에테르'\c[0] 2개를 얻다. -</string>
-          <parameters />
+          <string />
+          <parameters>0 0 2332 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10320</code>
@@ -494,10 +554,16 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>12420</code>
+          <code>10210</code>
           <indent>2</indent>
           <string />
-          <parameters />
+          <parameters>0 2799 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 1643 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>

@@ -50,6 +50,12 @@
       </move_route>
       <event_commands>
         <EventCommand>
+          <code>11550</code>
+          <indent>0</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>0</indent>
           <string>- '정제된포테의정수', '정제된피에트정수'를 잃고</string>
@@ -64,7 +70,7 @@
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>'뮤레칸의정수'를 얻다. -</string>
+          <string>\c[4]'뮤레칸의정수'\c[0]를 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -84,6 +90,12 @@
           <indent>0</indent>
           <string />
           <parameters>0 0 2076 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>0</indent>
+          <string>10효과선택</string>
+          <parameters>100 100 50 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
