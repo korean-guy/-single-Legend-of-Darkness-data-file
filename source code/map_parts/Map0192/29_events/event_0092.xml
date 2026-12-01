@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0092">
-  <name>EV0092</name>
-  <x>8</x>
-  <y>233</y>
+  <name>던전</name>
+  <x>111</x>
+  <y>68</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -29,15 +29,15 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 풀이미지</character_name>
-      <character_index>2</character_index>
+      <character_name />
+      <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>0</trigger>
-      <layer>1</layer>
+      <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
       <animation_type>0</animation_type>
       <move_speed>3</move_speed>
@@ -48,26 +48,7 @@
           <skippable>F</skippable>
         </MoveRoute>
       </move_route>
-      <event_commands>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>- '바닐라풀'을 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>0</indent>
-          <string />
-          <parameters>0 0 2059 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12320</code>
-          <indent>0</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-      </event_commands>
+      <event_commands />
     </EventPage>
   </pages>
 </Event>

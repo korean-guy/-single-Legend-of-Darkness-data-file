@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0148">
-  <name>스누프</name>
+  <name>스누프[npc]</name>
   <x>57</x>
   <y>141</y>
   <pages>
@@ -105,25 +105,25 @@
           <code>11110</code>
           <indent>0</indent>
           <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>0</indent>
           <string>148. 조커_출력</string>
-          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 80 0 0 0 0 0 0 0 0 7 0 97</parameters>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 80 0 0 0 0 0 0 0 0 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -144,9 +144,15 @@
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>- 킨로이에게서 당신이 아캐른의 후손이란 </string>
+          <string>\c[4]- 킨로이에게서 당신이 아캐른의 후손이란 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -168,6 +174,12 @@
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>148. 조커_출력</string>
+          <parameters>20000 0 250 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 80 0 0 0 0 0 0 0 0 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>0</indent>
           <string>\c[9][스누피]\c[0]</string>
@@ -180,9 +192,15 @@
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>- 스누프는 아캐른이란 이름을 </string>
+          <string>\c[4]- 스누프는 아캐른이란 이름을 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -196,6 +214,12 @@
           <indent>0</indent>
           <string>듣자 얼굴이 일그러졌다. -</string>
           <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>148. 조커_출력</string>
+          <parameters>20000 0 250 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 80 0 0 0 0 0 0 0 0 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
@@ -240,10 +264,58 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
+          <code>12010</code>
           <indent>0</indent>
-          <string>- 다시 킨로이에게 돌아가자. -</string>
+          <string />
+          <parameters>0 2197 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[4]- 다시 킨루이에게 돌아가자. -</string>
           <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>\c[4]- 다시 킨루이에게 돌아가자. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>0</indent>
+          <string>10효과선택</string>
+          <parameters>100 100 50 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
@@ -261,13 +333,13 @@
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -285,13 +357,13 @@
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>5</parameters>
+          <parameters>19999</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -350,25 +422,25 @@
           <code>11110</code>
           <indent>0</indent>
           <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>0</indent>
           <string>148. 조커_출력</string>
-          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 80 0 0 0 0 0 0 0 0 7 0 97</parameters>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 80 0 0 0 0 0 0 0 0 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -395,9 +467,15 @@
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>- 다시 킨로이에게 돌아가자. -</string>
+          <string>\c[4]- 다시 킨루이에게 돌아가자. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -410,13 +488,13 @@
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -434,13 +512,13 @@
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>5</parameters>
+          <parameters>19999</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -499,25 +577,25 @@
           <code>11110</code>
           <indent>0</indent>
           <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>0</indent>
           <string>148. 조커_출력</string>
-          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 80 0 0 0 0 0 0 0 0 7 0 97</parameters>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 80 0 0 0 0 0 0 0 0 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -530,12 +608,6 @@
           <indent>0</indent>
           <string />
           <parameters>4 979 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>1</indent>
-          <string />
-          <parameters>1 0 979 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
@@ -568,6 +640,12 @@
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>1</indent>
           <string>\c[4][ 나 ]\c[0]</string>
@@ -578,6 +656,12 @@
           <indent>1</indent>
           <string>지하수로에서 찾았습니다.</string>
           <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>148. 조커_출력</string>
+          <parameters>20000 0 250 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 80 0 0 0 0 0 0 0 0 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
@@ -1156,10 +1240,22 @@
           <parameters>0 0 981 0 1</parameters>
         </EventCommand>
         <EventCommand>
+          <code>11550</code>
+          <indent>1</indent>
+          <string>10효과선택</string>
+          <parameters>100 100 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10210</code>
           <indent>1</indent>
           <string />
           <parameters>0 1991 1991 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 0 979 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -1195,13 +1291,13 @@
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -1219,13 +1315,13 @@
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>5</parameters>
+          <parameters>19999</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -1284,25 +1380,25 @@
           <code>11110</code>
           <indent>0</indent>
           <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>0</indent>
           <string>148. 조커_출력</string>
-          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 80 0 0 0 0 0 0 0 0 7 0 97</parameters>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 80 0 0 0 0 0 0 0 0 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -1362,13 +1458,13 @@
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -1386,13 +1482,13 @@
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>5</parameters>
+          <parameters>19999</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>

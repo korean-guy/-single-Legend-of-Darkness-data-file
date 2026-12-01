@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0112">
-  <name>EV0112</name>
+  <name>EV0112[mob]</name>
   <x>54</x>
   <y>39</y>
   <pages>
@@ -29,7 +29,7 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 블랙굴2(오피온)</character_name>
+      <character_name>$어둠의전설 적룡굴 블랙오피온(52x35)</character_name>
       <character_index>2</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
@@ -74,28 +74,94 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
+          <code>12010</code>
           <indent>2</indent>
-          <string>- '경험치북(초극대신형) 8개'를 얻다. -</string>
+          <string />
+          <parameters>0 3173 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>3</indent>
+          <string>- \c[4]'경험치북(초극대신형)'\c[0] 16개를 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
-          <indent>2</indent>
-          <string>- '경험치북(초극신형) 8개'를 얻다. -</string>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>- \c[4]'경험치북(초극신형)'\c[0] 16개를 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10320</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 0 2546 0 16</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 0 2545 0 16</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
           <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>3</indent>
+          <string>- \c[4]'경험치북(초극대신형)'\c[0] 8개를 얻다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>- \c[4]'경험치북(초극신형)'\c[0] 8개를 얻다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>3</indent>
           <string />
           <parameters>0 0 2546 0 8</parameters>
         </EventCommand>
         <EventCommand>
           <code>10320</code>
-          <indent>2</indent>
+          <indent>3</indent>
           <string />
           <parameters>0 0 2545 0 8</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
         </EventCommand>
         <EventCommand>
           <code>10210</code>

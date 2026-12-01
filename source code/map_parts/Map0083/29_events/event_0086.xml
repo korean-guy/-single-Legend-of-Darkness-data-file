@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0086">
-  <name>로오</name>
+  <name>로오[npc]</name>
   <x>181</x>
   <y>11</y>
   <pages>
@@ -50,9 +50,45 @@
       </move_route>
       <event_commands>
         <EventCommand>
+          <code>11030</code>
+          <indent>0</indent>
+          <string />
+          <parameters>40 40 40 40 10 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>가-대화창</string>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>6. 로오</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[로오]</string>
+          <string>\c[9][로오]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -70,19 +106,19 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[로오]</string>
+          <string>\c[9][로오]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>이제부터 진정한 [마법사]로서 지혜를</string>
+          <string>이제부터 진정한 \c[4][마법사]\c[0]로서 지혜를</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>키우셔야 합니다. 지혜를 키울 수록</string>
+          <string>키우셔야 합니다. 지혜를 키울수록</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -94,7 +130,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[로오]</string>
+          <string>\c[9][로오]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -118,7 +154,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[로오]</string>
+          <string>\c[9][로오]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -130,7 +166,7 @@
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>입히지 않도록 합시시오. 고의가 아니</string>
+          <string>입히지 않도록 하십시오. 고의가 아니</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -142,7 +178,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[로오]</string>
+          <string>\c[9][로오]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -160,25 +196,25 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[로오]</string>
+          <string>\c[9][로오]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>그만큼 마법사는 어둠에 가까운 직업</string>
+          <string>그만큼 마법사는 어둠에 가까운 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>이니까요.</string>
+          <string>직업이니까요.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[로오]</string>
+          <string>\c[9][로오]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -202,19 +238,19 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[로오]</string>
+          <string>\c[9][로오]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>단순한 공격에도 깊은 상처를 입을 수</string>
+          <string>단순한 공격에도 깊은 상처를 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>있으니까요.</string>
+          <string>입을 수 있으니까요.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -248,22 +284,16 @@
           <parameters>0 0 1 5 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10610</code>
+          <code>1008</code>
           <indent>2</indent>
-          <string>마법사(남)</string>
-          <parameters>1</parameters>
+          <string />
+          <parameters>1 1 7 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10620</code>
           <indent>2</indent>
           <string>마법사</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>1008</code>
-          <indent>2</indent>
-          <string />
-          <parameters>1 1 7 0 0 0 1</parameters>
+          <parameters>1 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10630</code>
@@ -292,7 +322,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[로오]</string>
+          <string>\c[9][로오]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -316,7 +346,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[로오]</string>
+          <string>\c[9][로오]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -374,22 +404,16 @@
           <parameters>0 0 1 5 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10610</code>
+          <code>1008</code>
           <indent>2</indent>
-          <string>마법사(여)</string>
-          <parameters>1</parameters>
+          <string />
+          <parameters>1 1 8 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10620</code>
           <indent>2</indent>
           <string>마법사</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>1008</code>
-          <indent>2</indent>
-          <string />
-          <parameters>1 1 8 0 0 0 1</parameters>
+          <parameters>1 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10630</code>
@@ -418,7 +442,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[로오]</string>
+          <string>\c[9][로오]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -442,7 +466,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[로오]</string>
+          <string>\c[9][로오]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -502,25 +526,19 @@
         <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>[로오]</string>
+          <string>\c[9][로오]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>다시 이 신관의 첫 방으로 안내해드리</string>
+          <string>다시 이 신관의 첫 방으로 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>겠습니다. 저만의 마법으로 당신을 보</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>1</indent>
-          <string>내 드리겠습니다.</string>
+          <string>안내해 드리겠습니다. </string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -542,10 +560,46 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10130</code>
+          <code>10120</code>
           <indent>0</indent>
           <string />
-          <parameters>0 0 0</parameters>
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>0</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>19999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>

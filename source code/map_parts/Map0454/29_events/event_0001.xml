@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0001">
-  <name>엘피</name>
-  <x>98</x>
-  <y>61</y>
+  <name>EV0001</name>
+  <x>86</x>
+  <y>7</y>
   <pages>
     <EventPage id="0001">
       <condition>
         <EventPageCondition>
           <flags>
             <EventPageCondition_Flags>
-              <switch_a>F</switch_a>
+              <switch_a>T</switch_a>
               <switch_b>F</switch_b>
               <variable>F</variable>
               <item>F</item>
@@ -18,7 +18,7 @@
               <timer2>F</timer2>
             </EventPageCondition_Flags>
           </flags>
-          <switch_a_id>1</switch_a_id>
+          <switch_a_id>2841</switch_a_id>
           <switch_b_id>1</switch_b_id>
           <variable_id>1</variable_id>
           <variable_value>0</variable_value>
@@ -29,7 +29,7 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>kampfgruppe22</character_name>
+      <character_name>퀘스트 아이콘 세 가지</character_name>
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
@@ -37,10 +37,10 @@
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>0</trigger>
-      <layer>1</layer>
+      <layer>2</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>3</animation_type>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -48,470 +48,7 @@
           <skippable>F</skippable>
         </MoveRoute>
       </move_route>
-      <event_commands>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>어서오세요.. 당신읜 외부인이군요.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10140</code>
-          <indent>0</indent>
-          <string>마녀 \c[4]엘카\c[0]에 대해../취소</string>
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>0</indent>
-          <string>마녀 \c[4]엘카\c[0]에 대해..</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>1</indent>
-          <string />
-          <parameters>4 27 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>2</indent>
-          <string />
-          <parameters>5 1 2 40 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>소개가 늦었습니다. 전 이 마을의 촌장</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>"엘피" 라고 합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>엘카.. 그녀는 마녀가 아닙니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>우리 마을의 수호신입니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>이 장소 역시 그녀를 숭배하기 위한 장소죠.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>이 마을의 창시자는 엘카님이시니까요.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>엘카마을은 현재 뮤레칸의 힘의 영향때문에 너무나</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>강력해진 설원지대와 얼음동굴의 몬스터로부터 상당</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>한 위험에 노출되어 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>과거 엘카님은 그 몬스터들로 부터 우리 마을을 수호</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>해주셨고, 항상 지켜주셨습니다..</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>오래전 \c[4]루딘\c[0]이라 불리는 동쪽대륙에서</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>건너온 위대한 영웅이 우리 마을에 오신적이 있었</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>엘카님과 루딘은 서로 힘을 합쳐 엘카마을을 위협</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>하던 뮤레칸의 심복 \c[4]이메스블루소울\c[0]을 함께</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>봉인하여 우리 마을의 큰 위기를 구해냈습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>그리곤 루딘은 우리 마을에서 자취를 감추셨고, 이후</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>엘카님 역시 자취를 감추셨습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>엘카님이 사라지자 마을엔 더욱더 큰 위험에 빠졌고,</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>이 모든 원흉이 엘카님 때문이라며 마을 사람들의 원</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>한을 사게되어 현재 마녀엘카라 불리고 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>마을 사람들은 엘카님을 원망하고 미워하지만 전</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>그렇지 않습니다.. 분명 무언가 말 하지 못할 사정이</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>있기 때문이라 전 생각됩니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>엘카님에 대해 자세히 아시는분이 계십니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>엘카님이 마을을 지키기 위해 만든 엘카 얼음동굴</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>입구를 지키는 \c[4]샤넌\c[0]이라는 정령 입니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>그분을 설득한다면 분명히 엘카님을 다시 볼 수 있을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>거라 전 굳게 믿었는데 그 분은 제게 위험하다며 절대</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>얼음동굴로 들어가지 못하게 막고 있습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>그 분께 한번 다녀와 보십쇼 모험가님.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>3</indent>
-          <string />
-          <parameters>0 1961 1961 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>당신같은 약자에게 굳이 엘카님에 대해</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>알려드리고 싶지 않군요.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>어빌리티를 더욱 수행하시길 바랍니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>- 어빌리티(AB) 제한 : 40 - </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>2</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>당신같은 약자에게 굳이 엘카님에 대해</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>알려드리고 싶지 않군요.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>2</indent>
-          <string>어빌리티를 더욱 수행하시길 바랍니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>2</indent>
-          <string>- 어빌리티(AB) 제한 : 40 - </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>0</indent>
-          <string>취소</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>0</indent>
-          <string />
-          <parameters>4</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
-          <indent>0</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-      </event_commands>
+      <event_commands />
     </EventPage>
     <EventPage id="0002">
       <condition>
@@ -527,7 +64,7 @@
               <timer2>F</timer2>
             </EventPageCondition_Flags>
           </flags>
-          <switch_a_id>1961</switch_a_id>
+          <switch_a_id>2099</switch_a_id>
           <switch_b_id>1</switch_b_id>
           <variable_id>1</variable_id>
           <variable_value>0</variable_value>
@@ -538,18 +75,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>kampfgruppe22</character_name>
-      <character_index>0</character_index>
+      <character_name>퀘스트 아이콘 세 가지</character_name>
+      <character_index>1</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>0</trigger>
-      <layer>1</layer>
+      <layer>2</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>3</animation_type>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -557,20 +94,7 @@
           <skippable>F</skippable>
         </MoveRoute>
       </move_route>
-      <event_commands>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>샤넌님을 만나보세요..</string>
-          <parameters />
-        </EventCommand>
-      </event_commands>
+      <event_commands />
     </EventPage>
     <EventPage id="0003">
       <condition>
@@ -586,7 +110,7 @@
               <timer2>F</timer2>
             </EventPageCondition_Flags>
           </flags>
-          <switch_a_id>1962</switch_a_id>
+          <switch_a_id>3083</switch_a_id>
           <switch_b_id>1</switch_b_id>
           <variable_id>1</variable_id>
           <variable_value>0</variable_value>
@@ -597,18 +121,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>kampfgruppe22</character_name>
-      <character_index>0</character_index>
+      <character_name>퀘스트 아이콘 세 가지</character_name>
+      <character_index>2</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>0</trigger>
-      <layer>1</layer>
+      <layer>2</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>3</animation_type>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -616,80 +140,7 @@
           <skippable>F</skippable>
         </MoveRoute>
       </move_route>
-      <event_commands>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>샤넌님을 만나보고 오셨나보군요.. 역시나 딩신께</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>도 좋은 이야기를 해주시진 않은듯 하군요. 걱정입</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>마을 사람들 모두 엘카님께 등을 돌아버렸으니</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>그 모습에 샤넌도 환멸을 느낀 것 같습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>한번 더 샤넌님을 설득해 보시겠습니까?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>당신이라면 왠지 우리를 구하시고, 엘카님을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>되돌릴 수 있을거라는 좋은 예감이 듭니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>0</indent>
-          <string />
-          <parameters>0 1963 1963 0</parameters>
-        </EventCommand>
-      </event_commands>
+      <event_commands />
     </EventPage>
     <EventPage id="0004">
       <condition>
@@ -705,7 +156,7 @@
               <timer2>F</timer2>
             </EventPageCondition_Flags>
           </flags>
-          <switch_a_id>1963</switch_a_id>
+          <switch_a_id>2101</switch_a_id>
           <switch_b_id>1</switch_b_id>
           <variable_id>1</variable_id>
           <variable_value>0</variable_value>
@@ -716,18 +167,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>kampfgruppe22</character_name>
-      <character_index>0</character_index>
+      <character_name>퀘스트 아이콘 세 가지</character_name>
+      <character_index>1</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>0</trigger>
-      <layer>1</layer>
+      <layer>2</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>3</animation_type>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -735,20 +186,7 @@
           <skippable>F</skippable>
         </MoveRoute>
       </move_route>
-      <event_commands>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>한번 더 샤넌님을 만나서 설득해주십쇼.</string>
-          <parameters />
-        </EventCommand>
-      </event_commands>
+      <event_commands />
     </EventPage>
     <EventPage id="0005">
       <condition>
@@ -764,7 +202,7 @@
               <timer2>F</timer2>
             </EventPageCondition_Flags>
           </flags>
-          <switch_a_id>1964</switch_a_id>
+          <switch_a_id>2134</switch_a_id>
           <switch_b_id>1</switch_b_id>
           <variable_id>1</variable_id>
           <variable_value>0</variable_value>
@@ -775,7 +213,7 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>kampfgruppe22</character_name>
+      <character_name />
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
@@ -783,183 +221,10 @@
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>0</trigger>
-      <layer>1</layer>
+      <layer>2</layer>
       <overlap_forbidden>F</overlap_forbidden>
       <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
-      <move_route>
-        <MoveRoute>
-          <move_commands />
-          <repeat>T</repeat>
-          <skippable>F</skippable>
-        </MoveRoute>
-      </move_route>
-      <event_commands>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>샤넌님을 설득하시다니.. 몇년이 걸려도 전 설득하지</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>못했는데 역시 당신은 대단하십니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>너무나 기쁜 소식이 아닐 수 없습니다. 동굴로 들어간</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>다면 정말 위험할텐데 제가 드릴게 이것 밖에 없군요.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>11550</code>
-          <indent>0</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>- '블루피치' 50개를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>0</indent>
-          <string />
-          <parameters>0 0 1 0 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>당신의 마력을 충분히 보충해줄 수 있을겁니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>우리 마을엔 가끔 에이션트 장비를 제작하기 위해</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>우리 마을 최고의 대장장이를 만나러 사람들이 오곤</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>합니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>그분들과 협력하여 얼음동굴로 들어가 엘카님을 만나</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>뵙고 저에게 꼭 소식을 알려주십쇼.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엘피]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>당신이 다녀올동안 전 마을 사람들을 설득하겠습니다.</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>0</indent>
-          <string />
-          <parameters>0 1965 1965 0</parameters>
-        </EventCommand>
-      </event_commands>
-    </EventPage>
-    <EventPage id="0006">
-      <condition>
-        <EventPageCondition>
-          <flags>
-            <EventPageCondition_Flags>
-              <switch_a>T</switch_a>
-              <switch_b>F</switch_b>
-              <variable>F</variable>
-              <item>F</item>
-              <actor>F</actor>
-              <timer>F</timer>
-              <timer2>F</timer2>
-            </EventPageCondition_Flags>
-          </flags>
-          <switch_a_id>1965</switch_a_id>
-          <switch_b_id>1</switch_b_id>
-          <variable_id>1</variable_id>
-          <variable_value>0</variable_value>
-          <item_id>1</item_id>
-          <actor_id>1</actor_id>
-          <timer_sec>0</timer_sec>
-          <timer2_sec>0</timer2_sec>
-          <compare_operator>1</compare_operator>
-        </EventPageCondition>
-      </condition>
-      <character_name>kampfgruppe22</character_name>
-      <character_index>0</character_index>
-      <character_direction>2</character_direction>
-      <character_pattern>1</character_pattern>
-      <translucent>F</translucent>
-      <move_type>0</move_type>
-      <move_frequency>3</move_frequency>
-      <trigger>0</trigger>
-      <layer>1</layer>
-      <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0003">
-  <name>EV0003</name>
+  <name>EV0003[boss]</name>
   <x>23</x>
   <y>19</y>
   <pages>
@@ -58,85 +58,19 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[엔도르퀸]</string>
+          <string>\c[2][엔도르퀸]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>아니.. 인간이 어떻게 여길..?</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엔도르퀸]</string>
+          <string>이곳에 온 너는 절대 살아 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>설마 나에게 덤벼보겠다고 도전하러</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>온것이냐? 가소로운놈이..</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엔도르퀸]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>대지의세계수의 힘을 얻어 나의 세력을</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>넓혀가려는 절호의 기회에 나를 방해하러</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>오다니..</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엔도르퀸]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>아스타로트 지하에 계신 뮤레칸님의 얼굴이</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>빨리 보고싶어서 안달이난 놈이로구나!</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>[엔도르퀸]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>이곳에 온 너는 절대 살아 돌아갈 수 없을것이다!</string>
+          <string>돌아갈 수 없을것이다!</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -160,13 +94,13 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[엔도르퀸]</string>
+          <string>\c[2][엔도르퀸]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>이정도로 나는 죽지 않아!</string>
+          <string>이 정도로 나는 죽지 않아!</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -182,30 +116,6 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엔도르퀸]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>......제법이구나..</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엔도르퀸]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>....아직.. 끝났다고 생각하지 마라..</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
           <code>11210</code>
           <indent>3</indent>
           <string />
@@ -216,6 +126,12 @@
           <indent>3</indent>
           <string />
           <parameters>0 2580 2580 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 2799 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10490</code>
@@ -356,10 +272,16 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>12420</code>
+          <code>10210</code>
           <indent>3</indent>
           <string />
-          <parameters />
+          <parameters>0 2799 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 1643 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -386,10 +308,16 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>12420</code>
+          <code>10210</code>
           <indent>2</indent>
           <string />
-          <parameters />
+          <parameters>0 2799 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 1643 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -430,13 +358,13 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[엔도르퀸]</string>
+          <string>\c[2][엔도르퀸]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>이정도로 나는 죽지 않아!</string>
+          <string>이 정도로 나는 죽지 않아!</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -452,30 +380,6 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엔도르퀸]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>......제법이구나..</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>[엔도르퀸]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>3</indent>
-          <string>....아직.. 끝났다고 생각하지 마라..</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
           <code>11210</code>
           <indent>3</indent>
           <string />
@@ -486,6 +390,12 @@
           <indent>3</indent>
           <string />
           <parameters>0 2580 2580 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 2799 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10490</code>
@@ -514,23 +424,17 @@
         <EventCommand>
           <code>10110</code>
           <indent>3</indent>
-          <string>- '라르' 40개를 얻다. -</string>
+          <string>- \c[4]'자아의조각'\c[0] 8개를 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10320</code>
+          <code>20110</code>
           <indent>3</indent>
-          <string />
-          <parameters>0 0 2982 0 40</parameters>
+          <string>- \c[4]'에테르'\c[0] 8개를 얻다. -</string>
+          <parameters />
         </EventCommand>
         <EventCommand>
-          <code>11550</code>
-          <indent>3</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
+          <code>20110</code>
           <indent>3</indent>
           <string>- 금전 '48만전'을 얻다. -</string>
           <parameters />
@@ -542,22 +446,16 @@
           <parameters>0 0 480000</parameters>
         </EventCommand>
         <EventCommand>
-          <code>11550</code>
+          <code>10320</code>
           <indent>3</indent>
-          <string>아이템1</string>
-          <parameters>100 100 50</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>3</indent>
-          <string>- \c[4]'에테르'\c[0] 8개를 얻다. -</string>
-          <parameters />
+          <string />
+          <parameters>0 0 3061 0 8</parameters>
         </EventCommand>
         <EventCommand>
           <code>10320</code>
           <indent>3</indent>
           <string />
-          <parameters>0 0 3061 0 8</parameters>
+          <parameters>0 0 3159 0 8</parameters>
         </EventCommand>
         <EventCommand>
           <code>10810</code>
@@ -644,10 +542,16 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>12420</code>
+          <code>10210</code>
           <indent>3</indent>
           <string />
-          <parameters />
+          <parameters>0 2799 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 1643 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -674,10 +578,16 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>12420</code>
+          <code>10210</code>
           <indent>2</indent>
           <string />
-          <parameters />
+          <parameters>0 2799 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 1643 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0001">
-  <name>수확을앞둔농부</name>
+  <name>수확을앞둔농부[npc]</name>
   <x>15</x>
   <y>21</y>
   <pages>
@@ -74,15 +74,51 @@
           <parameters />
         </EventCommand>
         <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>40 40 40 40 10 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>가-대화창</string>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>1</indent>
+          <string>10. 농부</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 56 0 1048577</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>수확기 그런지 해충이 너무 많아졌어.</string>
+          <string>수확기라 그런지 해충이 너무 많아졌어.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -100,31 +136,31 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>잘듣게나 이제부터하는 말은 해충을 잡는데 꼭</string>
+          <string>잘 듣게나 이제부터하는 말은 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>필요한 것이니.</string>
+          <string>해충을 잡는데 꼭 필요한 것이니.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>지금 나의 밭에 있는 해충은 4종류가 있네.</string>
+          <string>지금 나의 밭에 있는 해충은 \c[2]4종류\c[0]가 있네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -142,43 +178,49 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>첫번째 해충으로는 '쥐'가 있다네, 그 녀석은</string>
+          <string>첫번째 해충으로는 '\c[2]쥐\c[0]'가 있다네, </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>'쥐약'이 쥐약이라네...</string>
+          <string>그 녀석은 '\c[4]쥐약\c[0]'이 쥐약이라네...</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>두번째로 '나방'이 있네, '살충약A'가 잘듣지.</string>
+          <string>두번째로 '\c[2]나방\c[0]'이 있네, </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>'\c[4]살충약A\c[0]'가 잘 듣지.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>세번째로는 '붉은개미'가 있네, 변종이라 그런지</string>
+          <string>세번째로는 '\c[2]붉은개미\c[0]'가 있네, 변종이라 그런지</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -190,37 +232,49 @@
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>강력한 '해충약B'가 잘듣네.</string>
+          <string>강력한 '\c[4]해충약B\c[0]'가 잘 듣네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>네번째로는 정말 지독한 녀석이지. '흰개미' 일세,</string>
+          <string>네번째로는 정말 지독한 녀석이지. </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>정말정말 지독한 '살충제C'로 퇴치할수 있다네.</string>
+          <string>'\c[2]흰개미\c[0]' 일세, 정말정말 지독한 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>'\c[4]살충제C\c[0]'로 퇴치할수 있다네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>이것을 염두해놓으면 녀석들을 퇴차히기 쉬울껄세.</string>
+          <string>이것을 염두해놓으면 녀석들을 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>2</indent>
+          <string>퇴치하기 쉬울걸세.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -244,13 +298,13 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>2</indent>
-          <string>'화염의피스'를 가지고 왔나?</string>
+          <string>'\c[4]화염의피스\c[0]'를 가지고 왔나?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -268,19 +322,25 @@
         <EventCommand>
           <code>10110</code>
           <indent>3</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>3</indent>
-          <string>'맨티스의상'으로 교환하기 위해서는 '화염의피스'</string>
+          <string>'\c[4]맨티스의상\c[0]'으로 교환하기 위해서는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>3</indent>
-          <string>가 90개 필요하다네. 가지고 왔는가?</string>
+          <string>'화염의피스'가 90개 필요하다네. </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>가지고 왔는가?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -310,13 +370,19 @@
         <EventCommand>
           <code>10110</code>
           <indent>5</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>5</indent>
-          <string>'화염의피스' 90개로 '맨티스의상'을 만들어주었네.</string>
+          <string>'화염의피스' 90개로 '\c[4]맨티스의상\c[0]'을 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>만들어주었네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -332,9 +398,15 @@
           <parameters>0 0 514 0 1</parameters>
         </EventCommand>
         <EventCommand>
+          <code>11550</code>
+          <indent>5</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>5</indent>
-          <string>- '맨티스의상'을 얻다. -</string>
+          <string>- '\c[4]맨티스의상\c[0]'을 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -352,19 +424,19 @@
         <EventCommand>
           <code>10110</code>
           <indent>5</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>5</indent>
-          <string>'맨티스의상'으로 교환하기 위해서는 '화염의피스'</string>
+          <string>'\c[4]맨티스의상\c[0]'으로 교환하기 위해서는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>5</indent>
-          <string>가 90개 필요하다네.</string>
+          <string>'화염의피스'가 90개 필요하다네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -418,19 +490,25 @@
         <EventCommand>
           <code>10110</code>
           <indent>3</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>3</indent>
-          <string>'밤톨모자'로 교환하기 위해서는 '화염의피스'</string>
+          <string>'\c[4]밤톨모자\c[0]'로 교환하기 위해서는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>3</indent>
-          <string>가 50개 필요하다네. 가지고 왔는가?</string>
+          <string>'화염의피스'가 50개 필요하다네. </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>가지고 왔는가?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -460,13 +538,19 @@
         <EventCommand>
           <code>10110</code>
           <indent>5</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>5</indent>
-          <string>'화염의피스' 50개로 '밤톨모자'를 만들어주었네.</string>
+          <string>'화염의피스' 50개로 '\c[4]밤톨모자\c[0]'를 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>만들어주었네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -482,9 +566,15 @@
           <parameters>0 0 513 0 1</parameters>
         </EventCommand>
         <EventCommand>
+          <code>11550</code>
+          <indent>5</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>5</indent>
-          <string>- '밤톨모자'를 얻다. -</string>
+          <string>- '\c[4]밤톨모자\c[0]'를 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -502,19 +592,19 @@
         <EventCommand>
           <code>10110</code>
           <indent>5</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>5</indent>
-          <string>'밤톨모자'로 교환하기 위해서는 '화염의피스'</string>
+          <string>'\c[4]밤톨모자\c[0]'로 교환하기 위해서는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>5</indent>
-          <string>가 50개 필요하다네.</string>
+          <string>'화염의피스'가 50개 필요하다네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -568,19 +658,25 @@
         <EventCommand>
           <code>10110</code>
           <indent>3</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>3</indent>
-          <string>'약과헤어핀'으로 교환하기 위해서는 '화염의피스'</string>
+          <string>'\c[4]약과헤어핀\c[0]'으로 교환하기 위해서는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>3</indent>
-          <string>가 50개 필요하다네. 가지고 왔는가?</string>
+          <string>'화염의피스'가 50개 필요하다네. </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>3</indent>
+          <string>가지고 왔는가?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -610,13 +706,19 @@
         <EventCommand>
           <code>10110</code>
           <indent>5</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>5</indent>
-          <string>'화염의피스' 50개로 '약과헤어핀'을 만들어주었네.</string>
+          <string>'화염의피스' 50개로 '\c[4]약과헤어핀\c[0]'을 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>5</indent>
+          <string>만들어주었네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -632,9 +734,15 @@
           <parameters>0 0 507 0 1</parameters>
         </EventCommand>
         <EventCommand>
+          <code>11550</code>
+          <indent>5</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>5</indent>
-          <string>- '약과헤어핀'을 얻다. -</string>
+          <string>- '\c[4]약과헤어핀\c[0]'을 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -730,19 +838,25 @@
         <EventCommand>
           <code>10110</code>
           <indent>4</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>4</indent>
-          <string>'홍시모자'로 교환하기 위해서는 '화염의피스'</string>
+          <string>'\c[4]홍시모자\c[0]'로 교환하기 위해서는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>4</indent>
-          <string>가 50개 필요하다네. 가지고 왔는가?</string>
+          <string>'화염의피스'가 50개 필요하다네. </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>4</indent>
+          <string>가지고 왔는가?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -778,7 +892,13 @@
         <EventCommand>
           <code>20110</code>
           <indent>6</indent>
-          <string>'화염의피스' 50개로 '홍시모자'를 만들어주었네.</string>
+          <string>'화염의피스' 50개로 '\c[4]홍시모자\c[0]'를 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>만들어주었네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -796,7 +916,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>6</indent>
-          <string>- '홍시모자'를 얻다. -</string>
+          <string>- '\c[4]홍시모자\c[0]'를 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -814,19 +934,19 @@
         <EventCommand>
           <code>10110</code>
           <indent>6</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>6</indent>
-          <string>'홍시모자'로 교환하기 위해서는 '화염의피스'</string>
+          <string>'\c[4]홍시모자\c[0]'로 교환하기 위해서는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>6</indent>
-          <string>가 50개 필요하다네.</string>
+          <string>'화염의피스'가 50개 필요하다네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -880,13 +1000,13 @@
         <EventCommand>
           <code>10110</code>
           <indent>4</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>4</indent>
-          <string>'주머니모자'로 교환받기 위해서는 '약과헤어핀',</string>
+          <string>'\c[4]주머니모자\c[0]'로 교환받기 위해서는 '약과헤어핀',</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -898,13 +1018,13 @@
         <EventCommand>
           <code>10110</code>
           <indent>4</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>4</indent>
-          <string>'주머지모자'로 교환하겠는가?</string>
+          <string>'\c[4]주머지모자\c[0]'로 교환하겠는가?</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -940,37 +1060,25 @@
         <EventCommand>
           <code>10110</code>
           <indent>8</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>8</indent>
-          <string>'주머니모자'로 교환해주었네.</string>
+          <string>'\c[4]주머니모자\c[0]'로 교환해주었네.</string>
           <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>8</indent>
+          <string>아이템1</string>
+          <parameters>100 100 50 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
           <indent>8</indent>
-          <string>- '홍시모자'를 잃다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>- '밤톨모자'를 잃다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>8</indent>
-          <string>- '약과헤어핀'을 잃다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>8</indent>
-          <string>- '주머니모자'를 얻다. -</string>
+          <string>- '\c[4]주머니모자\c[0]'를 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -1012,19 +1120,25 @@
         <EventCommand>
           <code>10110</code>
           <indent>8</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>8</indent>
-          <string>'주머니모자'로 교환받기 위해서는 '약과헤어핀',</string>
+          <string>'\c[4]주머니모자\c[0]'로 교환받기 위해서는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>8</indent>
-          <string>'홍시모자', '밤톨모자'가 있어야 한다네.</string>
+          <string>'약과헤어핀', '홍시모자', '밤톨모자'가 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>8</indent>
+          <string>있어야 한다네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -1054,19 +1168,25 @@
         <EventCommand>
           <code>10110</code>
           <indent>7</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>7</indent>
-          <string>'주머니모자'로 교환받기 위해서는 '약과헤어핀',</string>
+          <string>'\c[4]주머니모자\c[0]'로 교환받기 위해서는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>7</indent>
-          <string>'홍시모자', '밤톨모자'가 있어야 한다네.</string>
+          <string>'약과헤어핀', '홍시모자', '밤톨모자'가 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>7</indent>
+          <string>있어야 한다네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -1096,19 +1216,25 @@
         <EventCommand>
           <code>10110</code>
           <indent>6</indent>
-          <string>[수확을앞둔농부]</string>
+          <string>\c[9][수확을 앞둔 농부]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>6</indent>
-          <string>'주머니모자'로 교환받기 위해서는 '약과헤어핀',</string>
+          <string>'\c[4]주머니모자\c[0]'로 교환받기 위해서는 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>6</indent>
-          <string>'홍시모자', '밤톨모자'가 있어야 한다네.</string>
+          <string>'약과헤어핀', '홍시모자', '밤톨모자'가 </string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>6</indent>
+          <string>있어야 한다네.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -1230,6 +1356,48 @@
           <indent>1</indent>
           <string />
           <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>1</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>1</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>19999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>1</indent>
+          <string />
+          <parameters>20000</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>

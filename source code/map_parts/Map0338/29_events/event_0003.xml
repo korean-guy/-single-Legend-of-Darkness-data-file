@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0003">
-  <name>고스트릭</name>
-  <x>47</x>
-  <y>34</y>
+  <name>고스트릭[npc]</name>
+  <x>25</x>
+  <y>11</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -29,7 +29,7 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 고스트릭 몹8</character_name>
+      <character_name>어둠의전설 NPC 고스트릭(신 버전)</character_name>
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
@@ -39,8 +39,8 @@
       <trigger>0</trigger>
       <layer>1</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>1</animation_type>
+      <move_speed>2</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -83,25 +83,25 @@
           <code>11110</code>
           <indent>1</indent>
           <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>1</indent>
           <string>48. 고스트릭</string>
-          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 96034820 96034820 24 7 0 97</parameters>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 96034820 96034820 24 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -190,13 +190,13 @@
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>우선 첫번째 선물로 'L포인트 교환권'</string>
+          <string>우선 첫번째 선물로 'L포인트[완성형]'</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>1</indent>
-          <string>을 25개 드리겠습니다.</string>
+          <string>8개를 드리겠습니다.</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -208,14 +208,14 @@
         <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>- \c[4]'L포인트 교환권' 25개\c[0]를 얻다. -</string>
+          <string>- \c[4]'L포인트[완성형]'\c[0]8개를 얻다. -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10320</code>
           <indent>1</indent>
           <string />
-          <parameters>0 0 570 0 25</parameters>
+          <parameters>0 0 12 0 8</parameters>
         </EventCommand>
         <EventCommand>
           <code>10110</code>
@@ -251,13 +251,13 @@
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -275,13 +275,13 @@
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>5</parameters>
+          <parameters>19999</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -322,7 +322,7 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 고스트릭 몹8</character_name>
+      <character_name>어둠의전설 NPC 고스트릭(신 버전)</character_name>
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
@@ -332,8 +332,8 @@
       <trigger>0</trigger>
       <layer>1</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>1</animation_type>
+      <move_speed>2</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -376,25 +376,25 @@
           <code>11110</code>
           <indent>1</indent>
           <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>1</indent>
           <string>48. 고스트릭</string>
-          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 96034820 96034820 24 7 0 97</parameters>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 96034820 96034820 24 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -784,13 +784,13 @@
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -808,13 +808,13 @@
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>5</parameters>
+          <parameters>19999</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -855,7 +855,7 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>어둠의전설 고스트릭 몹8</character_name>
+      <character_name>어둠의전설 NPC 고스트릭(신 버전)</character_name>
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
@@ -865,8 +865,8 @@
       <trigger>0</trigger>
       <layer>1</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>1</animation_type>
+      <move_speed>2</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -909,25 +909,25 @@
           <code>11110</code>
           <indent>1</indent>
           <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>1</indent>
           <string>48. 고스트릭</string>
-          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 96034820 96034820 24 7 0 97</parameters>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 60 0 0 0 0 80 0 0 0 0 7237481 96034820 96034820 24 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -4479,13 +4479,13 @@
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>1</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -4503,13 +4503,13 @@
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>5</parameters>
+          <parameters>19999</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>

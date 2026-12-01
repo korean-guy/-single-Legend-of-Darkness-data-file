@@ -29,18 +29,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name />
+      <character_name>!A</character_name>
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
-      <translucent>F</translucent>
+      <translucent>T</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>1</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>1</animation_type>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -1618,18 +1618,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name />
+      <character_name>!A</character_name>
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
-      <translucent>F</translucent>
+      <translucent>T</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>0</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>1</animation_type>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -1664,18 +1664,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name />
+      <character_name>!A</character_name>
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
-      <translucent>F</translucent>
+      <translucent>T</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>1</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>1</animation_type>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -1685,28 +1685,10 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>11030</code>
-          <indent>0</indent>
-          <string />
-          <parameters>40 40 40 40 10 0</parameters>
-        </EventCommand>
-        <EventCommand>
           <code>11110</code>
           <indent>0</indent>
-          <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <string>보스-발록</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 96 0 0 0 0 0 0 0 0 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -1717,74 +1699,20 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>이 맵 내부에선 어떠한 방법으로도 \c[4]저장이 불가능\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>합니다. 저장과 모든 준비가 끝나셨다면 방으로 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>이동해도 되겠습니까?</string>
+          <string>- \c[2]발록\c[0]을 처치하러 가실 준비가 됐습니까? -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10140</code>
           <indent>0</indent>
-          <string>예/아니오</string>
+          <string />
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
           <indent>0</indent>
-          <string>예</string>
+          <string>네, 준비 됐습니다.</string>
           <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>1</indent>
-          <string />
-          <parameters>100 100 100 100 5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11410</code>
-          <indent>1</indent>
-          <string />
-          <parameters>5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>1</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>1</indent>
-          <string />
-          <parameters>6</parameters>
         </EventCommand>
         <EventCommand>
           <code>10810</code>
@@ -1801,7 +1729,7 @@
         <EventCommand>
           <code>20140</code>
           <indent>0</indent>
-          <string>아니오</string>
+          <string>아니오, 아직 준비가 덜 됐습니다.</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
@@ -1809,24 +1737,6 @@
           <indent>1</indent>
           <string />
           <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>1</indent>
-          <string />
-          <parameters>100 100 100 100 5 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11410</code>
@@ -1838,13 +1748,7 @@
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>1</indent>
-          <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
         <EventCommand>
           <code>11330</code>
@@ -1863,6 +1767,24 @@
           <indent>0</indent>
           <string />
           <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -1891,18 +1813,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name />
+      <character_name>!A</character_name>
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
-      <translucent>F</translucent>
+      <translucent>T</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>1</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>1</animation_type>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -1912,28 +1834,10 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>11030</code>
-          <indent>0</indent>
-          <string />
-          <parameters>40 40 40 40 10 0</parameters>
-        </EventCommand>
-        <EventCommand>
           <code>11110</code>
           <indent>0</indent>
-          <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <string>보스-발록</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 96 0 0 0 0 0 0 0 0 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -1944,74 +1848,20 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>이 맵 내부에선 어떠한 방법으로도 \c[4]저장이 불가능\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>합니다. 저장과 모든 준비가 끝나셨다면 방으로 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>이동해도 되겠습니까?</string>
+          <string>- 발록을 처치하러 가실 준비가 됐습니까? -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>10140</code>
           <indent>0</indent>
-          <string>예/아니오</string>
+          <string />
           <parameters>2</parameters>
         </EventCommand>
         <EventCommand>
           <code>20140</code>
           <indent>0</indent>
-          <string>예</string>
+          <string>네, 준비 됐습니다.</string>
           <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>1</indent>
-          <string />
-          <parameters>100 100 100 100 5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11410</code>
-          <indent>1</indent>
-          <string />
-          <parameters>5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>1</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>1</indent>
-          <string />
-          <parameters>6</parameters>
         </EventCommand>
         <EventCommand>
           <code>10810</code>
@@ -2028,7 +1878,7 @@
         <EventCommand>
           <code>20140</code>
           <indent>0</indent>
-          <string>아니오</string>
+          <string>아니오, 아직 준비가 덜 됐습니다.</string>
           <parameters>1</parameters>
         </EventCommand>
         <EventCommand>
@@ -2036,24 +1886,6 @@
           <indent>1</indent>
           <string />
           <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>1</indent>
-          <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>1</indent>
-          <string />
-          <parameters>100 100 100 100 5 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11410</code>
@@ -2065,13 +1897,7 @@
           <code>11130</code>
           <indent>1</indent>
           <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>1</indent>
-          <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
         <EventCommand>
           <code>11330</code>
@@ -2090,6 +1916,24 @@
           <indent>0</indent>
           <string />
           <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>

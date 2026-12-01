@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0002">
-  <name>EV0002</name>
+  <name>EV0002[npc]</name>
   <x>8</x>
   <y>15</y>
   <pages>
@@ -59,25 +59,25 @@
           <code>11110</code>
           <indent>0</indent>
           <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>0</indent>
           <string>11. 뉴비보이</string>
-          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 56 0 68</parameters>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 56 0 68</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -214,19 +214,19 @@
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>써클 증표는 \c[4]ESC키\c[0]를 누른 뒤 \c[4]다음장\c[0]</string>
+          <string>써클 증표는 \c[4]ESC키\c[0]를 누른 뒤</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>페이지로 가신 후 \c[4]써클증표지급\c[0]메뉴를</string>
+          <string>\c[4]써클증표지급\c[0]메뉴를 클릭하면 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>클릭하면 지급받을 수 있습니다. </string>
+          <string>지급받을 수 있습니다. </string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -316,19 +316,19 @@
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>걱정마세요! \c[4]ESC키\c[0]를 누른 뒤 \c[4]다음장\c[0]</string>
+          <string>걱정마세요! \c[4]ESC키\c[0]를 누른 뒤 </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>페이지로 가신 후 \c[4]써클증표지급\c[0]메뉴를</string>
+          <string>\c[4]써클증표지급\c[0]선택지를 클릭</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>클릭하면 언제든지 다시 설명해주니까요!</string>
+          <string>하면 언제든지 다시 설명해주니까요!</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -418,37 +418,19 @@
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>전투외에 마법을 사용하고 싶으실땐</string>
+          <string>전투외에 마법을 사용하고 싶으실땐 ESC키 -&gt; </string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>ESC키 -&gt; 메인메뉴 -&gt; 스킬/스펠 로</string>
+          <string>기술&amp;마법 선택지로 들어가신 뒤해당 마법을</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>들어가신 뒤</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>0</indent>
-          <string>\c[9][뉴비보이]\c[0]</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>해당 스킬/스펠을 사용하시면 </string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>0</indent>
-          <string>되겠습니다!</string>
+          <string>사용하시면 되겠습니다!</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -462,6 +444,12 @@
           <indent>0</indent>
           <string>그럼 행운을 빌어요~ 모험가님^^</string>
           <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>0</indent>
+          <string>B130</string>
+          <parameters>90 100 50 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10210</code>
@@ -479,13 +467,13 @@
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -503,13 +491,13 @@
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>5</parameters>
+          <parameters>19999</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
@@ -568,25 +556,25 @@
           <code>11110</code>
           <indent>0</indent>
           <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
         </EventCommand>
         <EventCommand>
           <code>11110</code>
           <indent>0</indent>
           <string>11. 뉴비보이</string>
-          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 56 0 68</parameters>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 56 0 68</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10120</code>
@@ -622,13 +610,13 @@
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11120</code>
           <indent>0</indent>
           <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11030</code>
@@ -646,13 +634,13 @@
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>5</parameters>
+          <parameters>19999</parameters>
         </EventCommand>
         <EventCommand>
           <code>11130</code>
           <indent>0</indent>
           <string />
-          <parameters>6</parameters>
+          <parameters>20000</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>

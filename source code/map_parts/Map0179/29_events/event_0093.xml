@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0093">
   <name>EV0093</name>
-  <x>28</x>
-  <y>51</y>
+  <x>27</x>
+  <y>43</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -48,86 +48,145 @@
           <skippable>F</skippable>
         </MoveRoute>
       </move_route>
-      <event_commands>
-        <EventCommand>
-          <code>11030</code>
-          <indent>0</indent>
-          <string />
-          <parameters>40 40 40 40 10 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>0</indent>
-          <string>가-대화창</string>
-          <parameters>5 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11110</code>
-          <indent>0</indent>
-          <string>132. 푸이_출력</string>
-          <parameters>6 0 160 120 0 100 0 1 100 100 100 100 0 0 0 0 0 0 80 0 0 0 0 0 0 0 0 7 0 97</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>6 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>1 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>0 2 1 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>6 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11120</code>
-          <indent>0</indent>
-          <string />
-          <parameters>5 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11030</code>
-          <indent>0</indent>
-          <string />
-          <parameters>100 100 100 100 5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11410</code>
-          <indent>0</indent>
-          <string />
-          <parameters>5 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>0</indent>
-          <string />
-          <parameters>5</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>11130</code>
-          <indent>0</indent>
-          <string />
-          <parameters>6</parameters>
-        </EventCommand>
-      </event_commands>
+      <event_commands />
+    </EventPage>
+    <EventPage id="0002">
+      <condition>
+        <EventPageCondition>
+          <flags>
+            <EventPageCondition_Flags>
+              <switch_a>T</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <item>F</item>
+              <actor>F</actor>
+              <timer>F</timer>
+              <timer2>F</timer2>
+            </EventPageCondition_Flags>
+          </flags>
+          <switch_a_id>3185</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <item_id>1</item_id>
+          <actor_id>1</actor_id>
+          <timer_sec>0</timer_sec>
+          <timer2_sec>0</timer2_sec>
+          <compare_operator>1</compare_operator>
+        </EventPageCondition>
+      </condition>
+      <character_name>퀘스트 아이콘 세 가지</character_name>
+      <character_index>2</character_index>
+      <character_direction>2</character_direction>
+      <character_pattern>1</character_pattern>
+      <translucent>F</translucent>
+      <move_type>0</move_type>
+      <move_frequency>3</move_frequency>
+      <trigger>0</trigger>
+      <layer>2</layer>
+      <overlap_forbidden>F</overlap_forbidden>
+      <animation_type>1</animation_type>
+      <move_speed>3</move_speed>
+      <move_route>
+        <MoveRoute>
+          <move_commands />
+          <repeat>T</repeat>
+          <skippable>F</skippable>
+        </MoveRoute>
+      </move_route>
+      <event_commands />
+    </EventPage>
+    <EventPage id="0003">
+      <condition>
+        <EventPageCondition>
+          <flags>
+            <EventPageCondition_Flags>
+              <switch_a>T</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <item>F</item>
+              <actor>F</actor>
+              <timer>F</timer>
+              <timer2>F</timer2>
+            </EventPageCondition_Flags>
+          </flags>
+          <switch_a_id>3186</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <item_id>1</item_id>
+          <actor_id>1</actor_id>
+          <timer_sec>0</timer_sec>
+          <timer2_sec>0</timer2_sec>
+          <compare_operator>1</compare_operator>
+        </EventPageCondition>
+      </condition>
+      <character_name>퀘스트 아이콘 세 가지</character_name>
+      <character_index>1</character_index>
+      <character_direction>2</character_direction>
+      <character_pattern>1</character_pattern>
+      <translucent>F</translucent>
+      <move_type>0</move_type>
+      <move_frequency>3</move_frequency>
+      <trigger>0</trigger>
+      <layer>2</layer>
+      <overlap_forbidden>F</overlap_forbidden>
+      <animation_type>1</animation_type>
+      <move_speed>3</move_speed>
+      <move_route>
+        <MoveRoute>
+          <move_commands />
+          <repeat>T</repeat>
+          <skippable>F</skippable>
+        </MoveRoute>
+      </move_route>
+      <event_commands />
+    </EventPage>
+    <EventPage id="0004">
+      <condition>
+        <EventPageCondition>
+          <flags>
+            <EventPageCondition_Flags>
+              <switch_a>T</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <item>F</item>
+              <actor>F</actor>
+              <timer>F</timer>
+              <timer2>F</timer2>
+            </EventPageCondition_Flags>
+          </flags>
+          <switch_a_id>3188</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <item_id>1</item_id>
+          <actor_id>1</actor_id>
+          <timer_sec>0</timer_sec>
+          <timer2_sec>0</timer2_sec>
+          <compare_operator>1</compare_operator>
+        </EventPageCondition>
+      </condition>
+      <character_name />
+      <character_index>0</character_index>
+      <character_direction>2</character_direction>
+      <character_pattern>1</character_pattern>
+      <translucent>F</translucent>
+      <move_type>0</move_type>
+      <move_frequency>3</move_frequency>
+      <trigger>0</trigger>
+      <layer>0</layer>
+      <overlap_forbidden>F</overlap_forbidden>
+      <animation_type>0</animation_type>
+      <move_speed>3</move_speed>
+      <move_route>
+        <MoveRoute>
+          <move_commands />
+          <repeat>T</repeat>
+          <skippable>F</skippable>
+        </MoveRoute>
+      </move_route>
+      <event_commands />
     </EventPage>
   </pages>
 </Event>

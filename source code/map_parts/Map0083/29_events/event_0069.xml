@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0069">
-  <name>메투스</name>
+  <name>메투스[npc]</name>
   <x>121</x>
   <y>92</y>
   <pages>
@@ -50,9 +50,45 @@
       </move_route>
       <event_commands>
         <EventCommand>
+          <code>11030</code>
+          <indent>0</indent>
+          <string />
+          <parameters>40 40 40 40 10 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>가-대화창</string>
+          <parameters>19999 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 0 13369376 0 4364484 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>5. 메투스</string>
+          <parameters>20000 0 160 120 0 100 0 1 100 100 100 100 0 536870912 0 5830152 0 0 0 0 0 0 0 56 0 0 0 7 0 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 20 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000 0 250 120 0 100 0 0 100 100 100 100 0 536870912 10 1 0 0 0 164297152 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -76,7 +112,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -94,13 +130,13 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>20110</code>
           <indent>0</indent>
-          <string>당신은 오늘부터 [무도가]로서의 길을</string>
+          <string>당신은 오늘부터 \c[4][무도가]\c[0]로서의 길을</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -112,7 +148,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -136,7 +172,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -154,7 +190,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -206,22 +242,16 @@
           <parameters>0 0 1 5 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10610</code>
+          <code>1008</code>
           <indent>2</indent>
-          <string>무도가(남)</string>
-          <parameters>1</parameters>
+          <string />
+          <parameters>1 1 11 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10620</code>
           <indent>2</indent>
           <string>무도가</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>1008</code>
-          <indent>2</indent>
-          <string />
-          <parameters>1 1 11 0 0 0 1</parameters>
+          <parameters>1 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10630</code>
@@ -250,7 +280,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -274,7 +304,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -292,7 +322,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -310,7 +340,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -362,22 +392,16 @@
           <parameters>0 0 1 5 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10610</code>
+          <code>1008</code>
           <indent>2</indent>
-          <string>무도가(여)</string>
-          <parameters>1</parameters>
+          <string />
+          <parameters>1 1 12 0 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10620</code>
           <indent>2</indent>
           <string>무도가</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>1008</code>
-          <indent>2</indent>
-          <string />
-          <parameters>1 1 12 0 0 0 1</parameters>
+          <parameters>1 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10630</code>
@@ -406,7 +430,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -430,7 +454,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -448,7 +472,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -466,7 +490,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>2</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -520,7 +544,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>1</indent>
-          <string>[메투스]</string>
+          <string>\c[9][메투스]\c[0]</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -554,10 +578,46 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10130</code>
+          <code>10120</code>
           <indent>0</indent>
           <string />
-          <parameters>0 0 0</parameters>
+          <parameters>0 2 1 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000 0 260 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0 0 0 164299592 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11120</code>
+          <indent>0</indent>
+          <string />
+          <parameters>19999 0 160 120 0 100 0 0 100 100 100 100 0 536870912 10 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11030</code>
+          <indent>0</indent>
+          <string />
+          <parameters>100 100 100 100 5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>19999</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>20000</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>

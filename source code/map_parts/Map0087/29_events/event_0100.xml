@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0100">
-  <name>EV0100</name>
+  <name>노점</name>
   <x>20</x>
   <y>9</y>
   <pages>
@@ -62,10 +62,76 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>10720</code>
+          <code>12410</code>
+          <indent>0</indent>
+          <string>===================================================</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>0</indent>
+          <string>마을 코드</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
           <indent>0</indent>
           <string />
-          <parameters>1 0 0 0 581 582 583 584 585 586 587 591</parameters>
+          <parameters>0 20501 0 0 0 5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>0</indent>
+          <string>상점 코드</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 20502 0 0 0 7</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>0</indent>
+          <string>표시 할 보유 화폐 코드(2종씩 출력)</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22410</code>
+          <indent>0</indent>
+          <string>1 : 기본화폐, 수표</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22410</code>
+          <indent>0</indent>
+          <string>2 : 론, 폐</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22410</code>
+          <indent>0</indent>
+          <string>3 : L포인트, [완성형]L포인트</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 20505 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 55 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>0</indent>
+          <string>===================================================</string>
+          <parameters />
         </EventCommand>
       </event_commands>
     </EventPage>
