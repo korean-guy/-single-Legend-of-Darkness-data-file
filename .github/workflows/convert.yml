@@ -462,18 +462,13 @@ jobs:
 
       - name: Commit, PR & Release
         env:
-          GH_TOKEN: ${{ secrets.PR_PAT || secrets.GITHUB_TOKEN }}
-          PR_PAT: ${{ secrets.PR_PAT }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           BR: ${{ github.ref_name }}
           REPO_URL: ${{ github.server_url }}/${{ github.repository }}
-          GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          if [ -n "$PR_PAT" ] && [ -n "$GITHUB_REPOSITORY" ]; then
-            git remote set-url origin "https://x-access-token:${PR_PAT}@github.com/${GITHUB_REPOSITORY}.git"
-          fi
           send_discord() {
             if [ -n "$DISCORD_WEBHOOK_URL" ]; then
               MSG="$1" python3 - << 'PYEOF' || true
