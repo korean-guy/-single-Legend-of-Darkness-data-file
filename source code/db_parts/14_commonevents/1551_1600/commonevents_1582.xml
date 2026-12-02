@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CommonEvent id="1582">
+  <name>제조 목록 작성</name>
+  <trigger>5</trigger>
+  <switch_flag>F</switch_flag>
+  <switch_id>1</switch_id>
+  <event_commands>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>데이터 수량 확인</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>데이터 카운트 초기화</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1841 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>0</indent>
+      <string>..\data\Crafts\Crafts\v[1611]</string>
+      <parameters>0 1471 0 262144 29 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>0</indent>
+      <string />
+      <parameters>16 1481 0 265216 1471 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>첫줄삭제(항목 이름 삭제)</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1481 0 8 1482 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 1481 0 8 1482 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>15 0 1482 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 1841 0 1 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>최대 페이지 수 계산</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1844 0 0 19 4 1841 10 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>0</indent>
+      <string />
+      <parameters>16 0 0 0 0 0 34092095 167839537 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 1844 0 1 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>데이터 분리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>파일 로드</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>0</indent>
+      <string>..\data\Crafts\Crafts\v[1611]</string>
+      <parameters>0 1471 0 262144 29 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>0</indent>
+      <string />
+      <parameters>16 1481 0 265216 1471 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>첫줄삭제(항목 이름 삭제)</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1481 0 8 1482 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>제조 목록 데이터 초기화</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1843 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1842 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 1461 1462 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>이전 페이지 목록 제거</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1845 0 0 21 3 34091314 16844572 2561</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 1 1845 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 1481 0 8 1482 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 1 1845 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>제조 목록 작성(최대 10개)</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>첫줄 추출</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 1481 0 8 1482 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>빈데이터 체크</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>15 0 1482 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>10개 제한</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 1842 0 10 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>데이터 분리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string>,</string>
+      <parameters>0 1482 0 5 0 1483 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>문자열 아이템ID -&gt; 변수 아이템ID 전환</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 1484 0 2 1843 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>ID가 0이면 건너뜀</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 1843 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>2</indent>
+      <string>목록 없음</string>
+      <parameters>0 1461 0 0 9 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 1842 0 1 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>아이템ID -&gt; 이름 전환</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string />
+      <parameters>256 1462 0 768 2 1843 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>목록 작성</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string>
+</string>
+      <parameters>16 1461 0 1537 1462 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 1842 0 1 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 0 0 0 0</parameters>
+    </EventCommand>
+  </event_commands>
+</CommonEvent>
+   

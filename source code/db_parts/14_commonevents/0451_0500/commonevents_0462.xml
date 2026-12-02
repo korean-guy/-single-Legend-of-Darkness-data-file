@@ -1,0 +1,1006 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CommonEvent id="0462">
+  <name>도적 기술 복구 메뉴</name>
+  <trigger>5</trigger>
+  <switch_flag>F</switch_flag>
+  <switch_id>1</switch_id>
+  <event_commands>
+    <EventCommand>
+      <code>10110</code>
+      <indent>0</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>0</indent>
+      <string>당신은 도적에서 다른 직업으로 전직을</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>0</indent>
+      <string>하셨군요. 당신이 복구받을 수 있는 기술</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>0</indent>
+      <string>목록을 알려드리겠습니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>0</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>0</indent>
+      <string>복구되는 도적 기술 : 하이드, 두번찌르기,</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>0</indent>
+      <string>암살격, 찔러휘비기, 아무네지아, 습격</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>0</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>0</indent>
+      <string>전직 기술마법 복구를 진행하시겠습니까?</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>0</indent>
+      <string>예/아니오</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>0</indent>
+      <string>예</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>1</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>1</indent>
+      <string>복구받고자 하는 기술을 선택해주십시오.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>1</indent>
+      <string>찔러휘비기/아무네지아/하이드/다음 -&gt;</string>
+      <parameters>5</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>1</indent>
+      <string>찔러휘비기</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>5 1 4 41 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>3</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>3</indent>
+      <string>이미 복구를 받으셨거나 보유하고 </string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>3</indent>
+      <string>계신 스킬입니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 250000 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11210</code>
+      <indent>4</indent>
+      <string />
+      <parameters>175 10001 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>4</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>4</indent>
+      <string>'찔러휘비기'를 복구 시켜드렸습니다. </string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10310</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1 0 250000</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1 1 0 0 41</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>4</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>4</indent>
+      <string>금전이 부족합니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>1</indent>
+      <string>아무네지아</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>5 1 4 39 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>3</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>3</indent>
+      <string>이미 복구를 받으셨거나 보유하고 계신</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>3</indent>
+      <string>스킬입니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 250000 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11210</code>
+      <indent>4</indent>
+      <string />
+      <parameters>175 10001 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>4</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>4</indent>
+      <string>'아무네지아'를 복구 시켜드렸습니다. </string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10310</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1 0 250000</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1 1 0 0 39</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>4</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>4</indent>
+      <string>금전이 부족합니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>1</indent>
+      <string>하이드</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>5 1 4 43 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>3</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>3</indent>
+      <string>이미 복구를 받으셨거나 보유하고 계신</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>3</indent>
+      <string>스킬입니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 250000 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11210</code>
+      <indent>4</indent>
+      <string />
+      <parameters>175 10001 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>4</indent>
+      <string>[전직복구도우미]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>4</indent>
+      <string>'하이드'를 복구 시켜드렸습니다. </string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10310</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1 0 250000</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1 1 0 0 43</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>4</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>4</indent>
+      <string>금전이 부족합니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>1</indent>
+      <string>다음 -&gt;</string>
+      <parameters>3</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>2</indent>
+      <string>두번찌르기/습격/암살격/취소</string>
+      <parameters>5</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string>두번찌르기</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>5 1 4 44 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>4</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>4</indent>
+      <string>이미 복구를 받으셨거나 보유하고 계신</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>4</indent>
+      <string>스킬입니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>3 250000 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11210</code>
+      <indent>5</indent>
+      <string />
+      <parameters>175 10001 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>5</indent>
+      <string>'두번찌르기'를 복구 시켜드렸습니다. </string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10310</code>
+      <indent>5</indent>
+      <string />
+      <parameters>1 0 250000</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>5</indent>
+      <string />
+      <parameters>1 1 0 0 44</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>5</indent>
+      <string>금전이 부족합니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string>습격</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>5 1 4 45 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>4</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>4</indent>
+      <string>이미 복구를 받으셨거나 보유하고 계신</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>4</indent>
+      <string>스킬입니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>3 250000 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11210</code>
+      <indent>5</indent>
+      <string />
+      <parameters>175 10001 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>5</indent>
+      <string>'습격'을 복구 시켜드렸습니다. </string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10310</code>
+      <indent>5</indent>
+      <string />
+      <parameters>1 0 250000</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>5</indent>
+      <string />
+      <parameters>1 1 0 0 45</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>5</indent>
+      <string>금전이 부족합니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string>암살격</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 1944 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>4</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>4</indent>
+      <string>이미 복구를 받으셨거나 보유하고 계신</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>4</indent>
+      <string>스킬입니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>3 250000 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11210</code>
+      <indent>5</indent>
+      <string />
+      <parameters>175 10001 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>5</indent>
+      <string>'암살격'을 복구 시켜드렸습니다. </string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10310</code>
+      <indent>5</indent>
+      <string />
+      <parameters>1 0 250000</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>5</indent>
+      <string />
+      <parameters>4 26 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10210</code>
+      <indent>6</indent>
+      <string />
+      <parameters>0 1944 1944 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>\c[9][전직복구도우미]\c[0]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>5</indent>
+      <string>금전이 부족합니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string>취소</string>
+      <parameters>3</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string />
+      <parameters>4</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>1</indent>
+      <string />
+      <parameters>4</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>0</indent>
+      <string>아니오</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+  </event_commands>
+</CommonEvent>
+   

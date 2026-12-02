@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CommonEvent id="1738">
+  <name>스위치 스킬 제거</name>
+  <trigger>5</trigger>
+  <switch_flag>F</switch_flag>
+  <switch_id>1</switch_id>
+  <event_commands>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>등록된 스킬 수량</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>0</indent>
+      <string>/index</string>
+      <parameters>0 2 1 45 0 1 0 16285 0 6 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>데이터에 등록된 기술 전체 삭제(초기화)</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 1 16285 0 16286</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>1</indent>
+      <string>/index/\v[16286]/skill id</string>
+      <parameters>0 2 1 45 0 1 0 16291 0 25 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12210</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 1 16291 0 16292</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>2</indent>
+      <string>/index/\v[16286]/skill id/\v[16292]</string>
+      <parameters>0 0 1 45 0 1 0 16294 0 35 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 1 1 1 16294</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22210</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 1 16291 0 16292</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 1 16285 0 16286</parameters>
+    </EventCommand>
+  </event_commands>
+</CommonEvent>
+   

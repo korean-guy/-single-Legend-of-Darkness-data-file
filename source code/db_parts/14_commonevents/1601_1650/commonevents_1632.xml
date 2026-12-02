@@ -1,0 +1,890 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CommonEvent id="1632">
+  <name>■전직/환탈/승급 조건</name>
+  <trigger>5</trigger>
+  <switch_flag>F</switch_flag>
+  <switch_id>1</switch_id>
+  <event_commands>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3007</code>
+      <indent>0</indent>
+      <string>전    직
+환골탈태
+승    급system_new ver</string>
+      <parameters>17 1624 1604 1605 100 0 100 100 100 100 0 0 0 4096 393217 7 0 97 0 0 12</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3008</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 1 1 1624 0 0 1831 1832</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1831 0 1 0 8</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1832 0 1 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3007</code>
+      <indent>0</indent>
+      <string>system_new ver</string>
+      <parameters>65553 1621 1604 1605 100 0 100 100 100 100 0 0 0 256 327681 7 0 97 1831 1832 12</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1609 0 0 1 1604</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1610 0 0 19 2 1605 18 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1611 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11110</code>
+      <indent>0</indent>
+      <string>UI\help\select bar(very² small)</string>
+      <parameters>1622 1 1609 1610 0 100 0 1 100 100 100 100 0 0 0 0 0 1 0 0 0 0 1 2 2 20 0 7 0 97</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11610</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1612 1 0 1 1 0 0 0 0 0 1 1 1 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 1612 0 4 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>UP</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>11550</code>
+      <indent>2</indent>
+      <string />
+      <parameters>100 100 50 1 1016</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 1611 0 2 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 1611 0 1 4 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 1611 0 0 0 3</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 1612 0 1 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>DOWN</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>11550</code>
+      <indent>2</indent>
+      <string />
+      <parameters>100 100 50 1 1016</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 1611 0 1 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 1611 0 3 3 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 1611 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 1612 0 5 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>select key</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1621 3 1655</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11550</code>
+      <indent>2</indent>
+      <string />
+      <parameters>100 100 50 1 1017</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 1611 0 1 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>전직 조건 설명</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>전직을 하기 위한 조건으로서는 첫번째로
+당신의 레벨이 99(5써클)가 되어야만 가능합니다.
+전직은 단 '1번'만 가능합니다.
+중복적인 전직은 절대 할 수 없습니다.
+무도가의 경우 전직이 아닌 '환골탈태'라는
+메뉴가 있기에 그 메뉴를 이용해주세요.
+아종 계열의 직업군(아즈락, 화린 등등)은
+전직을 할 수 없는 점, 참고 바랍니다.</string>
+      <parameters>0 806 0 0 308 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 920 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>3</indent>
+      <string />
+      <parameters>1655 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>두번째 조건은 전직을 하기 위한 각 직업별 
+최대 체력(HP)조건 입니다.
+전사 : HP 110 / 도적 : HP 93
+마법사 : HP 85 / 성직자 : HP 85
+위 체력의 조건이 되지 않을 시 전직은
+성립되지 않습니다.</string>
+      <parameters>0 806 0 0 184 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 920 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>3</indent>
+      <string />
+      <parameters>1655 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>전직 방법은 위 조건을 모두 충족시킨 후
+'밀레스 신전'으로 향한 뒤 '선진'NPC에게
+말을 겁니다.
+선진의 대화 절차에 따라 진행하면 전직이
+완료됩니다. 전직을 하는 이유는 좀 더 다양한
+스킬을 사용하여 더욱 강해지기 위한 시스템
+입니다.</string>
+      <parameters>0 806 0 0 225 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 920 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>3</indent>
+      <string />
+      <parameters>1655 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>전직자는 체력/마력/레벨/써클이 모두 초기화되며
+착용하신 장비 역시 모두 벗겨집니다. 
+또 하나 전직자는 순수직업 승급자 전용 스킬/스펠을
+배울 수 없다는 점 참고 바랍니다. </string>
+      <parameters>0 806 0 0 167 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 920 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 1611 0 2 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>환골탈태 조건 설명</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>환골탈태를 하기 위한 조건으로서는 첫번째로
+당신의 레벨이 99(5써클)가 되어야만 가능합니다.
+환골탈태는 단 '1번'만 가능합니다.
+중복적인 환골탈태는 절대 할 수 없습니다.
+다른 직업일 경우 환골탈태가 아닌 '전직'이라는
+메뉴가 있기에 그 메뉴를 이용해주세요.</string>
+      <parameters>0 806 0 0 248 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 920 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>3</indent>
+      <string />
+      <parameters>1655 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>두번째 조건은 환골탈태를 하기 위한 
+최대 체력(HP) 조건입니다.
+무도가 : HP 100
+위 체력의 조건이 되지 않을 시 환골탈태는
+성립되지 않습니다.</string>
+      <parameters>0 806 0 0 137 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 920 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>3</indent>
+      <string />
+      <parameters>1655 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>환골탈태는 조건을 모두 충족시킨 후
+'밀레스 신전'으로 향한 뒤 '선진'NPC에게
+말을 겁니다.
+선진의 대화 절차에 따라 진행하면 환골탈태가
+완료됩니다. 환골탈태를 하는 이유는 몸의 근력을
+새롭게 다져 무도가 최고의 스킬인 '다라밀공'을
+배우기 위해 환골탈태를 반드시 거칩니다.</string>
+      <parameters>0 806 0 0 264 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 920 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>3</indent>
+      <string />
+      <parameters>1655 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>다라밀공이 없다면 승급 역시 불가능 합니다.
+좀 더 강한 무도가가 되기 위한 새로운 인내의
+수련이라고 보시면 됩니다.
+환골탈태자는 체력/마력/레벨/써클이 모두 
+초기화되며 착용하신 장비 역시 모두 벗겨집니다.
+참고 바랍니다.</string>
+      <parameters>0 806 0 0 215 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 920 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 1611 0 3 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>승급 조건 설명</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>승급을 하기 위한 조건으로서는 첫번째로
+당신의 레벨이 99(5써클)가 되어야만 가능하며
+준비물로는 'EXP[소형]완성형' 1개 그리고
+'EXP[소중형]완성형' 1개가 필요합니다.</string>
+      <parameters>0 806 0 0 160 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 920 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>3</indent>
+      <string />
+      <parameters>1655 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>두번째 조건은 승급을 하기 위한 각 직업별 
+최대 체력(HP)과 사용할 수 있는 스킬 조건입니다.
+전사 : HP 175 / '크래셔, 완전방어'습득
+도적 : HP 155 / '습격, 암살격'습득
+마법사 : HP 140 / '데스, 라그나로크'습득
+성직자 : HP 140 / '코마디아, 리베라토'습득
+무도가 : HP 165 / '구양신공, 다라밀공'습득
+아즈락 : HP 175 / '헬프레임, 헬저지먼트'습득
+화린 : HP 155 / '열화멸도(+5)', 흑월만도(+5),
+                 마압월도(+5)를 보유해야 함.
+위 조건이 성사되지 않을 시 승급 퀘스트를
+모두 완료하셨다 하더라도 승급이 되지 않습니다.</string>
+      <parameters>0 806 0 0 514 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 920 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>3</indent>
+      <string />
+      <parameters>1655 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>세번째로 장소 입니다. 승급을 하기 위한 장소는
+죽음의마을 던전 30층 입니다.
+죽음의마을 30층은 죽음의 마을 입구에
+\c[4]'승급이동도우미'\c[0]라는 NPC를 통해 금전을 지불
+하고 승급을 할 수 있는 장소로 바로 이동이
+가능합니다.</string>
+      <parameters>0 806 0 0 219 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 920 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>3</indent>
+      <string />
+      <parameters>1655 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>위 조건이 모두 충족될 시에 강해지기 
+위한 발판으로 승급퀘스트에 꼭 도전해
+보시길 바랍니다.</string>
+      <parameters>0 806 0 0 90 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>3</indent>
+      <string />
+      <parameters>3 920 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 1612 0 6 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>cancle</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 1614 0 0 21 4 1241647152 137441798 17189634 1179905</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11120</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1622 1 1609 1614 0 100 0 1 100 100 100 100 0 0 1 0 0 1 100 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1621 3 1655</parameters>
+    </EventCommand>
+  </event_commands>
+</CommonEvent>
+   

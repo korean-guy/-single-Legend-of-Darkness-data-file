@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CommonEvent id="1701">
+  <name>minimap frame</name>
+  <trigger>4</trigger>
+  <switch_flag>T</switch_flag>
+  <switch_id>4031</switch_id>
+  <event_commands>
+    <EventCommand>
+      <code>12010</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 4061 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>1</indent>
+      <string />
+      <parameters>16004 3 16008</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12310</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 16041 0 0 6 10001 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>0</indent>
+      <string>/banned_maps/\v[16041]</string>
+      <parameters>0 0 1 41 0 1 0 16042 0 22 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>0</indent>
+      <string />
+      <parameters>16 0 0 0 0 1 -1442707393 65854</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>세팅</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>맵 size 구하기</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3021</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 16001</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>타일셋 ID 구하기</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3021</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 5 16003</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>이미지 경로 설정</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string>minimap\\</string>
+      <parameters>1 11 12 262144 9 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>이벤트 경로 추가 처리[미사용]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>t[13] .asg "minimap\\singboard\\" .extract</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>타일셋 이름 경로에 추가</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string />
+      <parameters>257 11 12 769 9 16003 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>상층 하층 구분 추가</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string>_lower</string>
+      <parameters>0 11 0 1 6 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string>_upper</string>
+      <parameters>0 12 0 1 6 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>이미지 사용 개수</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22410</code>
+      <indent>1</indent>
+      <string>상층칩 = 1271</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22410</code>
+      <indent>1</indent>
+      <string>하층칩 = 1271</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22410</code>
+      <indent>1</indent>
+      <string>이벤트 = 1271</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22410</code>
+      <indent>1</indent>
+      <string>프레임 = 1</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22410</code>
+      <indent>1</indent>
+      <string>주인공 = 1</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22410</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22410</code>
+      <indent>1</indent>
+      <string>상층칩,하층칩,이벤트 ≒ 각각 1300장으로 계산</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22410</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22410</code>
+      <indent>1</indent>
+      <string>총 3602장</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>1000 ~ 5000</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>이미지 번호 세팅</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16004 0 0 0 1000</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>하층 5001~6300</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16005 0 0 19 1 16004 1 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>상층 6301~7600</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16006 0 0 19 1 16004 1301 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>ev 7601~8900</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16007 0 0 19 1 16004 2601 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>quest 8901 ~ 9000</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16039 0 0 19 1 16004 3901 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>player 9001</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16008 0 0 19 1 16004 4000 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>표시 좌표 세팅</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16009 0 0 0 276</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16010 0 0 0 34</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>미니맵 프레임 &amp; 플레이어 위치 출력</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>11110</code>
+      <indent>1</indent>
+      <string>minimap\background</string>
+      <parameters>16004 1 16009 16010 0 100 0 1 100 100 100 100 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 7 0 49</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11110</code>
+      <indent>1</indent>
+      <string>minimap\player</string>
+      <parameters>16008 1 16009 16010 0 100 0 1 100 100 100 100 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 7 0 49</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>1</indent>
+      <string />
+      <parameters>6 256 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>1</indent>
+      <string />
+      <parameters>16004 3 16008</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>1</indent>
+      <string />
+      <parameters>6 256 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+  </event_commands>
+</CommonEvent>
+   

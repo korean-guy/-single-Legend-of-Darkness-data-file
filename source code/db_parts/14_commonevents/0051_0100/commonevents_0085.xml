@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CommonEvent id="0085">
+  <name>수표환전</name>
+  <trigger>4</trigger>
+  <switch_flag>T</switch_flag>
+  <switch_id>3182</switch_id>
+  <event_commands>
+    <EventCommand>
+      <code>10110</code>
+      <indent>0</indent>
+      <string>LOD수표를 금전 959999전으로 환전 하시겠습니까?</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>0</indent>
+      <string />
+      <parameters>5</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>0</indent>
+      <string>네, 환전하겠습니다.</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11550</code>
+      <indent>1</indent>
+      <string>아이템1</string>
+      <parameters>100 100 50 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 0 118 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10310</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 959999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>1</indent>
+      <string>- \c[4]LOD수표\c[0]를 1개를 소모하여 \c[4]금전 959,999전\c[0]을 얻다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>1</indent>
+      <string>\c[2]※수수료 금전 5만전이 차감되어 환전됩니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>1</indent>
+      <string>※소지금이 999,999전이 되면 다시 수표로 전환됩니다.</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 4071 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>2</indent>
+      <string />
+      <parameters>20045 3 20124</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 20843 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 1791 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>0</indent>
+      <string>아니오.</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>0</indent>
+      <string />
+      <parameters>4</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 3182 0 2</parameters>
+    </EventCommand>
+  </event_commands>
+</CommonEvent>
+   

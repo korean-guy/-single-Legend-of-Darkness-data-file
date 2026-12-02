@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Troop id="1398">
+  <name>24각-2</name>
+  <members>
+    <TroopMember id="0001">
+      <enemy_id>1077</enemy_id>
+      <x>128</x>
+      <y>84</y>
+      <invisible>F</invisible>
+    </TroopMember>
+    <TroopMember id="0002">
+      <enemy_id>1079</enemy_id>
+      <x>92</x>
+      <y>60</y>
+      <invisible>F</invisible>
+    </TroopMember>
+    <TroopMember id="0003">
+      <enemy_id>1080</enemy_id>
+      <x>56</x>
+      <y>92</y>
+      <invisible>F</invisible>
+    </TroopMember>
+    <TroopMember id="0004">
+      <enemy_id>1081</enemy_id>
+      <x>84</x>
+      <y>128</y>
+      <invisible>F</invisible>
+    </TroopMember>
+    <TroopMember id="0005">
+      <enemy_id>1081</enemy_id>
+      <x>156</x>
+      <y>28</y>
+      <invisible>F</invisible>
+    </TroopMember>
+    <TroopMember id="0006">
+      <enemy_id>1076</enemy_id>
+      <x>124</x>
+      <y>136</y>
+      <invisible>F</invisible>
+    </TroopMember>
+    <TroopMember id="0007">
+      <enemy_id>1075</enemy_id>
+      <x>36</x>
+      <y>140</y>
+      <invisible>F</invisible>
+    </TroopMember>
+  </members>
+  <auto_alignment>F</auto_alignment>
+  <terrain_set />
+  <appear_randomly>F</appear_randomly>
+  <pages>
+    <TroopPage id="0001">
+      <condition>
+        <TroopPageCondition>
+          <flags>
+            <TroopPageCondition_Flags>
+              <switch_a>F</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <turn>T</turn>
+              <fatigue>F</fatigue>
+              <enemy_hp>F</enemy_hp>
+              <actor_hp>F</actor_hp>
+              <turn_enemy>F</turn_enemy>
+              <turn_actor>F</turn_actor>
+              <command_actor>F</command_actor>
+            </TroopPageCondition_Flags>
+          </flags>
+          <switch_a_id>1</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <turn_a>0</turn_a>
+          <turn_b>0</turn_b>
+          <fatigue_min>0</fatigue_min>
+          <fatigue_max>100</fatigue_max>
+          <enemy_id>0</enemy_id>
+          <enemy_hp_min>0</enemy_hp_min>
+          <enemy_hp_max>100</enemy_hp_max>
+          <actor_id>1</actor_id>
+          <actor_hp_min>0</actor_hp_min>
+          <actor_hp_max>100</actor_hp_max>
+          <turn_enemy_id>0</turn_enemy_id>
+          <turn_enemy_a>0</turn_enemy_a>
+          <turn_enemy_b>0</turn_enemy_b>
+          <turn_actor_id>1</turn_actor_id>
+          <turn_actor_a>0</turn_actor_a>
+          <turn_actor_b>0</turn_actor_b>
+          <command_actor_id>1</command_actor_id>
+          <command_id>1</command_id>
+        </TroopPageCondition>
+      </condition>
+      <event_commands>
+        <EventCommand>
+          <code>11510</code>
+          <indent>0</indent>
+          <string>어둠의전설 엔도르 지하유적</string>
+          <parameters>0 100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>0</indent>
+          <string>- 나뭇잎병정군 - x 2    - 병정개미군 -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>- 보로보로 -            - 보로보로냥 -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>- 특수부대군 - x 2</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>AB : 28~32 / HP : 4505 ~ 4913 / \c[4]취약속성 : 암(75%)</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>13130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 0 55</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>13130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>2 0 55</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>13130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>4 0 55</parameters>
+        </EventCommand>
+      </event_commands>
+    </TroopPage>
+    <TroopPage id="0002">
+      <condition>
+        <TroopPageCondition>
+          <flags>
+            <TroopPageCondition_Flags>
+              <switch_a>F</switch_a>
+              <switch_b>F</switch_b>
+              <variable>T</variable>
+              <turn>F</turn>
+              <fatigue>F</fatigue>
+              <enemy_hp>F</enemy_hp>
+              <actor_hp>F</actor_hp>
+              <turn_enemy>F</turn_enemy>
+              <turn_actor>F</turn_actor>
+              <command_actor>F</command_actor>
+            </TroopPageCondition_Flags>
+          </flags>
+          <switch_a_id>1</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <turn_a>0</turn_a>
+          <turn_b>0</turn_b>
+          <fatigue_min>0</fatigue_min>
+          <fatigue_max>100</fatigue_max>
+          <enemy_id>0</enemy_id>
+          <enemy_hp_min>0</enemy_hp_min>
+          <enemy_hp_max>100</enemy_hp_max>
+          <actor_id>1</actor_id>
+          <actor_hp_min>0</actor_hp_min>
+          <actor_hp_max>100</actor_hp_max>
+          <turn_enemy_id>0</turn_enemy_id>
+          <turn_enemy_a>0</turn_enemy_a>
+          <turn_enemy_b>0</turn_enemy_b>
+          <turn_actor_id>1</turn_actor_id>
+          <turn_actor_a>0</turn_actor_a>
+          <turn_actor_b>0</turn_actor_b>
+          <command_actor_id>1</command_actor_id>
+          <command_id>1</command_id>
+        </TroopPageCondition>
+      </condition>
+      <event_commands>
+        <EventCommand>
+          <code>1005</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1476</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>1005</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1474</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>1005</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1475</parameters>
+        </EventCommand>
+      </event_commands>
+    </TroopPage>
+  </pages>
+</Troop>
+   
