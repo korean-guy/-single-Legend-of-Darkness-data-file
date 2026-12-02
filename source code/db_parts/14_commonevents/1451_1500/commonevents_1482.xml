@@ -1,333 +1,105 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CommonEvent id="1482">
-  <name>신식전투시스템(몹)</name>
-  <trigger>5</trigger>
+  <name>혈곡쇄도+1 오류</name>
+  <trigger>4</trigger>
   <switch_flag>F</switch_flag>
   <switch_id>1</switch_id>
   <event_commands>
     <EventCommand>
-      <code>12410</code>
+      <code>12010</code>
       <indent>0</indent>
-      <string>fixed top-row enemy HP/state UI; slots 1-8</string>
+      <string />
+      <parameters>4 3108 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 0 3104 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>10220</code>
+      <code>22010</code>
       <indent>0</indent>
       <string />
-      <parameters>0 1068 0 0 0 20</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>0</indent>
-      <string>register immediate cleanup when the last visible enemy dies</string>
       <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>3012</code>
-      <indent>0</indent>
-      <string />
-      <parameters>4 0 0 0 1051</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12210</code>
-      <indent>0</indent>
-      <string />
-      <parameters>1 1 1051 0 1052</parameters>
     </EventCommand>
     <EventCommand>
       <code>12010</code>
       <indent>1</indent>
       <string />
-      <parameters>1 1052 0 8 4 0</parameters>
+      <parameters>4 3107 0 0 0 1</parameters>
     </EventCommand>
     <EventCommand>
-      <code>12410</code>
+      <code>10320</code>
       <indent>2</indent>
-      <string>assign and clear this slot's picture block</string>
+      <string />
+      <parameters>1 0 3104 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>10220</code>
-      <indent>2</indent>
+      <code>22010</code>
+      <indent>1</indent>
       <string />
-      <parameters>0 1056 0 0 1 1052</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>2</indent>
-      <string />
-      <parameters>0 1056 0 3 0 12</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>2</indent>
-      <string />
-      <parameters>0 1056 0 1 0 601</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>2</indent>
-      <string />
-      <parameters>0 1058 0 0 1 1056</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>2</indent>
-      <string />
-      <parameters>0 1066 0 0 1 1056</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>2</indent>
-      <string />
-      <parameters>0 1066 0 1 0 11</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>2</indent>
-      <string>read current slot visibility and HP</string>
       <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>3012</code>
-      <indent>2</indent>
-      <string />
-      <parameters>3 3 1 1052 1071</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>2</indent>
-      <string />
-      <parameters>0 1053 0 0 8 1052 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>2</indent>
-      <string />
-      <parameters>0 1054 0 0 8 1052 2 1</parameters>
     </EventCommand>
     <EventCommand>
       <code>12010</code>
       <indent>2</indent>
       <string />
-      <parameters>1 1076 0 1 0 0</parameters>
+      <parameters>4 3106 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>3</indent>
+      <string />
+      <parameters>1 0 3104 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
     </EventCommand>
     <EventCommand>
       <code>12010</code>
       <indent>3</indent>
       <string />
-      <parameters>1 1053 0 0 3 0</parameters>
+      <parameters>4 3105 0 0 0 1</parameters>
     </EventCommand>
     <EventCommand>
-      <code>12410</code>
-      <indent>4</indent>
-      <string>fixed position: x=15+slot*38, y=8</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
+      <code>10320</code>
       <indent>4</indent>
       <string />
-      <parameters>0 1071 0 0 1 1052</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>4</indent>
-      <string />
-      <parameters>0 1071 0 3 0 38</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>4</indent>
-      <string />
-      <parameters>0 1071 0 1 0 15</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>4</indent>
-      <string />
-      <parameters>0 1072 0 0 0 8</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>4</indent>
-      <string>HP frame = ((HP*100)/MaxHP)/4+1</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>4</indent>
-      <string />
-      <parameters>0 1055 0 0 1 1053</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>4</indent>
-      <string />
-      <parameters>0 1055 0 3 0 100</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>4</indent>
-      <string />
-      <parameters>0 1055 0 4 1 1054</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>4</indent>
-      <string />
-      <parameters>0 1055 0 4 0 4</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>4</indent>
-      <string />
-      <parameters>0 1055 0 1 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>11110</code>
-      <indent>4</indent>
-      <string>UI\gauge\hp bar 26</string>
-      <parameters>1056 1 1071 1072 0 100 1068 1 100 100 100 100 1 0 0 0 0 1 0 0 0 1 1 26 1 1055 0 0 2 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>4</indent>
-      <string />
-      <parameters>0 1056 0 1 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>4</indent>
-      <string>reset and rebuild this enemy's state text</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>3020</code>
-      <indent>4</indent>
-      <string />
-      <parameters>0 1005 0 0 0 0 0</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>3020</code>
-      <indent>4</indent>
-      <string />
-      <parameters>0 1006 0 0 0 0 0</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>3012</code>
-      <indent>4</indent>
-      <string />
-      <parameters>3 1 1 1052 1301</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>4</indent>
-      <string>get states data</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>12210</code>
-      <indent>4</indent>
-      <string />
-      <parameters>1 1 1301 0 1057</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12010</code>
-      <indent>5</indent>
-      <string />
-      <parameters>1 1057 0 0 0 0</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>6</indent>
-      <string>reset variable</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>3020</code>
-      <indent>6</indent>
-      <string />
-      <parameters>0 1005 0 0 0 0 0</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>3020</code>
-      <indent>6</indent>
-      <string />
-      <parameters>0 1006 0 0 0 0 0</parameters>
+      <parameters>1 0 3104 0 1</parameters>
     </EventCommand>
     <EventCommand>
       <code>10</code>
-      <indent>6</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>22011</code>
-      <indent>5</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>5</indent>
-      <string />
-      <parameters>0 1057 0 1 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12010</code>
-      <indent>5</indent>
-      <string />
-      <parameters>16 0 0 0 0 0 36702266 34080021 16843809</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>3020</code>
-      <indent>6</indent>
-      <string />
-      <parameters>256 1005 0 768 7 1057 0</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>3020</code>
-      <indent>6</indent>
-      <string />
-      <parameters>16 1006 0 2305 1005 0 2</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10</code>
-      <indent>6</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>22011</code>
-      <indent>5</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>10</code>
-      <indent>5</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>22210</code>
       <indent>4</indent>
       <string />
-      <parameters>1 1 1301 0 1057</parameters>
+      <parameters />
     </EventCommand>
     <EventCommand>
-      <code>10220</code>
-      <indent>4</indent>
+      <code>22010</code>
+      <indent>3</indent>
       <string />
-      <parameters>0 1072 0 1 0 10</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>3007</code>
-      <indent>4</indent>
-      <string>\t[1006]system_nGalmuri7 Regular</string>
-      <parameters>4113 1056 1071 1072 100 1068 100 100 100 100 0 0 0 69632 262145 0 2 2 0 0 10</parameters>
+      <parameters />
     </EventCommand>
     <EventCommand>
       <code>10</code>
@@ -354,36 +126,6 @@
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>12410</code>
-      <indent>2</indent>
-      <string>erase this slot only when HP is zero or below</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>12010</code>
-      <indent>2</indent>
-      <string />
-      <parameters>1 1053 0 0 2 0</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>11130</code>
-      <indent>3</indent>
-      <string />
-      <parameters>1058 3 1066</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10</code>
-      <indent>3</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>22011</code>
-      <indent>2</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
       <code>10</code>
       <indent>2</indent>
       <string />
@@ -396,42 +138,6 @@
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>22210</code>
-      <indent>0</indent>
-      <string />
-      <parameters>1 1 1051 0 1052</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12010</code>
-      <indent>0</indent>
-      <string />
-      <parameters>1 1051 0 8 4 0</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 20414 0 0 1 1051</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 20414 0 3 0 12</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 20414 0 1 0 601</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>11130</code>
-      <indent>1</indent>
-      <string />
-      <parameters>20414 1 700</parameters>
-    </EventCommand>
-    <EventCommand>
       <code>10</code>
       <indent>1</indent>
       <string />
@@ -439,12 +145,6 @@
     </EventCommand>
     <EventCommand>
       <code>22011</code>
-      <indent>0</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>11410</code>
       <indent>0</indent>
       <string />
       <parameters />
