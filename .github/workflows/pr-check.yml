@@ -1,8 +1,9 @@
 name: PR Data Validation
 
 on:
-  pull_request:
-    types: [opened, edited, synchronize, reopened]
+  push:
+    branches-ignore:
+      - 'main'
     paths:
       - '.github/workflows/pr-check.yml'
       - 'source code/db_parts/**'
