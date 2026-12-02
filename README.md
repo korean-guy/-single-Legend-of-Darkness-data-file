@@ -1,5 +1,5 @@
 # 최신 릴리즈 바로가기
-## [최신 릴리즈(Latest Release) 다운로드 바로가기](https://github.com/korean-guy/Legend-of-Darkness-data/releases/tag/latest)
+## [최신 릴리즈 다운로드](https://github.com/korean-guy/Legend-of-Darkness-data/releases/tag/latest)
 
 # RPG Maker 2003 공동 편집 자동화 가이드
 
