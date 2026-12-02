@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CommonEvent id="1828">
+  <name>구매 처리</name>
+  <trigger>5</trigger>
+  <switch_flag>F</switch_flag>
+  <switch_id>1</switch_id>
+  <event_commands>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>화폐 보유량 확인</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>화폐 정보</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>0</indent>
+      <string>/shops/\v[20501]/\v[20502]/list/\v[20806]/currency</string>
+      <parameters>0 0 1 151 0 1 0 20841 0 50 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>0</indent>
+      <string>/currencies/\v[20841]/item_id</string>
+      <parameters>0 0 1 151 0 1 0 20504 0 29 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>가격 정보</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>0</indent>
+      <string>/shops/\v[20501]/\v[20502]/list/\v[20806]/price</string>
+      <parameters>0 0 1 151 0 1 0 20840 0 47 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 20504 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>기본 화폐</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 20840 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>정보가 없으면 DB가격 불러오기</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>2</indent>
+      <string />
+      <parameters>16 76 0 256 20807 4 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>2</indent>
+      <string>/items/\t[76]/price</string>
+      <parameters>0 0 1 50 0 1 0 20840 0 19 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>16 0 0 0 0 1 17190459 34078721 20840</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 1830 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>보유 화폐 부족</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>2</indent>
+      <string>보유한 \c[4]금액\c[0]이 \c[2]부족\c[0] 합니다.</string>
+      <parameters>0 806 0 262144 46 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 1797 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>2</indent>
+      <string />
+      <parameters>20157 3 20159</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>특수 화폐</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>16 0 0 0 0 1 33639995 1343750664 34078721 20840</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 1830 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>보유 화폐 부족</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>2</indent>
+      <string />
+      <parameters>256 155 0 768 2 20504 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>2</indent>
+      <string>보유한 \c[4]\t[155]\c[0]이(가) \c[2]부족\c[0] 합니다.</string>
+      <parameters>0 806 0 262144 53 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 1797 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11130</code>
+      <indent>2</indent>
+      <string />
+      <parameters>20157 3 20159</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+  </event_commands>
+</CommonEvent>
+   

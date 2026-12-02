@@ -1,0 +1,1144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CommonEvent id="1734">
+  <name>장비 착용 제한</name>
+  <trigger>5</trigger>
+  <switch_flag>F</switch_flag>
+  <switch_id>1</switch_id>
+  <event_commands>
+    <EventCommand>
+      <code>10210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 4030 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>json 파서 오류 방지용</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 4064 1 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12310</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1729 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>이름 초기화</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 51 53 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>무기→방패→갑옷→투구→악세사리 순서로 체크</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 0 5 0 16226</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>16 0 0 0 0 0 36702271 34094941 81762</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 16227 0 0 21 3 1560424456 1644300351 63</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>2</indent>
+      <string>/\v[16227]/slots</string>
+      <parameters>0 0 1 43 0 1 0 16231 0 16 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>2</indent>
+      <string>/\v[16227]/level</string>
+      <parameters>0 0 1 43 0 1 0 16232 0 16 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>2</indent>
+      <string>/\v[16227]/promotion cert</string>
+      <parameters>0 0 1 43 0 1 0 16233 0 25 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>2</indent>
+      <string>/\v[16227]/need S.W.</string>
+      <parameters>0 0 1 43 0 1 0 16241 0 20 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>2</indent>
+      <string>/\v[16227]/need item</string>
+      <parameters>0 0 1 43 0 1 0 16242 0 20 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>2</indent>
+      <string />
+      <parameters>256 51 0 768 2 16227 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>비승급 장비 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 16233 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>레벨 제한(2차 승급 증표 보유중이면 통과)</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>16 0 0 0 0 0 55459393 16843010 1744963584 21903935 18546946 256</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>해당 부위 장비 해제</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3019</code>
+      <indent>4</indent>
+      <string />
+      <parameters>48 10450 10 5 0 1 1 1 16231 0 4096</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>4</indent>
+      <string>\c[9]\t[51]\c[0]은(는) \c[4]LV \v[16232]\c[0]부터 작용 가능합니다.</string>
+      <parameters>0 806 0 262144 66 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>4</indent>
+      <string />
+      <parameters>0 1728 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12120</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>승급 장비 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 16233 0 1 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>승급 증표 보유 여부</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>4 26 1 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>해당 부위 장비 해제</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3019</code>
+      <indent>4</indent>
+      <string />
+      <parameters>48 10450 10 5 0 1 1 1 16231 0 4096</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>4</indent>
+      <string>\c[9]\t[51]\c[0]은(는) \c[4]승급자\c[0]부터 작용 가능합니다.</string>
+      <parameters>0 806 0 262144 60 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>4</indent>
+      <string />
+      <parameters>0 1728 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12120</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>2차 승급 장비 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 16233 0 2 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>AB 제한(2차 승급은 직업으로 필터링 / 2차승급증표 검증 불필요)</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>16 0 0 0 0 0 33771070 65793 1063780872</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>해당 부위 장비 해제</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3019</code>
+      <indent>4</indent>
+      <string />
+      <parameters>48 10450 10 5 0 1 1 1 16231 0 4096</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>4</indent>
+      <string>\c[9]\t[51]\c[0]은(는) \c[4]AB \v[16232]\c[0]부터 작용 가능합니다.</string>
+      <parameters>0 806 0 262144 66 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>4</indent>
+      <string />
+      <parameters>0 1728 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12120</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>필요 스킬 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>배열 개수 만큼 반복 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>2</indent>
+      <string>/\v[16227]/skill groups</string>
+      <parameters>0 2 1 43 0 1 0 16234 0 23 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12210</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 1 16234 0 16235</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 16239 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>배열 개수 만큼 반복 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>3</indent>
+      <string>/\v[16227]/skill groups/\v[16235]</string>
+      <parameters>0 2 1 43 0 1 0 16236 0 33 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12210</code>
+      <indent>3</indent>
+      <string />
+      <parameters>1 1 16236 0 16237</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>4</indent>
+      <string>/\v[16227]/skill groups/\v[16235]/\v[16237]</string>
+      <parameters>0 0 1 43 0 1 0 16238 0 43 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1 16237 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>5</indent>
+      <string>그룹 대표 스킬(최소조건 출력용)</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 16240 0 0 1 16238</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1 16238 0 0 5 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>5</indent>
+      <string>필요 스킬 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>5</indent>
+      <string>스킬 보유 상태 저장 주소 v[10000 + 스킬ID]</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>5</indent>
+      <string />
+      <parameters>16 0 0 0 0 0 36702271 34088720 81774</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>6</indent>
+      <string>하나라도 보유중이면 통과 플래그</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>6</indent>
+      <string />
+      <parameters>0 16239 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22210</code>
+      <indent>3</indent>
+      <string />
+      <parameters>1 1 16236 0 16237</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>필요스킬 조건 불충족시 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>16 0 0 0 0 0 1862404154 319</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1 16240 0 0 5 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>5</indent>
+      <string>해당 부위 장비 해제</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3019</code>
+      <indent>5</indent>
+      <string />
+      <parameters>48 10450 10 5 0 1 1 1 16231 0 4096</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>5</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>5</indent>
+      <string>스킬 이름 출력 처리(그림 문자 제거)</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>5</indent>
+      <string />
+      <parameters>256 52 0 768 1 16240 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>5</indent>
+      <string />
+      <parameters>16 52 0 3328 52 0 2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>5</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>5</indent>
+      <string>\c[9]\t[51]\c[0]은(는) \c[4]\t[52]\c[0]을(를) 배워야 착용 가능 합니다.</string>
+      <parameters>0 806 0 262144 70 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 1728 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12120</code>
+      <indent>5</indent>
+      <string />
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>5</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22210</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 1 16234 0 16235</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>필요 스위치 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>스위치 번호 별 스킬이름 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>내용이 많아지면 분기 처리 필요</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 16241 0 1943 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>크래셔</string>
+      <parameters>0 53 0 0 6 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 16241 0 1944 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>3</indent>
+      <string>암살격</string>
+      <parameters>0 53 0 0 6 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>일부 스킬은 스위치 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 16241 0 0 5 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>스위치가 지정되어 있을때만 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>13 16241 1 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>해당 부위 장비 해제</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3019</code>
+      <indent>4</indent>
+      <string />
+      <parameters>48 10450 10 5 0 1 1 1 16231 0 4096</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>4</indent>
+      <string>\c[9]\t[51]\c[0]은(는) \c[4]\t[53]\c[0]을(를) 배워야 착용 가능 합니다.</string>
+      <parameters>0 806 0 262144 70 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>4</indent>
+      <string />
+      <parameters>0 1728 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12120</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>필요 아이템 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>아이템 필요 조건 현재 단일항목(item ID : 887)</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>아이템 조건 추가 시 수정 필요</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>일부 스킬은 스위치 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 16242 0 0 5 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>아이템 ID가 존재 할 때만 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>4 16242 1 1 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>해당 부위 장비 해제</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3019</code>
+      <indent>4</indent>
+      <string />
+      <parameters>48 10450 10 5 0 1 1 1 16231 0 4096</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>4</indent>
+      <string>\c[9]\t[51]\c[0]은(는) \c[4]백색의 용사 퀘스트\c[0]를 완료 해야 착용 가능 합니다.</string>
+      <parameters>0 806 0 262144 81 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>4</indent>
+      <string />
+      <parameters>0 1728 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12120</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>4</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12110</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 16221 0 0 5 1 10 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 16222 0 0 5 1 11 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 16223 0 0 5 1 12 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 16224 0 0 5 1 13 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 16225 0 0 5 1 14 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 0 5 0 16226</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1735 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1737 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 4030 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 256 0</parameters>
+    </EventCommand>
+  </event_commands>
+</CommonEvent>
+   

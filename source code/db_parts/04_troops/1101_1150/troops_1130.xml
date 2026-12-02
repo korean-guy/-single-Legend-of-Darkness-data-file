@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Troop id="1130">
+  <name>적들의기습(29)-2</name>
+  <members>
+    <TroopMember id="0001">
+      <enemy_id>980</enemy_id>
+      <x>128</x>
+      <y>84</y>
+      <invisible>F</invisible>
+    </TroopMember>
+    <TroopMember id="0002">
+      <enemy_id>982</enemy_id>
+      <x>104</x>
+      <y>140</y>
+      <invisible>F</invisible>
+    </TroopMember>
+    <TroopMember id="0003">
+      <enemy_id>984</enemy_id>
+      <x>68</x>
+      <y>72</y>
+      <invisible>F</invisible>
+    </TroopMember>
+    <TroopMember id="0004">
+      <enemy_id>986</enemy_id>
+      <x>84</x>
+      <y>28</y>
+      <invisible>T</invisible>
+    </TroopMember>
+    <TroopMember id="0005">
+      <enemy_id>985</enemy_id>
+      <x>52</x>
+      <y>136</y>
+      <invisible>F</invisible>
+    </TroopMember>
+    <TroopMember id="0006">
+      <enemy_id>981</enemy_id>
+      <x>124</x>
+      <y>100</y>
+      <invisible>T</invisible>
+    </TroopMember>
+  </members>
+  <auto_alignment>F</auto_alignment>
+  <terrain_set />
+  <appear_randomly>F</appear_randomly>
+  <pages>
+    <TroopPage id="0001">
+      <condition>
+        <TroopPageCondition>
+          <flags>
+            <TroopPageCondition_Flags>
+              <switch_a>F</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <turn>T</turn>
+              <fatigue>F</fatigue>
+              <enemy_hp>F</enemy_hp>
+              <actor_hp>F</actor_hp>
+              <turn_enemy>F</turn_enemy>
+              <turn_actor>F</turn_actor>
+              <command_actor>F</command_actor>
+            </TroopPageCondition_Flags>
+          </flags>
+          <switch_a_id>1</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <turn_a>0</turn_a>
+          <turn_b>0</turn_b>
+          <fatigue_min>0</fatigue_min>
+          <fatigue_max>100</fatigue_max>
+          <enemy_id>0</enemy_id>
+          <enemy_hp_min>0</enemy_hp_min>
+          <enemy_hp_max>100</enemy_hp_max>
+          <actor_id>1</actor_id>
+          <actor_hp_min>0</actor_hp_min>
+          <actor_hp_max>100</actor_hp_max>
+          <turn_enemy_id>0</turn_enemy_id>
+          <turn_enemy_a>0</turn_enemy_a>
+          <turn_enemy_b>0</turn_enemy_b>
+          <turn_actor_id>1</turn_actor_id>
+          <turn_actor_a>0</turn_actor_a>
+          <turn_actor_b>0</turn_actor_b>
+          <command_actor_id>1</command_actor_id>
+          <command_id>1</command_id>
+        </TroopPageCondition>
+      </condition>
+      <event_commands>
+        <EventCommand>
+          <code>11510</code>
+          <indent>0</indent>
+          <string>어둠의전설 적룡굴</string>
+          <parameters>0 100 100 50</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>0</indent>
+          <string>- 그랜드블루오피온 -        - 와이젠 -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>- 볼케이노골렘 -        - 서펜트바룬스 -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>Lv : 99</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>20110</code>
+          <indent>0</indent>
+          <string>HP : 5070 ~ 5528       \c[4]취약속성 : 빛</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>13130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 0 55</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>13130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>2 0 55</parameters>
+        </EventCommand>
+      </event_commands>
+    </TroopPage>
+    <TroopPage id="0002">
+      <condition>
+        <TroopPageCondition>
+          <flags>
+            <TroopPageCondition_Flags>
+              <switch_a>F</switch_a>
+              <switch_b>F</switch_b>
+              <variable>T</variable>
+              <turn>F</turn>
+              <fatigue>F</fatigue>
+              <enemy_hp>F</enemy_hp>
+              <actor_hp>F</actor_hp>
+              <turn_enemy>F</turn_enemy>
+              <turn_actor>F</turn_actor>
+              <command_actor>F</command_actor>
+            </TroopPageCondition_Flags>
+          </flags>
+          <switch_a_id>1</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <turn_a>0</turn_a>
+          <turn_b>0</turn_b>
+          <fatigue_min>0</fatigue_min>
+          <fatigue_max>100</fatigue_max>
+          <enemy_id>0</enemy_id>
+          <enemy_hp_min>0</enemy_hp_min>
+          <enemy_hp_max>100</enemy_hp_max>
+          <actor_id>1</actor_id>
+          <actor_hp_min>0</actor_hp_min>
+          <actor_hp_max>100</actor_hp_max>
+          <turn_enemy_id>0</turn_enemy_id>
+          <turn_enemy_a>0</turn_enemy_a>
+          <turn_enemy_b>0</turn_enemy_b>
+          <turn_actor_id>1</turn_actor_id>
+          <turn_actor_a>0</turn_actor_a>
+          <turn_actor_b>0</turn_actor_b>
+          <command_actor_id>1</command_actor_id>
+          <command_id>1</command_id>
+        </TroopPageCondition>
+      </condition>
+      <event_commands>
+        <EventCommand>
+          <code>1005</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1476</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>1005</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1474</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>1005</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1475</parameters>
+        </EventCommand>
+      </event_commands>
+    </TroopPage>
+    <TroopPage id="0003">
+      <condition>
+        <TroopPageCondition>
+          <flags>
+            <TroopPageCondition_Flags>
+              <switch_a>F</switch_a>
+              <switch_b>F</switch_b>
+              <variable>F</variable>
+              <turn>T</turn>
+              <fatigue>F</fatigue>
+              <enemy_hp>F</enemy_hp>
+              <actor_hp>F</actor_hp>
+              <turn_enemy>F</turn_enemy>
+              <turn_actor>F</turn_actor>
+              <command_actor>F</command_actor>
+            </TroopPageCondition_Flags>
+          </flags>
+          <switch_a_id>1</switch_a_id>
+          <switch_b_id>1</switch_b_id>
+          <variable_id>1</variable_id>
+          <variable_value>0</variable_value>
+          <turn_a>0</turn_a>
+          <turn_b>4</turn_b>
+          <fatigue_min>0</fatigue_min>
+          <fatigue_max>100</fatigue_max>
+          <enemy_id>0</enemy_id>
+          <enemy_hp_min>0</enemy_hp_min>
+          <enemy_hp_max>100</enemy_hp_max>
+          <actor_id>1</actor_id>
+          <actor_hp_min>0</actor_hp_min>
+          <actor_hp_max>100</actor_hp_max>
+          <turn_enemy_id>0</turn_enemy_id>
+          <turn_enemy_a>0</turn_enemy_a>
+          <turn_enemy_b>0</turn_enemy_b>
+          <turn_actor_id>1</turn_actor_id>
+          <turn_actor_a>0</turn_actor_a>
+          <turn_actor_b>0</turn_actor_b>
+          <command_actor_id>1</command_actor_id>
+          <command_id>1</command_id>
+        </TroopPageCondition>
+      </condition>
+      <event_commands>
+        <EventCommand>
+          <code>11550</code>
+          <indent>0</indent>
+          <string>공격2</string>
+          <parameters>100 80 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11040</code>
+          <indent>0</indent>
+          <string />
+          <parameters>31 31 31 31 2 1 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>UI\Monster Ment\적들의-추가-기습</string>
+          <parameters>402 0 160 120 256 100 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>UI\Monster Ment\적들의-추가-기습</string>
+          <parameters>402 0 160 120 256 110 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>UI\Monster Ment\적들의-추가-기습</string>
+          <parameters>402 0 160 120 256 120 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>UI\Monster Ment\적들의-추가-기습</string>
+          <parameters>402 0 160 120 256 130 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>0</indent>
+          <string>붕괴시작</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>0</indent>
+          <string>전격1</string>
+          <parameters>80 70 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>UI\Monster Ment\적들의-추가-기습</string>
+          <parameters>402 0 154 118 256 133 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>UI\Monster Ment\적들의-추가-기습</string>
+          <parameters>402 0 167 122 256 128 10 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>UI\Monster Ment\적들의-추가-기습</string>
+          <parameters>402 0 156 116 256 136 25 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11040</code>
+          <indent>0</indent>
+          <string />
+          <parameters>31 31 31 31 2 1 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>UI\Monster Ment\적들의-추가-기습</string>
+          <parameters>402 0 165 124 256 142 50 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>UI\Monster Ment\적들의-추가-기습</string>
+          <parameters>402 0 158 119 256 150 75 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11110</code>
+          <indent>0</indent>
+          <string>UI\Monster Ment\적들의-추가-기습</string>
+          <parameters>402 0 158 119 256 160 100 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 97</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>0</indent>
+          <string />
+          <parameters>1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11130</code>
+          <indent>0</indent>
+          <string />
+          <parameters>402 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>11550</code>
+          <indent>0</indent>
+          <string>암흑3</string>
+          <parameters>100 100 50 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>13150</code>
+          <indent>0</indent>
+          <string />
+          <parameters>5</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>13150</code>
+          <indent>0</indent>
+          <string />
+          <parameters>4</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>13150</code>
+          <indent>0</indent>
+          <string />
+          <parameters>3</parameters>
+        </EventCommand>
+      </event_commands>
+    </TroopPage>
+  </pages>
+</Troop>
+   

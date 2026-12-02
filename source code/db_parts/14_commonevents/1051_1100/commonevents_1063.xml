@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CommonEvent id="1063">
+  <name>편지가들어있는병</name>
+  <trigger>4</trigger>
+  <switch_flag>T</switch_flag>
+  <switch_id>1507</switch_id>
+  <event_commands>
+    <EventCommand>
+      <code>11550</code>
+      <indent>0</indent>
+      <string>아이템1</string>
+      <parameters>100 100 50 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>0</indent>
+      <string>- '\c[4]병속의편지\c[0]'를 얻다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 0 2737 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 0 2736 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1507 1507 2</parameters>
+    </EventCommand>
+  </event_commands>
+</CommonEvent>
+   

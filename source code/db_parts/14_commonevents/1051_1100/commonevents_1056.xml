@@ -1,0 +1,1300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CommonEvent id="1056">
+  <name>승급교환키트</name>
+  <trigger>4</trigger>
+  <switch_flag>T</switch_flag>
+  <switch_id>1403</switch_id>
+  <event_commands>
+    <EventCommand>
+      <code>10110</code>
+      <indent>0</indent>
+      <string>- 당신의 성별을 선택해주십시오. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>0</indent>
+      <string>남성/여성/취소</string>
+      <parameters>5</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>0</indent>
+      <string>남성</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>1</indent>
+      <string>- 장비 성별 교환을 위해 갑옷과 투구를</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>1</indent>
+      <string>해제 하겠습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10450</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 1 1 2 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10450</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 1 1 3 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>4 28 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10630</code>
+      <indent>2</indent>
+      <string>어둠의전설 주인공 알몸</string>
+      <parameters>1 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>2</indent>
+      <string>- 당신의 직업을 선택해주십시오. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12110</code>
+      <indent>2</indent>
+      <string />
+      <parameters>30</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>2</indent>
+      <string>전사/도적/마법사/다음 -&gt;</string>
+      <parameters>5</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string>전사</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>3</indent>
+      <string>- 전사의상은 공용의상이라 교환이 되지 않습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string>도적</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>3</indent>
+      <string>- 당신의 의상 성별을 교환하시겠습니까? -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>3</indent>
+      <string>예/아니오</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>예</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>4 2222 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>- 의상이 교환되었습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>5</indent>
+      <string />
+      <parameters>1 0 2222 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 0 2221 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>- 의상이 존재하지 않습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>아니오</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string>마법사</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>3</indent>
+      <string>- 당신의 의상 성별을 교환하시겠습니까? -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>3</indent>
+      <string>예/아니오</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>예</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>4 2227 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>- 의상이 교환되었습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>5</indent>
+      <string />
+      <parameters>1 0 2227 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 0 2225 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>- 의상이 존재하지 않습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>아니오</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string>다음 -&gt;</string>
+      <parameters>3</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>3</indent>
+      <string>성직자/무도가/이전으로/취소</string>
+      <parameters>5</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>성직자</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>4</indent>
+      <string>- 당신의 의상 성별을 교환하시겠습니까? -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>4</indent>
+      <string>예/아니오</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>4</indent>
+      <string>예</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>5</indent>
+      <string />
+      <parameters>4 2232 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>6</indent>
+      <string>- 의상이 교환되었습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>6</indent>
+      <string />
+      <parameters>1 0 2232 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>6</indent>
+      <string />
+      <parameters>0 0 2230 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>6</indent>
+      <string>- 의상이 존재하지 않습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>4</indent>
+      <string>아니오</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>무도가</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>4</indent>
+      <string>- 당신의 의상 성별을 교환하시겠습니까? -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>4</indent>
+      <string>예/아니오</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>4</indent>
+      <string>예</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>5</indent>
+      <string />
+      <parameters>4 2236 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>6</indent>
+      <string>- 의상이 교환되었습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>6</indent>
+      <string />
+      <parameters>1 0 2236 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>6</indent>
+      <string />
+      <parameters>0 0 2235 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>6</indent>
+      <string>- 의상이 존재하지 않습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>4</indent>
+      <string>아니오</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>이전으로</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12120</code>
+      <indent>4</indent>
+      <string />
+      <parameters>30</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>취소</string>
+      <parameters>3</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string />
+      <parameters>4</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string />
+      <parameters>4</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>2</indent>
+      <string>- 당신은 남성이 아닙니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>0</indent>
+      <string>여성</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>4 29 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10630</code>
+      <indent>2</indent>
+      <string>어둠의전설 주인공 알몸</string>
+      <parameters>1 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>2</indent>
+      <string>- 당신의 직업을 선택해주십시오. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12110</code>
+      <indent>2</indent>
+      <string />
+      <parameters>31</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>2</indent>
+      <string>전사/도적/마법사/다음 -&gt;</string>
+      <parameters>5</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string>전사</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>3</indent>
+      <string>- 전사의상은 공용의상이라 교환이 되지 않습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string>도적</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>3</indent>
+      <string>- 당신의 의상 성별을 교환하시겠습니까? -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>3</indent>
+      <string>예/아니오</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>예</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>4 2221 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>- 의상이 교환되었습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 0 2222 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>5</indent>
+      <string />
+      <parameters>1 0 2221 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>- 의상이 존재하지 않습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>아니오</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string>마법사</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>3</indent>
+      <string>- 당신의 의상 성별을 교환하시겠습니까? -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>3</indent>
+      <string>예/아니오</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>예</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>4 2225 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>- 의상이 교환되었습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 0 2227 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>5</indent>
+      <string />
+      <parameters>1 0 2225 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>5</indent>
+      <string>- 의상이 존재하지 않습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>아니오</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string>다음 -&gt;</string>
+      <parameters>3</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>3</indent>
+      <string>성직자/무도가/이전으로/취소</string>
+      <parameters>5</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>성직자</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>4</indent>
+      <string>- 당신의 의상 성별을 교환하시겠습니까? -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>4</indent>
+      <string>예/아니오</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>4</indent>
+      <string>예</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>5</indent>
+      <string />
+      <parameters>4 2230 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>6</indent>
+      <string>- 의상이 교환되었습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>6</indent>
+      <string />
+      <parameters>0 0 2232 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>6</indent>
+      <string />
+      <parameters>0 0 2232 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>6</indent>
+      <string>- 의상이 존재하지 않습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>4</indent>
+      <string>아니오</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>무도가</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>4</indent>
+      <string>- 당신의 의상 성별을 교환하시겠습니까? -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10140</code>
+      <indent>4</indent>
+      <string>예/아니오</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>4</indent>
+      <string>예</string>
+      <parameters>0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>5</indent>
+      <string />
+      <parameters>4 2235 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>6</indent>
+      <string>- 의상이 교환되었습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>6</indent>
+      <string />
+      <parameters>1 0 2235 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>6</indent>
+      <string />
+      <parameters>0 0 2236 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>6</indent>
+      <string>- 의상이 존재하지 않습니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>4</indent>
+      <string>아니오</string>
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>이전으로</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12120</code>
+      <indent>4</indent>
+      <string />
+      <parameters>31</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string>취소</string>
+      <parameters>3</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>3</indent>
+      <string />
+      <parameters>4</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>2</indent>
+      <string />
+      <parameters>4</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>2</indent>
+      <string>- 당신은 여성이 아닙니다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>0</indent>
+      <string>취소</string>
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20140</code>
+      <indent>0</indent>
+      <string />
+      <parameters>4</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20141</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 1403 1403 2</parameters>
+    </EventCommand>
+  </event_commands>
+</CommonEvent>
+   
