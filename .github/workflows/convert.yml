@@ -211,19 +211,23 @@ jobs:
               for idx, ch in enumerate(cont):
                   fld = f"{idx:02d}_{ch.tag}"
                   items = list(ch)
-                  if not (items and all("id" in e.attrib for e in items)) or len(items) <= CHUNK:
+                  if not (items and all("id" in e.attrib for e in items)):
                       rel = f"{fld}/{ch.tag}.xml"
-                      order.append(rel); save_xml(ch, os.path.join("source code/db_parts", rel))
+                      order.append(rel)
+                      save_xml(ch, os.path.join("source code/db_parts", rel))
                   else:
-                      buckets = {}
+                      meta_el = ET.Element(ch.tag, ch.attrib)
+                      meta_rel = f"{fld}/_container.xml"
+                      order.append(meta_rel)
+                      save_xml(meta_el, os.path.join("source code/db_parts", meta_rel))
+
                       for e in items:
-                          b = (max(1, int(e.attrib.get("id", "1"))) - 1) // CHUNK
-                          buckets.setdefault(b, []).append(e)
-                      for b in sorted(buckets):
-                          c_el = ET.Element(ch.tag, ch.attrib)
-                          for e in buckets[b]: c_el.append(e)
-                          rel = f"{fld}/{ch.tag}_{b*CHUNK+1:04d}_{(b+1)*CHUNK:04d}.xml"
-                          order.append(rel); save_xml(c_el, os.path.join("source code/db_parts", rel))
+                          eid = max(1, int(e.attrib.get("id", "1")))
+                          b = (eid - 1) // CHUNK
+                          chunk_dir = f"{b*CHUNK+1:04d}_{(b+1)*CHUNK:04d}"
+                          rel = f"{fld}/{chunk_dir}/{ch.tag}_{eid:04d}.xml"
+                          order.append(rel)
+                          save_xml(e, os.path.join("source code/db_parts", rel))
               open("source code/db_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
               summary.append(f"* LDB 갱신 ({os.path.basename(target)})")
               for f in ldb_files: os.remove(f)
@@ -308,11 +312,31 @@ jobs:
                   fp = os.path.join("source code/db_parts", rel)
                   if os.path.exists(fp):
                       pr = ET.parse(fp).getroot()
-                      if os.path.basename(rel) != f"{pr.tag}.xml":
-                          if pr.tag not in merged: merged[pr.tag] = pr; db_node.append(pr)
+                      parts = rel.split("/")
+                      section_key = parts[0]
+                      bname = os.path.basename(rel)
+                      if bname == "_container.xml":
+                          if section_key not in merged:
+                              merged[section_key] = pr
+                              db_node.append(pr)
                           else:
-                              for s in pr: merged[pr.tag].append(s)
-                      else: db_node.append(pr)
+                              # 기존 자식들을 유지하면서 _container.xml의 루트 속성 반영
+                              merged[section_key].attrib.clear()
+                              merged[section_key].attrib.update(pr.attrib)
+                      elif len(parts) == 3:
+                          if section_key not in merged:
+                              parent_tag = section_key.split("_", 1)[1] if "_" in section_key else section_key
+                              merged[section_key] = ET.SubElement(db_node, parent_tag)
+                          merged[section_key].append(pr)
+                      elif bname != f"{pr.tag}.xml":
+                          if section_key not in merged:
+                              merged[section_key] = pr
+                              db_node.append(pr)
+                          else:
+                              for s in pr:
+                                  merged[section_key].append(s)
+                      else:
+                          db_node.append(pr)
               ET.indent(n_root, space="  ")
               open("release_out/RPG_RT.edb", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
               subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.edb"], cwd="release_out", check=True)
@@ -393,7 +417,6 @@ jobs:
           if len(gamedata_status_lines) > 0:
               open("gamedata_changed.flag", "w").close()
 
-              # 1) update.file.zip 생성 (삭제 목록 파일 제외, 추가/수정/이름변경 파일만 포함)
               diff_added = False
               for cp in gamedata_amr_paths:
                   if cp.startswith("game data/") and os.path.isfile(cp):
@@ -408,7 +431,6 @@ jobs:
               if diff_added:
                   shutil.make_archive("release_assets/update.file", "zip", "_diff_pkg_tmp")
 
-              # 2) game data log.txt 생성 (game data/ 변동 시 추가/수정/삭제/이름변경 목록 기록)
               log_entries = []
               for line in gamedata_status_lines:
                   cols = line.split("\t")
@@ -515,7 +537,6 @@ jobs:
                 exit 1
               fi
 
-              # 이전 latest 릴리즈의 타임스탬프를 추출해 Update(타임스탬프)로 누적 보관
               PREV_META=$(gh release view latest --json name,createdAt)
               PREV_TS=$(PREV_META="$PREV_META" python3 - << 'PYEOF'
           import json, os, re
@@ -541,7 +562,6 @@ jobs:
                 LATEST_TITLE="Latest Update(${NEW_TS})"
               fi
 
-              # 이전 릴리즈에서는 Legend.of.Darkness.zip / Legend of Darkness.zip 제외
               find _prev_rel -maxdepth 1 -type f -print0 | while IFS= read -r -d '' prev_path; do
                 prev_name=$(basename "$prev_path")
                 if [ "$prev_name" != "Legend.of.Darkness.zip" ] && [ "$prev_name" != "Legend of Darkness.zip" ]; then
@@ -559,8 +579,6 @@ jobs:
                 fi
               fi
 
-              # 최신 릴리즈를 위해 기존 Legend.of.Darkness.zip 및 기본 데이터 파일 복원
-              # (update.file.zip, game data log.txt는 이번 실행에서 새로 생성된 경우에만 포함)
               for keep_name in "Legend.of.Darkness.zip" "Legend of Darkness.zip" "maps.zip" "RPG_RT.ldb" "RPG_RT.lmt"; do
                 if [ ! -e "release_assets/$keep_name" ] && [ -f "_prev_rel/$keep_name" ]; then
                   cp -p "_prev_rel/$keep_name" "release_assets/$keep_name"
@@ -570,7 +588,6 @@ jobs:
               echo "기존 latest Release가 없습니다. 새 Release를 생성합니다."
             fi
 
-            # game data/ 파일이 변경된 경우에만 Legend.of.Darkness.zip을 새로 만든다.
             if [ -f "gamedata_changed.flag" ]; then
               rm -rf _legend_pkg_tmp
               mkdir -p _legend_pkg_tmp
@@ -619,7 +636,7 @@ jobs:
               shutil.make_archive("release_assets/Legend.of.Darkness", "zip", package_root)
               print("Legend.of.Darkness.zip regenerated from current game data and release assets.")
           else:
-              print("No files available for Legend.of.Darkness.zip; previous asset will be retained if present.")
+              print("No files available for Legend of Darkness.zip; previous asset will be retained if present.")
           PYEOF
               rm -rf _legend_pkg_tmp gamedata_changed.flag
             fi
