@@ -16,19 +16,23 @@ jobs:
         with:
           script: |
             const pr = context.payload.pull_request;
-            const text = `${pr.title} ${pr.body || ''}`;
+            const text = `${pr.title || ''} ${pr.body || ''}`;
 
-            // 단어 -> 라벨 매핑 규칙 (단어 경계 \b 적용으로 오탐지 방지)
+            // 하이픈(-), 공백, 언더스코어(_) 경계까지 고려해 유형 태그를 매칭
             const rules = [
-              { pattern: /\bDB\b/i, label: 'Database' },
-              { pattern: /\bMapTree\b/i, label: 'MapTree' },
-              { pattern: /\bMAP\b/i, label: 'MAP' },
-              { pattern: /\bGAMEDATA\b/i, label: 'GAME DATA' }
+              { pattern: /(?:^|[^a-zA-Z0-9])DB(?=$|[^a-zA-Z0-9])/i, label: 'Database' },
+              { pattern: /(?:^|[^a-zA-Z0-9])MapTree(?=$|[^a-zA-Z0-9])/i, label: 'MapTree' },
+              { pattern: /(?:^|[^a-zA-Z0-9])MAP(?=$|[^a-zA-Z0-9])/i, label: 'MAP' },
+              { pattern: /(?:^|[^a-zA-Z0-9])GAMEDATA(?=$|[^a-zA-Z0-9])/i, label: 'GAME DATA' }
             ];
 
-            const labelsToAdd = rules
-              .filter(rule => rule.pattern.test(text))
-              .map(rule => rule.label);
+            const labelsToAdd = [
+              ...new Set(
+                rules
+                  .filter(rule => rule.pattern.test(text))
+                  .map(rule => rule.label)
+              )
+            ];
 
             if (labelsToAdd.length > 0) {
               await github.rest.issues.addLabels({
