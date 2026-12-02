@@ -320,7 +320,6 @@ jobs:
                               merged[section_key] = pr
                               db_node.append(pr)
                           else:
-                              # 기존 자식들을 유지하면서 _container.xml의 루트 속성 반영
                               merged[section_key].attrib.clear()
                               merged[section_key].attrib.update(pr.attrib)
                       elif len(parts) == 3:
@@ -484,6 +483,34 @@ jobs:
           PYEOF
             fi
           }
+          apply_pr_labels() {
+            TARGET_PR="$1"
+            LABEL_TEXT="$2"
+            if [ -z "$TARGET_PR" ]; then
+              return 0
+            fi
+            LABELS=$(LABEL_TEXT="$LABEL_TEXT" python3 - << 'PYEOF'
+          import os, re
+          text = os.environ.get("LABEL_TEXT", "")
+          rules = [
+              (r"(?:^|[^a-zA-Z0-9])DB(?=$|[^a-zA-Z0-9])", "Database"),
+              (r"(?:^|[^a-zA-Z0-9])MapTree(?=$|[^a-zA-Z0-9])", "MapTree"),
+              (r"(?:^|[^a-zA-Z0-9])MAP(?=$|[^a-zA-Z0-9])", "MAP"),
+              (r"(?:^|[^a-zA-Z0-9])GAMEDATA(?=$|[^a-zA-Z0-9])", "GAME DATA"),
+          ]
+          seen = []
+          for pat, lbl in rules:
+              if re.search(pat, text, flags=re.IGNORECASE) and lbl not in seen:
+                  seen.append(lbl)
+          print("\n".join(seen))
+          PYEOF
+            )
+            while IFS= read -r lbl; do
+              if [ -n "$lbl" ]; then
+                gh pr edit "$TARGET_PR" --add-label "$lbl" || true
+              fi
+            done <<< "$LABELS"
+          }
           SUMMARY_TEXT=""
           if [ -f "commit_msg.txt" ]; then
             SUMMARY_TEXT=$(tail -n +3 commit_msg.txt)
@@ -511,7 +538,11 @@ jobs:
                 git commit -F commit_msg.txt
                 git push -u origin "$NEW_BR"
                 if [ "$SKIP_PR" -eq 0 ]; then
-                  gh pr create --base main --head "$NEW_BR" --title "RPG 데이터 수정 반영 ($NEW_BR)" --body-file commit_msg.txt || true
+                  PR_TITLE="RPG 데이터 수정 반영 ($NEW_BR)"
+                  PR_BODY=$(cat commit_msg.txt)
+                  PR_URL=$(gh pr create --base main --head "$NEW_BR" --title "$PR_TITLE" --body-file commit_msg.txt || true)
+                  PR_NUM=$(echo "$PR_URL" | grep -oE '[0-9]+$' || true)
+                  apply_pr_labels "$PR_NUM" "$NEW_BR $PR_TITLE $PR_BODY"
                   BODY_SUMMARY="${SUMMARY_TEXT:-변경 내역 확인 필요}"
                   printf -v MSG_PR '[Github] 새 PR이 생성되었습니다.\n- 브랜치: %s\n- 요약:\n%s\n- PR 목록: %s/pulls' "$NEW_BR" "$BODY_SUMMARY" "$REPO_URL"
                   send_discord "$MSG_PR"
@@ -519,7 +550,14 @@ jobs:
               else
                 git commit -F commit_msg.txt && git push
                 if [ "$SKIP_PR" -eq 0 ]; then
-                  gh pr create --base main --head "$BR" --title "RPG 데이터 수정 반영 ($BR)" --body-file commit_msg.txt || true
+                  PR_TITLE="RPG 데이터 수정 반영 ($BR)"
+                  PR_BODY=$(cat commit_msg.txt)
+                  PR_URL=$(gh pr create --base main --head "$BR" --title "$PR_TITLE" --body-file commit_msg.txt || true)
+                  PR_NUM=$(echo "$PR_URL" | grep -oE '[0-9]+$' || true)
+                  if [ -z "$PR_NUM" ]; then
+                    PR_NUM=$(gh pr list --head "$BR" --state open --json number -q '.[0].number' 2>/dev/null || true)
+                  fi
+                  apply_pr_labels "$PR_NUM" "$BR $PR_TITLE $PR_BODY"
                   BODY_SUMMARY="${SUMMARY_TEXT:-변경 내역 확인 필요}"
                   printf -v MSG_UPD '[Github] 브랜치(%s)에 변경사항이 반영되고 PR이 갱신되었습니다.\n- 요약:\n%s\n- PR 목록: %s/pulls' "$BR" "$BODY_SUMMARY" "$REPO_URL"
                   send_discord "$MSG_UPD"
