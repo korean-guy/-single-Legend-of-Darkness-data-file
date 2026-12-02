@@ -1,9 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CommonEvent id="1442">
-  <name />
-  <trigger>5</trigger>
-  <switch_flag>F</switch_flag>
-  <switch_id>1</switch_id>
-  <event_commands />
+  <name>인증서종이묶음</name>
+  <trigger>4</trigger>
+  <switch_flag>T</switch_flag>
+  <switch_id>2502</switch_id>
+  <event_commands>
+    <EventCommand>
+      <code>11550</code>
+      <indent>0</indent>
+      <string>아이템1</string>
+      <parameters>100 100 50</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>0</indent>
+      <string>\c[4]- 인증서종이 제조 재료인 '아칸더스', </string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>0</indent>
+      <string>'센트리아', '바닐라풀', '고대유물', </string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>20110</code>
+      <indent>0</indent>
+      <string>포스파늄 2개를 얻다. -</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 0 613 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 0 614 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 0 2059 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 0 2160 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10320</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 0 1920 0 2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 2502 2502 2</parameters>
+    </EventCommand>
+  </event_commands>
 </CommonEvent>
    
