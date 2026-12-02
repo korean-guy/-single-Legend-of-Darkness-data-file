@@ -211,19 +211,24 @@ jobs:
               for idx, ch in enumerate(cont):
                   fld = f"{idx:02d}_{ch.tag}"
                   items = list(ch)
-                  if not (items and all("id" in e.attrib for e in items)) or len(items) <= CHUNK:
+                  if not (items and all("id" in e.attrib for e in items)):
                       rel = f"{fld}/{ch.tag}.xml"
-                      order.append(rel); save_xml(ch, os.path.join("source code/db_parts", rel))
+                      order.append(rel)
+                      save_xml(ch, os.path.join("source code/db_parts", rel))
                   else:
-                      buckets = {}
+                      # 컨테이너 속성 보존용 메타 파일
+                      meta_el = ET.Element(ch.tag, ch.attrib)
+                      meta_rel = f"{fld}/_container.xml"
+                      order.append(meta_rel)
+                      save_xml(meta_el, os.path.join("source code/db_parts", meta_rel))
+
                       for e in items:
-                          b = (max(1, int(e.attrib.get("id", "1"))) - 1) // CHUNK
-                          buckets.setdefault(b, []).append(e)
-                      for b in sorted(buckets):
-                          c_el = ET.Element(ch.tag, ch.attrib)
-                          for e in buckets[b]: c_el.append(e)
-                          rel = f"{fld}/{ch.tag}_{b*CHUNK+1:04d}_{(b+1)*CHUNK:04d}.xml"
-                          order.append(rel); save_xml(c_el, os.path.join("source code/db_parts", rel))
+                          eid = max(1, int(e.attrib.get("id", "1")))
+                          b = (eid - 1) // CHUNK
+                          chunk_dir = f"{b*CHUNK+1:04d}_{(b+1)*CHUNK:04d}"
+                          rel = f"{fld}/{chunk_dir}/{ch.tag}_{eid:04d}.xml"
+                          order.append(rel)
+                          save_xml(e, os.path.join("source code/db_parts", rel))
               open("source code/db_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
               summary.append(f"* LDB 갱신 ({os.path.basename(target)})")
               for f in ldb_files: os.remove(f)
@@ -308,11 +313,28 @@ jobs:
                   fp = os.path.join("source code/db_parts", rel)
                   if os.path.exists(fp):
                       pr = ET.parse(fp).getroot()
-                      if os.path.basename(rel) != f"{pr.tag}.xml":
-                          if pr.tag not in merged: merged[pr.tag] = pr; db_node.append(pr)
+                      parts = rel.split("/")
+                      section_key = parts[0]
+                      bname = os.path.basename(rel)
+                      if bname == "_container.xml":
+                          merged[section_key] = pr
+                          db_node.append(pr)
+                      elif len(parts) == 3:
+                          # 50개 단위 하위 폴더(예: 01_actors/0001_0050/actors_0001.xml)의 개별 파츠
+                          if section_key not in merged:
+                              parent_tag = section_key.split("_", 1)[1] if "_" in section_key else section_key
+                              merged[section_key] = ET.SubElement(db_node, parent_tag)
+                          merged[section_key].append(pr)
+                      elif bname != f"{pr.tag}.xml":
+                          # 기존 50개 묶음 XML 형식과의 하위 호환
+                          if section_key not in merged:
+                              merged[section_key] = pr
+                              db_node.append(pr)
                           else:
-                              for s in pr: merged[pr.tag].append(s)
-                      else: db_node.append(pr)
+                              for s in pr:
+                                  merged[section_key].append(s)
+                      else:
+                          db_node.append(pr)
               ET.indent(n_root, space="  ")
               open("release_out/RPG_RT.edb", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
               subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.edb"], cwd="release_out", check=True)
@@ -516,7 +538,6 @@ jobs:
             echo "Before prev download, release_assets:"
             ls -la release_assets || true
             if gh release view latest >/dev/null 2>&1; then
-              # 기존 Release가 확인되면 다운로드 실패 시 Release 삭제 단계로 진행하지 않는다.
               if ! gh release download latest --dir _prev_rel; then
                 echo "ERROR: 기존 latest Release 파일을 다운로드하지 못했습니다. 기존 Release를 보존하기 위해 중단합니다." >&2
                 exit 1
@@ -524,8 +545,6 @@ jobs:
             else
               echo "기존 latest Release가 없습니다. 새 Release를 생성합니다."
             fi
-            # 이전 Release의 모든 파일을 복원한다.
-            # 특정 파일명 목록에 의존하지 않아 Legend.of.Darkness.zip 같은 이름도 보존한다.
             if [ -d "_prev_rel" ]; then
               find _prev_rel -maxdepth 1 -type f -print0 | while IFS= read -r -d '' prev_path; do
                 prev_name=$(basename "$prev_path")
@@ -537,8 +556,6 @@ jobs:
             echo "After prev merge, release_assets:"
             ls -la release_assets || true
 
-            # game data/ 파일이 변경된 경우에만 Legend ZIP을 새로 만든다.
-            # 변경되지 않았다면 위에서 이전 Release의 Legend ZIP을 그대로 보존한다.
             if [ -f "gamedata_changed.flag" ]; then
               rm -rf _legend_pkg_tmp
               mkdir -p _legend_pkg_tmp
@@ -550,7 +567,6 @@ jobs:
           package_root = "_legend_pkg_tmp"
           os.makedirs(package_root, exist_ok=True)
 
-          # 현재 game data 폴더의 파일을 전체 복사한다. 삭제된 파일은 포함되지 않는다.
           for root, dirs, files in os.walk(source_root):
               dirs[:] = [d for d in dirs if d.lower() not in (".git",)]
               for filename in files:
@@ -562,13 +578,11 @@ jobs:
                   os.makedirs(os.path.dirname(dst), exist_ok=True)
                   shutil.copy2(src, dst)
 
-          # 직전 Release에서 복원되었거나 이번 실행에서 갱신된 게임 실행 데이터
           for filename in ("RPG_RT.ldb", "RPG_RT.lmt"):
               src = os.path.join("release_assets", filename)
               if os.path.isfile(src):
                   shutil.copy2(src, os.path.join(package_root, filename))
 
-          # maps.zip 내부의 LMU를 기존 Legend ZIP과 같은 최상위 구조로 포함한다.
           maps_zip = os.path.join("release_assets", "maps.zip")
           if os.path.isfile(maps_zip):
               with zipfile.ZipFile(maps_zip, "r") as zf:
@@ -585,7 +599,6 @@ jobs:
                           shutil.copyfileobj(src_f, dst_f)
 
           if any(os.path.isfile(os.path.join(root, f)) for root, _, files in os.walk(package_root) for f in files):
-              # 기존 ZIP의 파일명을 유지한다. 점 표기와 공백 표기를 모두 지원한다.
               if os.path.isfile("release_assets/Legend.of.Darkness.zip"):
                   legend_base = "release_assets/Legend.of.Darkness"
               elif os.path.isfile("release_assets/Legend of Darkness.zip"):
