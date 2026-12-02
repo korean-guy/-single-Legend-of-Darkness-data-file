@@ -114,7 +114,7 @@ jobs:
           protected_prefixes = (
               "source code/", "data/", "game data/",
               "upload/", "release_out/", "release_assets/", "release_maps/",
-              "_unzip_tmp/", "_pkg_tmp/", "_diff_pkg_tmp/", "_prev_rel/",
+              "_unzip_tmp/", "_pkg_tmp/", "_diff_pkg_tmp/", "_prev_rel/", "_archive_rel/", "_legend_pkg_tmp/",
               ".git/", ".github/"
           )
           protected_exact = {"README.md", ".gitignore"}
@@ -211,24 +211,19 @@ jobs:
               for idx, ch in enumerate(cont):
                   fld = f"{idx:02d}_{ch.tag}"
                   items = list(ch)
-                  if not (items and all("id" in e.attrib for e in items)):
+                  if not (items and all("id" in e.attrib for e in items)) or len(items) <= CHUNK:
                       rel = f"{fld}/{ch.tag}.xml"
-                      order.append(rel)
-                      save_xml(ch, os.path.join("source code/db_parts", rel))
+                      order.append(rel); save_xml(ch, os.path.join("source code/db_parts", rel))
                   else:
-                      # 컨테이너 속성 보존용 메타 파일
-                      meta_el = ET.Element(ch.tag, ch.attrib)
-                      meta_rel = f"{fld}/_container.xml"
-                      order.append(meta_rel)
-                      save_xml(meta_el, os.path.join("source code/db_parts", meta_rel))
-
+                      buckets = {}
                       for e in items:
-                          eid = max(1, int(e.attrib.get("id", "1")))
-                          b = (eid - 1) // CHUNK
-                          chunk_dir = f"{b*CHUNK+1:04d}_{(b+1)*CHUNK:04d}"
-                          rel = f"{fld}/{chunk_dir}/{ch.tag}_{eid:04d}.xml"
-                          order.append(rel)
-                          save_xml(e, os.path.join("source code/db_parts", rel))
+                          b = (max(1, int(e.attrib.get("id", "1"))) - 1) // CHUNK
+                          buckets.setdefault(b, []).append(e)
+                      for b in sorted(buckets):
+                          c_el = ET.Element(ch.tag, ch.attrib)
+                          for e in buckets[b]: c_el.append(e)
+                          rel = f"{fld}/{ch.tag}_{b*CHUNK+1:04d}_{(b+1)*CHUNK:04d}.xml"
+                          order.append(rel); save_xml(c_el, os.path.join("source code/db_parts", rel))
               open("source code/db_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
               summary.append(f"* LDB 갱신 ({os.path.basename(target)})")
               for f in ldb_files: os.remove(f)
@@ -313,28 +308,11 @@ jobs:
                   fp = os.path.join("source code/db_parts", rel)
                   if os.path.exists(fp):
                       pr = ET.parse(fp).getroot()
-                      parts = rel.split("/")
-                      section_key = parts[0]
-                      bname = os.path.basename(rel)
-                      if bname == "_container.xml":
-                          merged[section_key] = pr
-                          db_node.append(pr)
-                      elif len(parts) == 3:
-                          # 50개 단위 하위 폴더(예: 01_actors/0001_0050/actors_0001.xml)의 개별 파츠
-                          if section_key not in merged:
-                              parent_tag = section_key.split("_", 1)[1] if "_" in section_key else section_key
-                              merged[section_key] = ET.SubElement(db_node, parent_tag)
-                          merged[section_key].append(pr)
-                      elif bname != f"{pr.tag}.xml":
-                          # 기존 50개 묶음 XML 형식과의 하위 호환
-                          if section_key not in merged:
-                              merged[section_key] = pr
-                              db_node.append(pr)
+                      if os.path.basename(rel) != f"{pr.tag}.xml":
+                          if pr.tag not in merged: merged[pr.tag] = pr; db_node.append(pr)
                           else:
-                              for s in pr:
-                                  merged[section_key].append(s)
-                      else:
-                          db_node.append(pr)
+                              for s in pr: merged[pr.tag].append(s)
+                      else: db_node.append(pr)
               ET.indent(n_root, space="  ")
               open("release_out/RPG_RT.edb", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
               subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.edb"], cwd="release_out", check=True)
@@ -397,15 +375,14 @@ jobs:
               has_prev = subprocess.run(["git", "rev-parse", "--verify", "HEAD~1"], capture_output=True).returncode == 0
               diff_base = ["HEAD~1", "HEAD"] if has_prev else []
 
-          gamedata_changed_paths = []
+          gamedata_status_lines = []
           gamedata_amr_paths = []
-          gamedata_deleted_paths = []
           if diff_base:
-              gd_diff = subprocess.run(
-                  ["git", "diff", "--name-only", "--diff-filter=ACMRD", *diff_base, "--", "game data"],
+              gd_status = subprocess.run(
+                  ["git", "diff", "--name-status", "--diff-filter=ACMRD", *diff_base, "--", "game data"],
                   capture_output=True, text=True, encoding="utf-8"
               ).stdout.splitlines()
-              gamedata_changed_paths = [p.strip().replace("\\", "/") for p in gd_diff if p.strip()]
+              gamedata_status_lines = [l.strip() for l in gd_status if l.strip()]
 
               gd_amr = subprocess.run(
                   ["git", "diff", "--name-only", "--diff-filter=AMR", *diff_base, "--", "game data"],
@@ -413,34 +390,10 @@ jobs:
               ).stdout.splitlines()
               gamedata_amr_paths = [p.strip().replace("\\", "/") for p in gd_amr if p.strip()]
 
-              gd_del = subprocess.run(
-                  ["git", "diff", "--name-only", "--diff-filter=D", *diff_base, "--", "game data"],
-                  capture_output=True, text=True, encoding="utf-8"
-              ).stdout.splitlines()
-              gamedata_deleted_paths = [p.strip().replace("\\", "/") for p in gd_del if p.strip()]
-
-          if len(gamedata_changed_paths) > 0:
-              for p in glob.glob("game data/**", recursive=True):
-                  if os.path.isfile(p):
-                      rel_p = os.path.relpath(p, "game data").replace("\\", "/")
-                      if rel_p.lower().endswith(".zip"):
-                          continue
-                      dst_p = os.path.join("_pkg_tmp", rel_p)
-                      os.makedirs(os.path.dirname(dst_p), exist_ok=True)
-                      shutil.copy2(p, dst_p)
-
-              for bin_name in ("RPG_RT.ldb", "RPG_RT.lmt"):
-                  bin_src = os.path.join("release_out", bin_name)
-                  if os.path.exists(bin_src):
-                      shutil.copy2(bin_src, os.path.join("_pkg_tmp", bin_name))
-
-              for lmu_src in sorted(glob.glob("release_maps/*.lmu")):
-                  shutil.copy2(lmu_src, os.path.join("_pkg_tmp", os.path.basename(lmu_src)))
-
-              # 실제 Legend of Darkness.zip 생성은 이전 Release 파일을 복원한 뒤
-              # Commit, PR & Release 단계에서 수행한다.
+          if len(gamedata_status_lines) > 0:
               open("gamedata_changed.flag", "w").close()
 
+              # 1) update.file.zip 생성 (삭제 목록 파일 제외, 추가/수정/이름변경 파일만 포함)
               diff_added = False
               for cp in gamedata_amr_paths:
                   if cp.startswith("game data/") and os.path.isfile(cp):
@@ -452,20 +405,38 @@ jobs:
                       shutil.copy2(cp, dst_p)
                       diff_added = True
 
-              deleted_rel_paths = []
-              for dp in gamedata_deleted_paths:
-                  if dp.startswith("game data/"):
-                      rel_d = os.path.relpath(dp, "game data").replace("\\", "/")
-                      if rel_d and not rel_d.lower().endswith(".zip"):
-                          deleted_rel_paths.append(rel_d)
+              if diff_added:
+                  shutil.make_archive("release_assets/update.file", "zip", "_diff_pkg_tmp")
 
-              if deleted_rel_paths:
-                  os.makedirs("_diff_pkg_tmp", exist_ok=True)
-                  with open(os.path.join("_diff_pkg_tmp", "deleted_files.txt"), "w", encoding="utf-8") as df:
-                      df.write("\n".join(sorted(set(deleted_rel_paths))) + "\n")
+              # 2) game data log.txt 생성 (game data/ 변동 시 추가/수정/삭제/이름변경 목록 기록)
+              log_entries = []
+              for line in gamedata_status_lines:
+                  cols = line.split("\t")
+                  code = cols[0].strip()
+                  if code.startswith("R") and len(cols) >= 3:
+                      old_p = cols[1].strip().replace("\\", "/")
+                      new_p = cols[2].strip().replace("\\", "/")
+                      if old_p.startswith("game data/") and new_p.startswith("game data/"):
+                          rel_old = os.path.relpath(old_p, "game data").replace("\\", "/")
+                          rel_new = os.path.relpath(new_p, "game data").replace("\\", "/")
+                          if not rel_new.lower().endswith(".zip"):
+                              log_entries.append(f"[이름변경] {rel_old} -> {rel_new}")
+                  elif len(cols) >= 2:
+                      p = cols[1].strip().replace("\\", "/")
+                      if p.startswith("game data/"):
+                          rel_p = os.path.relpath(p, "game data").replace("\\", "/")
+                          if not rel_p or rel_p.lower().endswith(".zip"):
+                              continue
+                          if code.startswith("A") or code.startswith("C"):
+                              log_entries.append(f"[추가] {rel_p}")
+                          elif code.startswith("M"):
+                              log_entries.append(f"[수정] {rel_p}")
+                          elif code.startswith("D"):
+                              log_entries.append(f"[삭제] {rel_p}")
 
-              if diff_added or len(deleted_rel_paths) > 0:
-                  shutil.make_archive("release_assets/update file", "zip", "_diff_pkg_tmp")
+              if log_entries:
+                  with open("release_assets/game data log.txt", "w", encoding="utf-8") as lf:
+                      lf.write("\n".join(log_entries) + "\n")
           EOF
 
       - name: Commit, PR & Release
@@ -520,7 +491,7 @@ jobs:
                 if [ "$SKIP_PR" -eq 0 ]; then
                   gh pr create --base main --head "$NEW_BR" --title "RPG 데이터 수정 반영 ($NEW_BR)" --body-file commit_msg.txt || true
                   BODY_SUMMARY="${SUMMARY_TEXT:-변경 내역 확인 필요}"
-                  printf -v MSG_PR '[RPG Maker] 새 PR이 생성되었습니다.\n- 브랜치: %s\n- 요약:\n%s\n- PR 목록: %s/pulls' "$NEW_BR" "$BODY_SUMMARY" "$REPO_URL"
+                  printf -v MSG_PR '[Github] 새 PR이 생성되었습니다.\n- 브랜치: %s\n- 요약:\n%s\n- PR 목록: %s/pulls' "$NEW_BR" "$BODY_SUMMARY" "$REPO_URL"
                   send_discord "$MSG_PR"
                 fi
               else
@@ -528,34 +499,78 @@ jobs:
                 if [ "$SKIP_PR" -eq 0 ]; then
                   gh pr create --base main --head "$BR" --title "RPG 데이터 수정 반영 ($BR)" --body-file commit_msg.txt || true
                   BODY_SUMMARY="${SUMMARY_TEXT:-변경 내역 확인 필요}"
-                  printf -v MSG_UPD '[RPG Maker] 브랜치(%s)에 변경사항이 반영되고 PR이 갱신되었습니다.\n- 요약:\n%s\n- PR 목록: %s/pulls' "$BR" "$BODY_SUMMARY" "$REPO_URL"
+                  printf -v MSG_UPD '[Github] 브랜치(%s)에 변경사항이 반영되고 PR이 갱신되었습니다.\n- 요약:\n%s\n- PR 목록: %s/pulls' "$BR" "$BODY_SUMMARY" "$REPO_URL"
                   send_discord "$MSG_UPD"
                 fi
               fi
             fi
           elif [ "$BR" = "main" ]; then
-            mkdir -p _prev_rel release_assets
-            echo "Before prev download, release_assets:"
-            ls -la release_assets || true
+            mkdir -p _prev_rel _archive_rel release_assets
+            NEW_TS=$(TZ='Asia/Seoul' date +%y%m%d_%H%M%S)
+            LATEST_TITLE="Latest Update(${NEW_TS})"
+
             if gh release view latest >/dev/null 2>&1; then
               if ! gh release download latest --dir _prev_rel; then
                 echo "ERROR: 기존 latest Release 파일을 다운로드하지 못했습니다. 기존 Release를 보존하기 위해 중단합니다." >&2
                 exit 1
               fi
+
+              # 이전 latest 릴리즈의 타임스탬프를 추출해 Update(타임스탬프)로 누적 보관
+              PREV_META=$(gh release view latest --json name,createdAt)
+              PREV_TS=$(PREV_META="$PREV_META" python3 - << 'PYEOF'
+          import json, os, re
+          from datetime import datetime, timezone, timedelta
+          meta = json.loads(os.environ.get("PREV_META", "{}"))
+          name = meta.get("name", "")
+          m = re.search(r'\((\d{6}_\d{6})\)', name)
+          if m:
+              print(m.group(1))
+          else:
+              created = meta.get("createdAt", "")
+              if created:
+                  dt = datetime.fromisoformat(created.replace("Z", "+00:00")).astimezone(timezone(timedelta(hours=9)))
+                  print(dt.strftime("%y%m%d_%H%M%S"))
+          PYEOF
+              )
+              if [ -z "$PREV_TS" ]; then
+                PREV_TS=$(TZ='Asia/Seoul' date +%y%m%d_%H%M%S)
+              fi
+              if [ "$PREV_TS" = "$NEW_TS" ]; then
+                sleep 1
+                NEW_TS=$(TZ='Asia/Seoul' date +%y%m%d_%H%M%S)
+                LATEST_TITLE="Latest Update(${NEW_TS})"
+              fi
+
+              # 이전 릴리즈에서는 Legend.of.Darkness.zip / Legend of Darkness.zip 제외
+              find _prev_rel -maxdepth 1 -type f -print0 | while IFS= read -r -d '' prev_path; do
+                prev_name=$(basename "$prev_path")
+                if [ "$prev_name" != "Legend.of.Darkness.zip" ] && [ "$prev_name" != "Legend of Darkness.zip" ]; then
+                  cp -p "$prev_path" "_archive_rel/$prev_name"
+                fi
+              done
+
+              ARCHIVE_TAG="update-${PREV_TS}"
+              ARCHIVE_TITLE="Update(${PREV_TS})"
+              if [ -n "$(ls -A _archive_rel 2>/dev/null)" ]; then
+                if gh release view "$ARCHIVE_TAG" >/dev/null 2>&1; then
+                  gh release upload "$ARCHIVE_TAG" _archive_rel/* --clobber
+                else
+                  gh release create "$ARCHIVE_TAG" _archive_rel/* --title "$ARCHIVE_TITLE" --notes "Archived release (${ARCHIVE_TITLE})."
+                fi
+              fi
+
+              # 최신 릴리즈를 위해 기존 Legend.of.Darkness.zip 및 기본 데이터 파일 복원
+              # (update.file.zip, game data log.txt는 이번 실행에서 새로 생성된 경우에만 포함)
+              for keep_name in "Legend.of.Darkness.zip" "Legend of Darkness.zip" "maps.zip" "RPG_RT.ldb" "RPG_RT.lmt"; do
+                if [ ! -e "release_assets/$keep_name" ] && [ -f "_prev_rel/$keep_name" ]; then
+                  cp -p "_prev_rel/$keep_name" "release_assets/$keep_name"
+                fi
+              done
             else
               echo "기존 latest Release가 없습니다. 새 Release를 생성합니다."
             fi
-            if [ -d "_prev_rel" ]; then
-              find _prev_rel -maxdepth 1 -type f -print0 | while IFS= read -r -d '' prev_path; do
-                prev_name=$(basename "$prev_path")
-                if [ ! -e "release_assets/$prev_name" ]; then
-                  cp -p "$prev_path" "release_assets/$prev_name"
-                fi
-              done
-            fi
-            echo "After prev merge, release_assets:"
-            ls -la release_assets || true
 
+            # game data/ 파일이 변경된 경우에만 Legend.of.Darkness.zip을 새로 만든다.
             if [ -f "gamedata_changed.flag" ]; then
               rm -rf _legend_pkg_tmp
               mkdir -p _legend_pkg_tmp
@@ -599,33 +614,29 @@ jobs:
                           shutil.copyfileobj(src_f, dst_f)
 
           if any(os.path.isfile(os.path.join(root, f)) for root, _, files in os.walk(package_root) for f in files):
-              if os.path.isfile("release_assets/Legend.of.Darkness.zip"):
-                  legend_base = "release_assets/Legend.of.Darkness"
-              elif os.path.isfile("release_assets/Legend of Darkness.zip"):
-                  legend_base = "release_assets/Legend of Darkness"
-              else:
-                  legend_base = "release_assets/Legend of Darkness"
-              shutil.make_archive(legend_base, "zip", package_root)
-              print(f"{os.path.basename(legend_base)}.zip regenerated from current game data and release assets.")
+              if os.path.isfile("release_assets/Legend of Darkness.zip") and not os.path.isfile("release_assets/Legend.of.Darkness.zip"):
+                  os.remove("release_assets/Legend of Darkness.zip")
+              shutil.make_archive("release_assets/Legend.of.Darkness", "zip", package_root)
+              print("Legend.of.Darkness.zip regenerated from current game data and release assets.")
           else:
-              print("No files available for Legend of Darkness.zip; previous asset will be retained if present.")
+              print("No files available for Legend.of.Darkness.zip; previous asset will be retained if present.")
           PYEOF
               rm -rf _legend_pkg_tmp gamedata_changed.flag
             fi
 
             if [ -n "$(ls -A release_assets 2>/dev/null)" ]; then
               gh release delete latest --yes --cleanup-tag || gh release delete latest --yes || true
-              gh release create latest release_assets/* --title "Latest RPG Maker Data" --notes "Latest merged RPG Maker data."
-              printf -v MSG_REL '[RPG Maker] 메인(main) 병합 완료! 최신 릴리스(latest) 파일이 갱신되었습니다.\n- 다운로드: %s/releases/tag/latest' "$REPO_URL"
+              gh release create latest release_assets/* --title "$LATEST_TITLE" --notes "Latest merged RPG Maker data (${LATEST_TITLE})."
+              printf -v MSG_REL '[Github] 메인(main) 병합 완료! 최신 릴리스(%s)가 갱신되었습니다.\n- 다운로드: %s/releases/tag/latest' "$LATEST_TITLE" "$REPO_URL"
               send_discord "$MSG_REL"
             else
               echo "release_assets is empty; skipping gh release create"
             fi
-            rm -rf _prev_rel
+            rm -rf _prev_rel _archive_rel
           fi
 
       - name: Cleanup temp files
         if: always()
         run: |
-          rm -rf upload release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _prev_rel _legend_pkg_tmp commit_msg.txt gamedata_changed.flag
+          rm -rf upload release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _prev_rel _archive_rel _legend_pkg_tmp commit_msg.txt gamedata_changed.flag
           mkdir -p upload "upload/game data"
