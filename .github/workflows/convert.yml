@@ -338,7 +338,6 @@ jobs:
                       shutil.move(gd_src, dst_gd)
               summary.append(f"* 게임 데이터 추가/갱신: {len(isolated_gamedata_files)}개 파일 (game data/)")
 
-          # 처리가 끝난 임시 격리 파일(upload/ 아래 잔여 .ldb/.lmt/.lmu 및 빈 폴더) 정리
           for root_dir, dirs, files in os.walk("upload", topdown=False):
               for fn in files:
                   if fn.lower().endswith(DATA_EXTS):
@@ -609,8 +608,8 @@ jobs:
             SAFE_BR=$(echo "$TARGET_BR" | tr '/\\' '__')
             mkdir -p "upload/$SAFE_BR"
             find upload -maxdepth 1 -type f \( -iname "*.ldb" -o -iname "*.lmt" -o -iname "*.lmu" \) -exec mv -t "upload/$SAFE_BR" {} + 2>/dev/null || true
-            rm -rf "upload/$SAFE_BR"
-            rmdir upload 2>/dev/null || true
+            rm -rf "upload/$SAFE_BR" upload _unzip_tmp _pkg_tmp _diff_pkg_tmp release_out release_maps
+            git rm -f --ignore-unmatch "*.ldb" "*.LDB" "*.lmt" "*.LMT" "*.lmu" "*.LMU" 2>/dev/null || true
 
             git add -A
             if ! git diff --quiet || ! git diff --staged --quiet; then
