@@ -16,11 +16,12 @@ jobs:
         with:
           fetch-depth: 1
 
-      - name: Remove isolated upload files and root data files on PR close
+      - name: Remove isolated PR upload folder and stray data files on PR close
         env:
           GH_TOKEN: ${{ secrets.PR_PAT || secrets.GITHUB_TOKEN }}
           PR_PAT: ${{ secrets.PR_PAT }}
           REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
           HEAD_BRANCH: ${{ github.event.pull_request.head.ref }}
           BASE_BRANCH: ${{ github.event.pull_request.base.ref }}
         run: |
@@ -32,7 +33,6 @@ jobs:
 
           clean_branch_ref() {
             TARGET_REF="$1"
-            PR_REF_FOR_DIR="$2"
             if [ -z "$TARGET_REF" ]; then
               return 0
             fi
@@ -43,17 +43,25 @@ jobs:
             git fetch origin "$TARGET_REF" --depth=1
             git checkout -B "$TARGET_REF" "origin/$TARGET_REF"
 
-            SAFE_PR=$(echo "$PR_REF_FOR_DIR" | tr '/\\' '__')
-            git rm -rf --ignore-unmatch "upload/$SAFE_PR" "upload/$PR_REF_FOR_DIR" 2>/dev/null || true
+            SAFE_HEAD=$(echo "$HEAD_BRANCH" | tr '/\\' '__')
+            if [ -n "$PR_NUMBER" ]; then
+              git rm -rf --ignore-unmatch "upload/$PR_NUMBER" 2>/dev/null || true
+              rm -rf "upload/$PR_NUMBER" 2>/dev/null || true
+            fi
+            if [ -n "$HEAD_BRANCH" ]; then
+              git rm -rf --ignore-unmatch "upload/$SAFE_HEAD" "upload/$HEAD_BRANCH" 2>/dev/null || true
+              rm -rf "upload/$SAFE_HEAD" "upload/$HEAD_BRANCH" 2>/dev/null || true
+            fi
+            git rm -rf --ignore-unmatch "upload/pending" 2>/dev/null || true
             git rm -f --ignore-unmatch "*.ldb" "*.LDB" "*.lmt" "*.LMT" "*.lmu" "*.LMU" 2>/dev/null || true
-            rm -rf "upload/$SAFE_PR" "upload/$PR_REF_FOR_DIR" 2>/dev/null || true
+            rm -rf "upload/pending" 2>/dev/null || true
             rmdir upload 2>/dev/null || true
 
             if ! git diff --quiet || ! git diff --staged --quiet; then
-              git commit -m "Clean up data files after PR closed (${PR_REF_FOR_DIR})"
+              git commit -m "Clean up data files for PR #${PR_NUMBER}"
               git push origin "HEAD:${TARGET_REF}" || true
             fi
           }
 
-          clean_branch_ref "$HEAD_BRANCH" "$HEAD_BRANCH"
-          clean_branch_ref "$BASE_BRANCH" "$HEAD_BRANCH"
+          clean_branch_ref "$HEAD_BRANCH"
+          clean_branch_ref "$BASE_BRANCH"
