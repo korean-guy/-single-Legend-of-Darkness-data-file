@@ -1,33 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CommonEvent id="0064">
-  <name>눈의소결정</name>
+  <name>검은액체</name>
   <trigger>4</trigger>
   <switch_flag>T</switch_flag>
-  <switch_id>3313</switch_id>
+  <switch_id>565</switch_id>
   <event_commands>
     <EventCommand>
       <code>10110</code>
       <indent>0</indent>
-      <string>\c[9][크리스마스 이벤트]\c[0]</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>20110</code>
-      <indent>0</indent>
-      <string>\c[4]눈의소결정 10개\c[0]를 소모하여 \c[4]눈의결정 1개\c[0]를</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>20110</code>
-      <indent>0</indent>
-      <string>만들 수 있습니다. 지금 만드시겠습니까?</string>
+      <string>- 검은액체를 사용하시겠습니까? -</string>
       <parameters />
     </EventCommand>
     <EventCommand>
       <code>10140</code>
       <indent>0</indent>
-      <string />
-      <parameters>5</parameters>
+      <string>예/아니오</string>
+      <parameters>2</parameters>
     </EventCommand>
     <EventCommand>
       <code>20140</code>
@@ -36,16 +24,22 @@
       <parameters>0</parameters>
     </EventCommand>
     <EventCommand>
-      <code>10220</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 535 0 0 4 341 0 0</parameters>
-    </EventCommand>
-    <EventCommand>
       <code>12010</code>
       <indent>1</indent>
       <string />
-      <parameters>1 535 0 10 1 1</parameters>
+      <parameters>4 2118 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11550</code>
+      <indent>2</indent>
+      <string>독</string>
+      <parameters>100 100 50 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10110</code>
+      <indent>2</indent>
+      <string>- 검은액체를 호러캐슬보석에 사용했습니다. -</string>
+      <parameters />
     </EventCommand>
     <EventCommand>
       <code>11550</code>
@@ -56,32 +50,20 @@
     <EventCommand>
       <code>10110</code>
       <indent>2</indent>
-      <string>\c[9][크리스마스 이벤트]\c[0]</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>20110</code>
-      <indent>2</indent>
-      <string>\c[4]눈의소결정 10개\c[0]를 소비하여 \c[4]눈의결정 1개\c[0]를</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>20110</code>
-      <indent>2</indent>
-      <string>만들었습니다.</string>
+      <string>- \c[4]'검은호러캐슬보석'\c[0]을 얻다. -</string>
       <parameters />
     </EventCommand>
     <EventCommand>
       <code>10320</code>
       <indent>2</indent>
       <string />
-      <parameters>1 0 341 0 10</parameters>
+      <parameters>1 0 2118 0 1</parameters>
     </EventCommand>
     <EventCommand>
       <code>10320</code>
       <indent>2</indent>
       <string />
-      <parameters>0 0 342 0 1</parameters>
+      <parameters>0 0 2190 0 1</parameters>
     </EventCommand>
     <EventCommand>
       <code>10</code>
@@ -98,13 +80,7 @@
     <EventCommand>
       <code>10110</code>
       <indent>2</indent>
-      <string>\c[9][크리스마스 이벤트]\c[0]</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>20110</code>
-      <indent>2</indent>
-      <string>\c[4]눈의소결정\c[0]이 부족합니다.</string>
+      <string>- 호러캐슬 보석이 없습니다. -</string>
       <parameters />
     </EventCommand>
     <EventCommand>
@@ -138,18 +114,6 @@
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>20140</code>
-      <indent>0</indent>
-      <string />
-      <parameters>4</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10</code>
-      <indent>1</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
       <code>20141</code>
       <indent>0</indent>
       <string />
@@ -159,7 +123,7 @@
       <code>10210</code>
       <indent>0</indent>
       <string />
-      <parameters>0 3313 0 2</parameters>
+      <parameters>0 565 565 2</parameters>
     </EventCommand>
   </event_commands>
 </CommonEvent>

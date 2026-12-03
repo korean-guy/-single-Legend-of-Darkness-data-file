@@ -1,27 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CommonEvent id="1283">
-  <name>발록의은신처리콜</name>
+  <name>성직자그룹버프</name>
   <trigger>4</trigger>
-  <switch_flag>T</switch_flag>
-  <switch_id>2501</switch_id>
+  <switch_flag>F</switch_flag>
+  <switch_id>1</switch_id>
   <event_commands>
     <EventCommand>
       <code>12010</code>
       <indent>0</indent>
       <string />
-      <parameters>0 2500 0 0 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 4018 0 0</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10810</code>
-      <indent>1</indent>
-      <string />
-      <parameters>489 94 85 0</parameters>
+      <parameters>4 2966 0 0 0 1</parameters>
     </EventCommand>
     <EventCommand>
       <code>10</code>
@@ -36,28 +24,1474 @@
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>10110</code>
+      <code>12010</code>
       <indent>1</indent>
-      <string>- 솜누스로 가는 길 이외의 지역에선 </string>
+      <string />
+      <parameters>4 103 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>2</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>20110</code>
+      <code>22010</code>
       <indent>1</indent>
       <string />
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>20110</code>
-      <indent>1</indent>
-      <string>사용이 불가능 합니다. -</string>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>5 2 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>10320</code>
+      <code>22010</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>5 7 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>4</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>4</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>5 14 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>5</indent>
+      <string />
+      <parameters>5 19 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>6</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>6</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>6</indent>
+      <string />
+      <parameters>5 32 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>7</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>7</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>7</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>7</indent>
+      <string />
+      <parameters>5 37 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>8</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>8</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>8</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>7</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>8</indent>
+      <string />
+      <parameters>5 43 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>9</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>9</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>9</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>8</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>9</indent>
+      <string />
+      <parameters>5 51 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>10</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>10</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>10</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>9</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>10</indent>
+      <string />
+      <parameters>5 56 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>11</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>11</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>11</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>10</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>11</indent>
+      <string />
+      <parameters>5 62 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>12</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>12</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>12</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>11</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>12</indent>
+      <string />
+      <parameters>5 66 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>13</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>13</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>13</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>12</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>13</indent>
+      <string />
+      <parameters>5 72 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>14</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>14</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>14</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>13</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>14</indent>
+      <string />
+      <parameters>5 76 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>15</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>15</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>15</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>14</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>15</indent>
+      <string />
+      <parameters>5 79 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>16</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>16</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>16</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>15</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>16</indent>
+      <string />
+      <parameters>5 82 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>17</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>17</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>17</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>16</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>17</indent>
+      <string />
+      <parameters>5 86 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>18</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>18</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>18</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>17</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>18</indent>
+      <string />
+      <parameters>5 93 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>19</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>19</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>19</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>18</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>19</indent>
+      <string />
+      <parameters>5 99 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>20</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>20</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>20</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>19</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>20</indent>
+      <string />
+      <parameters>5 105 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>21</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>21</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>21</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>20</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>21</indent>
+      <string />
+      <parameters>5 111 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>22</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>22</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>22</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>21</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>22</indent>
+      <string />
+      <parameters>5 117 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>23</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>23</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>23</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>22</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>23</indent>
+      <string />
+      <parameters>5 123 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>24</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>24</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>24</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>23</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>24</indent>
+      <string />
+      <parameters>5 129 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>25</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>25</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>25</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>24</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>25</indent>
+      <string />
+      <parameters>5 135 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>26</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>26</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>26</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>25</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>26</indent>
+      <string />
+      <parameters>5 140 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>27</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>27</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>27</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>26</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>27</indent>
+      <string />
+      <parameters>5 146 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>28</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>28</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>28</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>27</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>28</indent>
+      <string />
+      <parameters>5 151 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>29</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>29</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>29</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>28</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>29</indent>
+      <string />
+      <parameters>5 157 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>30</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>30</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>30</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>29</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>30</indent>
+      <string />
+      <parameters>5 163 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>31</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>31</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>31</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>30</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>31</indent>
+      <string />
+      <parameters>5 169 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>32</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>32</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>32</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>31</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>32</indent>
+      <string />
+      <parameters>5 175 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>33</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>33</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>33</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>32</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>33</indent>
+      <string />
+      <parameters>5 181 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>34</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>34</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>34</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>33</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>34</indent>
+      <string />
+      <parameters>5 202 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>35</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>35</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>35</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>34</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>35</indent>
+      <string />
+      <parameters>5 66 0 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>36</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>36</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>36</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>35</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>36</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>35</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>35</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>34</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>34</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>33</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>33</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>32</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>32</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>31</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>31</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>30</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>30</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>29</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>29</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>28</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>28</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>27</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>27</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>26</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>26</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>25</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>25</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>24</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>24</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>23</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>23</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>22</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>22</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>21</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>21</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>20</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>20</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>19</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>19</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>18</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>18</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>17</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>17</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>16</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>16</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>15</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>15</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>14</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>14</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>13</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>13</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>12</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>12</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>11</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>11</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>10</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>10</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>9</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>9</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>8</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>8</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>7</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>7</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>6</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
       <indent>1</indent>
       <string />
-      <parameters>0 0 2983 0 1</parameters>
+      <parameters />
     </EventCommand>
     <EventCommand>
       <code>10</code>
@@ -72,22 +1506,256 @@
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>10210</code>
+      <code>12010</code>
       <indent>0</indent>
-      <string />
-      <parameters>0 2501 2501 2</parameters>
+      <string>바드(남)</string>
+      <parameters>5 241 1 0 0 1</parameters>
     </EventCommand>
     <EventCommand>
-      <code>10210</code>
-      <indent>0</indent>
+      <code>10460</code>
+      <indent>1</indent>
       <string />
-      <parameters>0 469 469 1</parameters>
+      <parameters>0 0 0 0 9999 0</parameters>
     </EventCommand>
     <EventCommand>
-      <code>10210</code>
+      <code>10470</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
       <indent>0</indent>
       <string />
-      <parameters>0 470 470 1</parameters>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>0</indent>
+      <string>바드(여)</string>
+      <parameters>5 241 1 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>0</indent>
+      <string>바드(남)</string>
+      <parameters>5 242 1 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>0</indent>
+      <string>바드(여)</string>
+      <parameters>5 242 1 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>0</indent>
+      <string>바드(남)</string>
+      <parameters>5 243 1 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>0</indent>
+      <string>바드(여)</string>
+      <parameters>5 243 1 0 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 0 0 9999 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10470</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 0 0 999</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
     </EventCommand>
   </event_commands>
 </CommonEvent>
