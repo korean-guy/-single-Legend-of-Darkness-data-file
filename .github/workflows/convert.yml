@@ -1,6 +1,5 @@
 name: RPG Maker Data & Release
 
-
 on:
   push:
     paths:
@@ -64,6 +63,7 @@ jobs:
         env:
           GITHUB_EVENT_BEFORE: ${{ github.event.before }}
           GITHUB_SHA: ${{ github.sha }}
+          GITHUB_REF_NAME: ${{ github.ref_name }}
         run: |
           python3 - << 'EOF'
           import os, glob, re, shutil, subprocess, zipfile
@@ -268,7 +268,8 @@ jobs:
                           save_xml(e, os.path.join("source code/db_parts", rel))
               open("source code/db_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
               summary.append(f"* LDB 갱신 ({os.path.basename(target)})")
-              for f in ldb_files: os.remove(f)
+              for f in ldb_files:
+                  if os.path.exists(f): os.remove(f)
               if os.path.exists(edb): os.remove(edb)
 
           if lmt_files:
@@ -289,7 +290,8 @@ jobs:
                   order.append(rel); save_xml(ch, os.path.join("source code/lmt_parts", rel))
               open("source code/lmt_parts/manifest.txt", "w", encoding="utf-8").write("\n".join(order))
               summary.append(f"* LMT 맵 트리 갱신 ({os.path.basename(target)})")
-              for f in lmt_files: os.remove(f)
+              for f in lmt_files:
+                  if os.path.exists(f): os.remove(f)
               if os.path.exists(emt): os.remove(emt)
 
           if lmu_files:
@@ -318,7 +320,7 @@ jobs:
                       rel = f"{idx:02d}_{ch.tag}.xml"
                       order.append(rel); save_xml(ch, os.path.join(m_dir, rel))
               open(os.path.join(m_dir, "manifest.txt"), "w", encoding="utf-8").write("\n".join(order))
-              os.remove(target)
+              if os.path.exists(target): os.remove(target)
               if os.path.exists(emu): os.remove(emu)
 
           if lmu_files:
@@ -335,6 +337,18 @@ jobs:
                       os.makedirs(os.path.dirname(dst_gd), exist_ok=True)
                       shutil.move(gd_src, dst_gd)
               summary.append(f"* 게임 데이터 추가/갱신: {len(isolated_gamedata_files)}개 파일 (game data/)")
+
+          # 처리가 끝난 임시 격리 파일(upload/ 아래 잔여 .ldb/.lmt/.lmu 및 빈 폴더) 정리
+          for root_dir, dirs, files in os.walk("upload", topdown=False):
+              for fn in files:
+                  if fn.lower().endswith(DATA_EXTS):
+                      fp = os.path.join(root_dir, fn)
+                      if os.path.exists(fp):
+                          os.remove(fp)
+              for dn in dirs:
+                  dp = os.path.join(root_dir, dn)
+                  if os.path.isdir(dp) and not os.listdir(dp):
+                      os.rmdir(dp)
 
           if uploaded_any:
               open("has_upload.flag", "w").close()
@@ -586,27 +600,36 @@ jobs:
               CUSTOM_PR_TITLE=$(cat custom_pr_title.txt)
               rm -f custom_pr_title.txt
             fi
-            git add upload "game data" "source code" 2>/dev/null || true
-            git add -u
+
+            TARGET_BR="$BR"
+            if [ "$BR" = "main" ]; then
+              KST_NOW=$(TZ='Asia/Seoul' date +%Y%m%d-%H%M%S)
+              TARGET_BR="${BR_PREFIX}-${KST_NOW}"
+            fi
+            SAFE_BR=$(echo "$TARGET_BR" | tr '/\\' '__')
+            mkdir -p "upload/$SAFE_BR"
+            find upload -maxdepth 1 -type f \( -iname "*.ldb" -o -iname "*.lmt" -o -iname "*.lmu" \) -exec mv -t "upload/$SAFE_BR" {} + 2>/dev/null || true
+            rm -rf "upload/$SAFE_BR"
+            rmdir upload 2>/dev/null || true
+
+            git add -A
             if ! git diff --quiet || ! git diff --staged --quiet; then
               if [ "$BR" = "main" ]; then
-                KST_NOW=$(TZ='Asia/Seoul' date +%Y%m%d-%H%M%S)
-                NEW_BR="${BR_PREFIX}-${KST_NOW}"
-                git checkout -b "$NEW_BR"
+                git checkout -b "$TARGET_BR"
                 git commit -F commit_msg.txt
-                git push -u origin "$NEW_BR"
+                git push -u origin "$TARGET_BR"
                 if [ "$SKIP_PR" -eq 0 ]; then
                   if [ -n "$CUSTOM_PR_TITLE" ]; then
-                    PR_TITLE="${CUSTOM_PR_TITLE} - RPG 데이터 수정 반영 (${NEW_BR})"
+                    PR_TITLE="${CUSTOM_PR_TITLE} - RPG 데이터 수정 반영 (${TARGET_BR})"
                   else
-                    PR_TITLE="RPG 데이터 수정 반영 ($NEW_BR)"
+                    PR_TITLE="RPG 데이터 수정 반영 ($TARGET_BR)"
                   fi
                   PR_BODY=$(cat commit_msg.txt)
-                  PR_URL=$(gh pr create --base main --head "$NEW_BR" --title "$PR_TITLE" --body-file commit_msg.txt || true)
+                  PR_URL=$(gh pr create --base main --head "$TARGET_BR" --title "$PR_TITLE" --body-file commit_msg.txt || true)
                   PR_NUM=$(echo "$PR_URL" | grep -oE '[0-9]+$' || true)
-                  apply_pr_labels "$PR_NUM" "$NEW_BR $PR_TITLE $PR_BODY"
+                  apply_pr_labels "$PR_NUM" "$TARGET_BR $PR_TITLE $PR_BODY"
                   BODY_SUMMARY="${SUMMARY_TEXT:-변경 내역 확인 필요}"
-                  printf -v MSG_PR '[Github] 새 PR이 생성되었습니다.\n- 브랜치: %s\n- 요약:\n%s\n- PR 목록: %s/pulls' "$NEW_BR" "$BODY_SUMMARY" "$REPO_URL"
+                  printf -v MSG_PR '[Github] 새 PR이 생성되었습니다.\n- 브랜치: %s\n- 요약:\n%s\n- PR 목록: %s/pulls' "$TARGET_BR" "$BODY_SUMMARY" "$REPO_URL"
                   send_discord "$MSG_PR"
                 fi
               else
