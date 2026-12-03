@@ -1,6 +1,8 @@
 name: PR Conflict Discord Alert
 
 on:
+  pull_request:
+    types: [opened, synchronize, reopened]
   push:
     branches:
       - main
@@ -17,12 +19,14 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Check open PRs for conflicts, update PR body & notify Discord
+      - name: Check PR conflicts against main & other open PRs
         env:
           GH_TOKEN: ${{ secrets.PR_PAT || secrets.GITHUB_TOKEN }}
           PR_PAT: ${{ secrets.PR_PAT }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           REPO: ${{ github.repository }}
+          EVENT_NAME: ${{ github.event_name }}
+          TRIGGER_PR_NUM: ${{ github.event.pull_request.number }}
         run: |
           if [ -n "$PR_PAT" ] && [ -n "$REPO" ]; then
             git remote set-url origin "https://x-access-token:${PR_PAT}@github.com/${REPO}.git"
@@ -35,6 +39,8 @@ jobs:
           token = os.environ.get("GH_TOKEN", "")
           webhook = os.environ.get("DISCORD_WEBHOOK_URL", "")
           repo = os.environ.get("REPO", "")
+          event_name = os.environ.get("EVENT_NAME", "")
+          trigger_pr_raw = os.environ.get("TRIGGER_PR_NUM", "")
 
           if not (token and repo):
               raise SystemExit(0)
@@ -112,47 +118,50 @@ jobs:
 
               return norm
 
-          def get_conflict_items(pr_num):
-              base_ref = "origin/main" if subprocess.run(["git", "rev-parse", "--verify", "origin/main"], capture_output=True).returncode == 0 else "HEAD"
+          def fetch_pr_sha(pr_num):
               ref_name = f"pr-{pr_num}-head"
               subprocess.run(["git", "branch", "-D", ref_name], capture_output=True)
-
               fetch = subprocess.run(
                   ["git", "fetch", "--depth=0", "origin", f"pull/{pr_num}/head:{ref_name}"],
                   capture_output=True, text=True
               )
               if fetch.returncode != 0:
                   print(f"PR #{pr_num}: git fetch failed: {fetch.stderr}")
-                  return []
-
-              base_sha = subprocess.run(["git", "rev-parse", base_ref], capture_output=True, text=True).stdout.strip()
-              head_sha = subprocess.run(["git", "rev-parse", ref_name], capture_output=True, text=True).stdout.strip()
+                  return ""
+              sha = subprocess.run(["git", "rev-parse", ref_name], capture_output=True, text=True).stdout.strip()
               subprocess.run(["git", "branch", "-D", ref_name], capture_output=True)
+              return sha
 
-              tmp_dir = tempfile.mkdtemp(prefix=f"pr_{pr_num}_conflict_")
+          def simulate_merge_conflicts(base_sha, target_shas_with_tags):
+              # target_shas_with_tags: [(sha, tag_prefix)]
+              results = []
+              tmp_dir = tempfile.mkdtemp(prefix="pr_sim_")
               try:
                   subprocess.run(["git", "clone", "--no-hardlinks", ".", tmp_dir], check=True, capture_output=True)
-                  subprocess.run(["git", "-C", tmp_dir, "checkout", "--detach", base_sha], check=True, capture_output=True)
                   subprocess.run(["git", "-C", tmp_dir, "config", "user.email", "bot@example.com"], check=True, capture_output=True)
                   subprocess.run(["git", "-C", tmp_dir, "config", "user.name", "Bot"], check=True, capture_output=True)
-                  subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", head_sha], capture_output=True)
 
-                  unmerged = subprocess.run(
-                      ["git", "-C", tmp_dir, "diff", "--name-only", "--diff-filter=U"],
-                      capture_output=True, text=True, encoding="utf-8", errors="replace"
-                  ).stdout.splitlines()
-
-                  seen = []
-                  for raw_p in unmerged:
-                      p = raw_p.strip()
-                      if not p or p.endswith("manifest.txt"):
+                  for sha, prefix in target_shas_with_tags:
+                      if not sha:
                           continue
-                      label = format_conflict_path(p, tmp_dir)
-                      if label not in seen:
-                          seen.append(label)
-                  return seen
+                      subprocess.run(["git", "-C", tmp_dir, "checkout", "--force", "--detach", base_sha], check=True, capture_output=True)
+                      subprocess.run(["git", "-C", tmp_dir, "clean", "-fd"], capture_output=True)
+                      subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", sha], capture_output=True)
+                      unmerged = subprocess.run(
+                          ["git", "-C", tmp_dir, "diff", "--name-only", "--diff-filter=U"],
+                          capture_output=True, text=True, encoding="utf-8", errors="replace"
+                      ).stdout.splitlines()
+                      for raw_p in unmerged:
+                          p = raw_p.strip()
+                          if not p or p.endswith("manifest.txt"):
+                              continue
+                          label = format_conflict_path(p, tmp_dir)
+                          formatted = f"[{prefix}] {label}" if prefix else label
+                          if formatted not in results:
+                              results.append(formatted)
               finally:
                   shutil.rmtree(tmp_dir, ignore_errors=True)
+              return results
 
           MARKER_START = "<!-- CONFLICT_LIST_START -->"
           MARKER_END = "<!-- CONFLICT_LIST_END -->"
@@ -171,7 +180,7 @@ jobs:
                   extra = f"\n- 외 {len(items) - 30}건" if len(items) > 30 else ""
                   block = (
                       f"{MARKER_START}\n"
-                      f"### ⚠️ 병합 충돌 항목\n"
+                      f"### ⚠️ 병합 충돌 / 다른 PR 겹침 항목\n"
                       f"{bullets}{extra}\n"
                       f"{MARKER_END}"
                   )
@@ -181,54 +190,107 @@ jobs:
 
               if new_body != body:
                   api_req("PATCH", f"https://api.github.com/repos/{repo}/pulls/{pr_num}", {"body": new_body})
-                  print(f"PR #{pr_num}: body updated (conflict items={len(items)}).")
+                  print(f"PR #{pr_num}: body updated (items={len(items)}).")
 
           open_prs = api_req("GET", f"https://api.github.com/repos/{repo}/pulls?state=open&per_page=100")
-          target_prs = [p["number"] for p in open_prs if "number" in p]
+          pr_map = {p["number"]: p for p in open_prs if "number" in p}
 
-          conflicts = []
-          for pr_num in target_prs:
-              pr_url = f"https://api.github.com/repos/{repo}/pulls/{pr_num}"
-              pr_data = {}
-              for _ in range(5):
-                  pr_data = api_req("GET", pr_url)
-                  mergeable = pr_data.get("mergeable")
-                  state = pr_data.get("mergeable_state")
+          if event_name == "pull_request" and trigger_pr_raw and trigger_pr_raw.isdigit():
+              check_pr_nums = [int(trigger_pr_raw)]
+          else:
+              check_pr_nums = list(pr_map.keys())
+
+          base_ref = "origin/main" if subprocess.run(["git", "rev-parse", "--verify", "origin/main"], capture_output=True).returncode == 0 else "HEAD"
+          base_sha = subprocess.run(["git", "rev-parse", base_ref], capture_output=True, text=True).stdout.strip()
+
+          # 열린 PR들의 head SHA 캐싱
+          head_shas = {}
+          for p_num in set(check_pr_nums) | set(pr_map.keys()):
+              sha = fetch_pr_sha(p_num)
+              if sha:
+                  head_shas[p_num] = sha
+
+          alerts = []
+          for pr_num in check_pr_nums:
+              pr_info = pr_map.get(pr_num)
+              if not pr_info:
+                  pr_info = api_req("GET", f"https://api.github.com/repos/{repo}/pulls/{pr_num}")
+
+              for _ in range(4):
+                  mergeable = pr_info.get("mergeable")
+                  state = pr_info.get("mergeable_state")
                   if mergeable is not None and state not in (None, "unknown"):
                       break
-                  time.sleep(3)
+                  time.sleep(2)
+                  pr_info = api_req("GET", f"https://api.github.com/repos/{repo}/pulls/{pr_num}")
 
-              mergeable = pr_data.get("mergeable")
-              state = pr_data.get("mergeable_state")
-              current_body = pr_data.get("body", "")
+              mergeable = pr_info.get("mergeable")
+              state = pr_info.get("mergeable_state")
+              current_body = pr_info.get("body", "")
+              my_sha = head_shas.get(pr_num, "")
 
-              if mergeable is False or state == "dirty":
-                  items = get_conflict_items(pr_num)
-                  sync_pr_body(pr_num, current_body, items)
-                  conflicts.append({
+              items = []
+              # 1) main 브랜치 직접 충돌 검사
+              if (mergeable is False or state == "dirty") and my_sha:
+                  items.extend(simulate_merge_conflicts(base_sha, [(my_sha, "main 충돌")]))
+
+              # 2) 다른 열려 있는 PR과의 겹침(충돌 예상) 검사
+              if my_sha:
+                  for other_num, other_pr in pr_map.items():
+                      if other_num == pr_num:
+                          continue
+                      other_sha = head_shas.get(other_num, "")
+                      if not other_sha:
+                          continue
+                      # base_sha 위에 other_sha가 먼저 반영된 상태에서 my_sha를 합칠 때 충돌 나는 항목
+                      tmp_dir = tempfile.mkdtemp(prefix=f"pr_cross_{pr_num}_{other_num}_")
+                      try:
+                          subprocess.run(["git", "clone", "--no-hardlinks", ".", tmp_dir], check=True, capture_output=True)
+                          subprocess.run(["git", "-C", tmp_dir, "config", "user.email", "bot@example.com"], check=True, capture_output=True)
+                          subprocess.run(["git", "-C", tmp_dir, "config", "user.name", "Bot"], check=True, capture_output=True)
+                          subprocess.run(["git", "-C", tmp_dir, "checkout", "--force", "--detach", base_sha], check=True, capture_output=True)
+                          m1 = subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", other_sha], capture_output=True)
+                          if m1.returncode == 0:
+                              subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", my_sha], capture_output=True)
+                              unmerged = subprocess.run(
+                                  ["git", "-C", tmp_dir, "diff", "--name-only", "--diff-filter=U"],
+                                  capture_output=True, text=True, encoding="utf-8", errors="replace"
+                              ).stdout.splitlines()
+                              for raw_p in unmerged:
+                                  p = raw_p.strip()
+                                  if not p or p.endswith("manifest.txt"):
+                                      continue
+                                  label = format_conflict_path(p, tmp_dir)
+                                  tagged = f"[PR #{other_num} 겹침] {label}"
+                                  if tagged not in items:
+                                      items.append(tagged)
+                      finally:
+                          shutil.rmtree(tmp_dir, ignore_errors=True)
+
+              sync_pr_body(pr_num, current_body, items)
+
+              if items or mergeable is False or state == "dirty":
+                  alerts.append({
                       "number": pr_num,
-                      "title": pr_data.get("title", ""),
-                      "url": pr_data.get("html_url", ""),
-                      "branch": (pr_data.get("head") or {}).get("ref", ""),
+                      "title": pr_info.get("title", ""),
+                      "url": pr_info.get("html_url", ""),
+                      "branch": (pr_info.get("head") or {}).get("ref", ""),
                       "items": items,
                   })
-              else:
-                  sync_pr_body(pr_num, current_body, [])
-                  print(f"PR #{pr_num}: No conflict (mergeable={mergeable}, state={state})")
 
-          if conflicts and webhook:
-              lines = ["[Github] PR 충돌(Conflict)이 감지되었습니다."]
-              for c in conflicts:
+          if alerts and webhook:
+              lines = ["[Github] PR 충돌 또는 다른 PR과의 겹침이 감지되었습니다."]
+              for c in alerts:
                   lines.append(f"- PR: #{c['number']} {c['title']}")
                   lines.append(f"  · 브랜치: {c['branch']}")
                   if c["items"]:
-                      lines.append("  · 충돌 항목:")
+                      lines.append("  · 충돌/겹침 항목:")
                       for item in c["items"][:15]:
                           lines.append(f"    - {item}")
                       if len(c["items"]) > 15:
                           lines.append(f"    - 외 {len(c['items']) - 15}건")
                   else:
-                      lines.append("  · 충돌 항목: (상세 경로 파싱 불가 - PR 본문/충돌 파일 확인 필요)")
+                      lines.append("  · 충돌/겹침 항목: (상세 경로 파싱 불가 - PR 본문 확인 필요)")
                   lines.append(f"  · 링크: {c['url']}")
               msg = "\n".join(lines)
               d_req = urllib.request.Request(
@@ -237,5 +299,5 @@ jobs:
                   headers={"Content-Type": "application/json", "User-Agent": "GitHub-Actions"},
               )
               urllib.request.urlopen(d_req, timeout=10)
-              print(f"Conflict notification sent for {len(conflicts)} PR(s).")
+              print(f"Alert sent for {len(alerts)} PR(s).")
           EOF
