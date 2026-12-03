@@ -13,14 +13,23 @@ jobs:
   check_conflict:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
       - name: Check open PRs for conflicts and notify Discord
         env:
           GH_TOKEN: ${{ secrets.PR_PAT || secrets.GITHUB_TOKEN }}
+          PR_PAT: ${{ secrets.PR_PAT }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           REPO: ${{ github.repository }}
         run: |
+          if [ -n "$PR_PAT" ] && [ -n "$REPO" ]; then
+            git remote set-url origin "https://x-access-token:${PR_PAT}@github.com/${REPO}.git"
+          fi
           python3 - << 'EOF'
-          import json, os, time, urllib.request
+          import json, os, re, subprocess, time, urllib.request
+          import xml.etree.ElementTree as ET
 
           token = os.environ.get("GH_TOKEN", "")
           webhook = os.environ.get("DISCORD_WEBHOOK_URL", "")
@@ -40,6 +49,81 @@ jobs:
               with urllib.request.urlopen(req, timeout=15) as resp:
                   return json.loads(resp.read().decode("utf-8"))
 
+          def read_xml_name(path):
+              if not os.path.isfile(path):
+                  return ""
+              try:
+                  root = ET.parse(path).getroot()
+                  name_el = root.find("name")
+                  if name_el is not None and name_el.text:
+                      return name_el.text.strip()
+              except Exception:
+                  pass
+              return ""
+
+          def format_conflict_path(fp):
+              norm = fp.replace("\\", "/")
+              # 1. DB 항목: source code/db_parts/00_actors/0001_0050/Actor_0001.xml
+              m_db = re.match(r"^source code/db_parts/\d+_([^/]+)/(?:\d+_\d+/)?([^/]+)\.xml$", norm)
+              if m_db:
+                  section, fname = m_db.group(1), m_db.group(2)
+                  item_label = fname.replace("_", " ")
+                  xml_name = read_xml_name(norm)
+                  suffix = f" ({xml_name})" if xml_name else ""
+                  return f"DB > {section} > {item_label}{suffix}"
+
+              # 2. 맵 이벤트: source code/map_parts/Map0001/04_events/event_0004.xml
+              m_ev = re.match(r"^source code/map_parts/([^/]+)/\d+_events/event_(\d+)\.xml$", norm)
+              if m_ev:
+                  map_name, ev_id = m_ev.group(1), m_ev.group(2)
+                  xml_name = read_xml_name(norm)
+                  suffix = f" ({xml_name})" if xml_name else ""
+                  return f"MAP > {map_name} > event {ev_id}{suffix}"
+
+              # 3. 맵 속성 등 기타 맵 파일: source code/map_parts/Map0001/00_chipset_id.xml
+              m_map = re.match(r"^source code/map_parts/([^/]+)/\d+_([^/]+)\.xml$", norm)
+              if m_map:
+                  return f"MAP > {m_map.group(1)} > {m_map.group(2)}"
+
+              # 4. 맵 트리: source code/lmt_parts/01_maps.xml
+              m_lmt = re.match(r"^source code/lmt_parts/\d+_([^/]+)\.xml$", norm)
+              if m_lmt:
+                  return f"MapTree > {m_lmt.group(1)}"
+
+              # 5. 게임 데이터: game data/...
+              if norm.startswith("game data/"):
+                  return f"GAME DATA > {norm[len('game data/'):]}"
+
+              return norm
+
+          def get_conflict_items(pr_num):
+              ref_name = f"pr-{pr_num}-head"
+              fetch = subprocess.run(
+                  ["git", "fetch", "--depth=2", "origin", f"pull/{pr_num}/head:{ref_name}"],
+                  capture_output=True, text=True
+              )
+              if fetch.returncode != 0:
+                  return []
+
+              mt = subprocess.run(
+                  ["git", "merge-tree", "--write-tree", "--name-only", "--no-messages", "HEAD", ref_name],
+                  capture_output=True, text=True, encoding="utf-8"
+              )
+              subprocess.run(["git", "branch", "-D", ref_name], capture_output=True)
+
+              if mt.returncode == 0:
+                  return []
+
+              raw_lines = [l.strip() for l in mt.stdout.splitlines()[1:] if l.strip()]
+              seen = []
+              for path in raw_lines:
+                  if path.endswith("manifest.txt"):
+                      continue
+                  label = format_conflict_path(path)
+                  if label not in seen:
+                      seen.append(label)
+              return seen
+
           open_prs = api_get(f"https://api.github.com/repos/{repo}/pulls?state=open&per_page=100")
           target_prs = [p["number"] for p in open_prs if "number" in p]
 
@@ -58,11 +142,13 @@ jobs:
               mergeable = pr_data.get("mergeable")
               state = pr_data.get("mergeable_state")
               if mergeable is False or state == "dirty":
+                  items = get_conflict_items(pr_num)
                   conflicts.append({
                       "number": pr_num,
                       "title": pr_data.get("title", ""),
                       "url": pr_data.get("html_url", ""),
                       "branch": (pr_data.get("head") or {}).get("ref", ""),
+                      "items": items,
                   })
               else:
                   print(f"PR #{pr_num}: No conflict (mergeable={mergeable}, state={state})")
@@ -72,6 +158,12 @@ jobs:
               for c in conflicts:
                   lines.append(f"- PR: #{c['number']} {c['title']}")
                   lines.append(f"  · 브랜치: {c['branch']}")
+                  if c["items"]:
+                      lines.append("  · 충돌 항목:")
+                      for item in c["items"][:15]:
+                          lines.append(f"    - {item}")
+                      if len(c["items"]) > 15:
+                          lines.append(f"    - 외 {len(c['items']) - 15}건")
                   lines.append(f"  · 링크: {c['url']}")
               msg = "\n".join(lines)
               d_req = urllib.request.Request(
