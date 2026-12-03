@@ -212,6 +212,10 @@ jobs:
           lmt_files = [p for p in raw_data_candidates if p.lower().endswith(".lmt")]
           lmu_files = [p for p in raw_data_candidates if p.lower().endswith(".lmu")]
 
+          db_changed = bool(ldb_files)
+          lmt_changed = bool(lmt_files)
+          map_changed = bool(lmu_files)
+
           def stage_processed_data_file(src_path):
               if os.path.exists(src_path):
                   dst = os.path.join("_staged_data_files", os.path.basename(src_path))
@@ -342,7 +346,8 @@ jobs:
                   msg_sections.append("\n".join(summary))
               open(os.path.join(TMP_DIR, "commit_msg.txt"), "w", encoding="utf-8").write("\n\n".join(msg_sections))
 
-          if os.path.exists("source code/db_parts/manifest.txt"):
+          # 변동이 있는 대상만 새로 빌드합니다.
+          if db_changed and os.path.exists("source code/db_parts/manifest.txt"):
               order = [l.strip() for l in open("source code/db_parts/manifest.txt", encoding="utf-8") if l.strip()]
               n_root = ET.Element("LDB"); db_node = ET.SubElement(n_root, "Database"); merged = {}
               for rel in order:
@@ -377,8 +382,10 @@ jobs:
               open("release_out/RPG_RT.edb", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
               subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.edb"], cwd="release_out", check=True)
               os.remove("release_out/RPG_RT.edb")
+              if os.path.exists("release_out/RPG_RT.ldb"):
+                  shutil.copy2("release_out/RPG_RT.ldb", "release_assets/RPG_RT.ldb")
 
-          if os.path.exists("source code/lmt_parts/manifest.txt"):
+          if lmt_changed and os.path.exists("source code/lmt_parts/manifest.txt"):
               order = [l.strip() for l in open("source code/lmt_parts/manifest.txt", encoding="utf-8") if l.strip()]
               n_root = ET.Element("LMT"); tm_node = ET.SubElement(n_root, "TreeMap")
               for rel in order:
@@ -388,36 +395,33 @@ jobs:
               open("release_out/RPG_RT.emt", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
               subprocess.run(["lcf2xml", "--encoding", "949", "RPG_RT.emt"], cwd="release_out", check=True)
               os.remove("release_out/RPG_RT.emt")
+              if os.path.exists("release_out/RPG_RT.lmt"):
+                  shutil.copy2("release_out/RPG_RT.lmt", "release_assets/RPG_RT.lmt")
 
-          has_maps = False
-          for m_dir in sorted(glob.glob("source code/map_parts/*")):
-              mf = os.path.join(m_dir, "manifest.txt")
-              if os.path.exists(mf):
-                  has_maps = True
-                  map_key = os.path.basename(m_dir)
-                  order = [l.strip() for l in open(mf, encoding="utf-8") if l.strip()]
-                  n_root = ET.Element("LMU"); map_node = ET.SubElement(n_root, "Map"); ev_parent = None
-                  for rel in order:
-                      fp = os.path.join(m_dir, rel)
-                      if os.path.exists(fp):
-                          pr = ET.parse(fp).getroot()
-                          if "_events/" in rel:
-                              if ev_parent is None: ev_parent = ET.SubElement(map_node, "events")
-                              ev_parent.append(pr)
-                          else: map_node.append(pr)
-                  ET.indent(n_root, space="  ")
-                  emu_name = f"{map_key}.emu"
-                  open(os.path.join("release_maps", emu_name), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
-                  subprocess.run(["lcf2xml", "--encoding", "949", emu_name], cwd="release_maps", check=True)
-                  os.remove(os.path.join("release_maps", emu_name))
-
-          for bin_name in ("RPG_RT.ldb", "RPG_RT.lmt"):
-              bin_src = os.path.join("release_out", bin_name)
-              if os.path.exists(bin_src):
-                  shutil.copy2(bin_src, os.path.join("release_assets", bin_name))
-
-          if has_maps:
-              shutil.make_archive("release_assets/maps", "zip", "release_maps")
+          if map_changed:
+              has_maps = False
+              for m_dir in sorted(glob.glob("source code/map_parts/*")):
+                  mf = os.path.join(m_dir, "manifest.txt")
+                  if os.path.exists(mf):
+                      has_maps = True
+                      map_key = os.path.basename(m_dir)
+                      order = [l.strip() for l in open(mf, encoding="utf-8") if l.strip()]
+                      n_root = ET.Element("LMU"); map_node = ET.SubElement(n_root, "Map"); ev_parent = None
+                      for rel in order:
+                          fp = os.path.join(m_dir, rel)
+                          if os.path.exists(fp):
+                              pr = ET.parse(fp).getroot()
+                              if "_events/" in rel:
+                                  if ev_parent is None: ev_parent = ET.SubElement(map_node, "events")
+                                  ev_parent.append(pr)
+                              else: map_node.append(pr)
+                      ET.indent(n_root, space="  ")
+                      emu_name = f"{map_key}.emu"
+                      open(os.path.join("release_maps", emu_name), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(n_root, encoding="unicode"))
+                      subprocess.run(["lcf2xml", "--encoding", "949", emu_name], cwd="release_maps", check=True)
+                      os.remove(os.path.join("release_maps", emu_name))
+              if has_maps:
+                  shutil.make_archive("release_assets/maps", "zip", "release_maps")
 
           before_sha = os.environ.get("GITHUB_EVENT_BEFORE", "")
           after_sha = os.environ.get("GITHUB_SHA", "HEAD")
@@ -519,7 +523,6 @@ jobs:
           CUSTOM_TITLE_FILE="$TMP_DIR/custom_pr_title.txt"
           GAMEDATA_FLAG_FILE="$TMP_DIR/gamedata_changed.flag"
 
-          # 저장소 루트에 잘못 생성될 수 있는 임시 상태 파일 제거
           rm -f commit_msg.txt has_upload.flag skip_pr.flag branch_prefix.txt custom_pr_title.txt gamedata_changed.flag
 
           send_discord() {
@@ -717,6 +720,7 @@ jobs:
                 fi
               fi
 
+              # 새로 빌드되지 않은 에셋은 이전 릴리즈 자산을 그대로 유지합니다.
               for keep_name in "Legend.of.Darkness.zip" "Legend of Darkness.zip" "maps.zip" "RPG_RT.ldb" "RPG_RT.lmt"; do
                 if [ ! -e "release_assets/$keep_name" ] && [ -f "_prev_rel/$keep_name" ]; then
                   cp -p "_prev_rel/$keep_name" "release_assets/$keep_name"
@@ -774,7 +778,7 @@ jobs:
               shutil.make_archive("release_assets/Legend.of.Darkness", "zip", package_root)
               print("Legend.of.Darkness.zip regenerated from current game data and release assets.")
           else:
-              print("No files available for Legend of Darkness.zip; previous asset will be retained if present.")
+              print("No files available for Legend.of.Darkness.zip; previous asset will be retained if present.")
           PYEOF
               rm -rf _legend_pkg_tmp "$GAMEDATA_FLAG_FILE"
             fi
