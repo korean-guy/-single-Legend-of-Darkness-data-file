@@ -3,7 +3,7 @@
 * [릴리즈 목록 바로가기](https://github.com/korean-guy/Legend-of-Darkness-data/releases)
 # RPG Maker 2003 공동 편집 자동화 가이드
 
-RPG Maker 2003(CP949)의 핵심 데이터 파일(`.ldb`, `.lmt`, `.lmu`)과 게임 데이터 파일(`game data/`)을 GitHub에서 안전하게 공동 편집하고, 변경 내역을 자동으로 XML 분할·병합 및 `Releases`에 반영하기 위한 저장소입니다.
+RPG Maker 2003의 핵심 데이터 파일(`.ldb`, `.lmt`, `.lmu`)과 게임 데이터 파일(`game data/`)을 GitHub에서 안전하게 공동 편집하고, 변경 내역을 자동으로 XML 분할·병합 및 `Releases`에 반영하기 위한 저장소입니다.
 
 ---
 
