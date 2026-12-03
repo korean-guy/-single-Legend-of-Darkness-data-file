@@ -7,7 +7,7 @@ on:
 
 permissions:
   contents: read
-  pull-requests: read
+  pull-requests: write
 
 jobs:
   check_conflict:
@@ -15,9 +15,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          fetch-depth: 0
 
-      - name: Check open PRs for conflicts and notify Discord
+      - name: Check open PRs for conflicts, update PR body & notify Discord
         env:
           GH_TOKEN: ${{ secrets.PR_PAT || secrets.GITHUB_TOKEN }}
           PR_PAT: ${{ secrets.PR_PAT }}
@@ -27,6 +27,7 @@ jobs:
           if [ -n "$PR_PAT" ] && [ -n "$REPO" ]; then
             git remote set-url origin "https://x-access-token:${PR_PAT}@github.com/${REPO}.git"
           fi
+          git fetch origin main --depth=2 || true
           python3 - << 'EOF'
           import json, os, re, subprocess, time, urllib.request
           import xml.etree.ElementTree as ET
@@ -42,12 +43,15 @@ jobs:
               "Authorization": f"Bearer {token}",
               "Accept": "application/vnd.github+json",
               "User-Agent": "GitHub-Actions-Conflict-Check",
+              "Content-Type": "application/json",
           }
 
-          def api_get(url):
-              req = urllib.request.Request(url, headers=headers)
-              with urllib.request.urlopen(req, timeout=15) as resp:
-                  return json.loads(resp.read().decode("utf-8"))
+          def api_req(method, url, payload=None):
+              data = json.dumps(payload).encode("utf-8") if payload is not None else None
+              req = urllib.request.Request(url, data=data, headers=headers, method=method)
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  raw = resp.read().decode("utf-8")
+                  return json.loads(raw) if raw else {}
 
           def read_xml_name(path):
               if not os.path.isfile(path):
@@ -62,8 +66,7 @@ jobs:
               return ""
 
           def format_conflict_path(fp):
-              norm = fp.replace("\\", "/")
-              # 1. DB 항목: source code/db_parts/00_actors/0001_0050/Actor_0001.xml
+              norm = fp.replace("\\", "/").strip()
               m_db = re.match(r"^source code/db_parts/\d+_([^/]+)/(?:\d+_\d+/)?([^/]+)\.xml$", norm)
               if m_db:
                   section, fname = m_db.group(1), m_db.group(2)
@@ -72,7 +75,6 @@ jobs:
                   suffix = f" ({xml_name})" if xml_name else ""
                   return f"DB > {section} > {item_label}{suffix}"
 
-              # 2. 맵 이벤트: source code/map_parts/Map0001/04_events/event_0004.xml
               m_ev = re.match(r"^source code/map_parts/([^/]+)/\d+_events/event_(\d+)\.xml$", norm)
               if m_ev:
                   map_name, ev_id = m_ev.group(1), m_ev.group(2)
@@ -80,43 +82,58 @@ jobs:
                   suffix = f" ({xml_name})" if xml_name else ""
                   return f"MAP > {map_name} > event {ev_id}{suffix}"
 
-              # 3. 맵 속성 등 기타 맵 파일: source code/map_parts/Map0001/00_chipset_id.xml
               m_map = re.match(r"^source code/map_parts/([^/]+)/\d+_([^/]+)\.xml$", norm)
               if m_map:
                   return f"MAP > {m_map.group(1)} > {m_map.group(2)}"
 
-              # 4. 맵 트리: source code/lmt_parts/01_maps.xml
               m_lmt = re.match(r"^source code/lmt_parts/\d+_([^/]+)\.xml$", norm)
               if m_lmt:
                   return f"MapTree > {m_lmt.group(1)}"
 
-              # 5. 게임 데이터: game data/...
               if norm.startswith("game data/"):
                   return f"GAME DATA > {norm[len('game data/'):]}"
 
               return norm
 
+          def parse_conflict_paths_from_merge_tree(output_text):
+              paths = []
+              for line in output_text.splitlines():
+                  s = line.strip()
+                  # 예: CONFLICT (content): Merge conflict in source code/map_parts/Map0001/04_events/event_0004.xml
+                  m = re.search(r"Merge conflict in (.+)$", s)
+                  if m:
+                      paths.append(m.group(1).strip())
+                      continue
+                  # 예: CONFLICT (modify/delete): source code/... deleted in HEAD and modified in ...
+                  m2 = re.search(r"CONFLICT \([^)]+\):\s+([^\s]+(?:\s+[^\s]+)*?)\s+(?:deleted|added|renamed)", s)
+                  if m2:
+                      paths.append(m2.group(1).strip())
+              return paths
+
           def get_conflict_items(pr_num):
+              base_ref = "origin/main" if subprocess.run(["git", "rev-parse", "--verify", "origin/main"], capture_output=True).returncode == 0 else "HEAD"
               ref_name = f"pr-{pr_num}-head"
+              subprocess.run(["git", "branch", "-D", ref_name], capture_output=True)
+
               fetch = subprocess.run(
-                  ["git", "fetch", "--depth=2", "origin", f"pull/{pr_num}/head:{ref_name}"],
+                  ["git", "fetch", "--depth=5", "origin", f"pull/{pr_num}/head:{ref_name}"],
                   capture_output=True, text=True
               )
               if fetch.returncode != 0:
+                  print(f"PR #{pr_num}: git fetch failed: {fetch.stderr}")
                   return []
 
               mt = subprocess.run(
-                  ["git", "merge-tree", "--write-tree", "--name-only", "--no-messages", "HEAD", ref_name],
-                  capture_output=True, text=True, encoding="utf-8"
+                  ["git", "merge-tree", "--write-tree", base_ref, ref_name],
+                  capture_output=True, text=True, encoding="utf-8", errors="replace"
               )
               subprocess.run(["git", "branch", "-D", ref_name], capture_output=True)
 
-              if mt.returncode == 0:
-                  return []
+              combined_out = (mt.stdout or "") + "\n" + (mt.stderr or "")
+              raw_paths = parse_conflict_paths_from_merge_tree(combined_out)
 
-              raw_lines = [l.strip() for l in mt.stdout.splitlines()[1:] if l.strip()]
               seen = []
-              for path in raw_lines:
+              for path in raw_paths:
                   if path.endswith("manifest.txt"):
                       continue
                   label = format_conflict_path(path)
@@ -124,7 +141,36 @@ jobs:
                       seen.append(label)
               return seen
 
-          open_prs = api_get(f"https://api.github.com/repos/{repo}/pulls?state=open&per_page=100")
+          MARKER_START = "<!-- CONFLICT_LIST_START -->"
+          MARKER_END = "<!-- CONFLICT_LIST_END -->"
+
+          def sync_pr_body(pr_num, current_body, items):
+              body = current_body or ""
+              cleaned = re.sub(
+                  rf"\n*{re.escape(MARKER_START)}.*?{re.escape(MARKER_END)}\n*",
+                  "\n",
+                  body,
+                  flags=re.DOTALL,
+              ).strip()
+
+              if items:
+                  bullets = "\n".join(f"- {it}" for it in items[:30])
+                  extra = f"\n- 외 {len(items) - 30}건" if len(items) > 30 else ""
+                  block = (
+                      f"{MARKER_START}\n"
+                      f"### ⚠️ 병합 충돌 항목\n"
+                      f"{bullets}{extra}\n"
+                      f"{MARKER_END}"
+                  )
+                  new_body = f"{cleaned}\n\n{block}".strip() if cleaned else block
+              else:
+                  new_body = cleaned
+
+              if new_body != body:
+                  api_req("PATCH", f"https://api.github.com/repos/{repo}/pulls/{pr_num}", {"body": new_body})
+                  print(f"PR #{pr_num}: body updated (conflict items={len(items)}).")
+
+          open_prs = api_req("GET", f"https://api.github.com/repos/{repo}/pulls?state=open&per_page=100")
           target_prs = [p["number"] for p in open_prs if "number" in p]
 
           conflicts = []
@@ -132,7 +178,7 @@ jobs:
               pr_url = f"https://api.github.com/repos/{repo}/pulls/{pr_num}"
               pr_data = {}
               for _ in range(5):
-                  pr_data = api_get(pr_url)
+                  pr_data = api_req("GET", pr_url)
                   mergeable = pr_data.get("mergeable")
                   state = pr_data.get("mergeable_state")
                   if mergeable is not None and state not in (None, "unknown"):
@@ -141,8 +187,11 @@ jobs:
 
               mergeable = pr_data.get("mergeable")
               state = pr_data.get("mergeable_state")
+              current_body = pr_data.get("body", "")
+
               if mergeable is False or state == "dirty":
                   items = get_conflict_items(pr_num)
+                  sync_pr_body(pr_num, current_body, items)
                   conflicts.append({
                       "number": pr_num,
                       "title": pr_data.get("title", ""),
@@ -151,6 +200,7 @@ jobs:
                       "items": items,
                   })
               else:
+                  sync_pr_body(pr_num, current_body, [])
                   print(f"PR #{pr_num}: No conflict (mergeable={mergeable}, state={state})")
 
           if conflicts and webhook:
@@ -164,6 +214,8 @@ jobs:
                           lines.append(f"    - {item}")
                       if len(c["items"]) > 15:
                           lines.append(f"    - 외 {len(c['items']) - 15}건")
+                  else:
+                      lines.append("  · 충돌 항목: (상세 경로 파싱 불가 - PR 본문/충돌 파일 확인 필요)")
                   lines.append(f"  · 링크: {c['url']}")
               msg = "\n".join(lines)
               d_req = urllib.request.Request(
