@@ -32,7 +32,7 @@ jobs:
           fi
           git fetch origin main --depth=0 || true
           python3 - << 'EOF'
-          import json, os, re, shutil, subprocess, tempfile, time, urllib.request
+          import json, os, re, subprocess, time, urllib.request
           import xml.etree.ElementTree as ET
 
           token = os.environ.get("GH_TOKEN", "")
@@ -57,32 +57,60 @@ jobs:
                   raw = resp.read().decode("utf-8")
                   return json.loads(raw) if raw else {}
 
-          def read_xml_name(path):
-              if not os.path.isfile(path):
-                  return ""
-              try:
-                  root = ET.parse(path).getroot()
-                  for tag in ("name", "title", "label"):
-                      el = root.find(tag)
-                      if el is not None and el.text and el.text.strip():
-                          return el.text.strip()
-              except Exception:
-                  pass
+          def fetch_pr_files(pr_num):
+              files = []
+              page = 1
+              while True:
+                  data = api_req("GET", f"https://api.github.com/repos/{repo}/pulls/{pr_num}/files?per_page=100&page={page}")
+                  if not isinstance(data, list) or not data:
+                      break
+                  for entry in data:
+                      fn = (entry.get("filename") or "").replace("\\", "/").strip()
+                      if fn:
+                          files.append(fn)
+                  if len(data) < 100:
+                      break
+                  page += 1
+              return files
+
+          def read_xml_name_from_ref(ref_name, path):
+              if ref_name and path:
+                  show = subprocess.run(
+                      ["git", "show", f"{ref_name}:{path}"],
+                      capture_output=True, text=True, encoding="utf-8", errors="replace"
+                  )
+                  if show.returncode == 0 and show.stdout.strip():
+                      try:
+                          root = ET.fromstring(show.stdout)
+                          for tag in ("name", "title", "label"):
+                              el = root.find(tag)
+                              if el is not None and el.text and el.text.strip():
+                                  return el.text.strip()
+                      except Exception:
+                          pass
+              if os.path.isfile(path):
+                  try:
+                      root = ET.parse(path).getroot()
+                      for tag in ("name", "title", "label"):
+                          el = root.find(tag)
+                          if el is not None and el.text and el.text.strip():
+                              return el.text.strip()
+                  except Exception:
+                      pass
               return ""
 
-          def format_db_item_label(section, fname, xml_path):
+          def format_db_item_label(section, fname, ref_name, xml_path):
               m_id = re.match(r"^([A-Za-z0-9]+)_(\d+)$", fname)
               if m_id:
                   kind, num = m_id.group(1), m_id.group(2)
                   base_label = f"{kind} {num}"
               else:
                   base_label = fname.replace("_", " ")
-              xml_name = read_xml_name(xml_path)
+              xml_name = read_xml_name_from_ref(ref_name, xml_path)
               return f"DB(데이터베이스) > {base_label} ({xml_name})" if xml_name else f"DB(데이터베이스) > {base_label}"
 
-          def format_conflict_path(fp, work_dir=""):
+          def format_conflict_path(fp, ref_name=""):
               norm = fp.replace("\\", "/").strip()
-              full_xml = os.path.join(work_dir, norm) if work_dir else norm
 
               if norm.lower().endswith(".ldb"):
                   return "DB(데이터베이스) > RPG_RT.ldb"
@@ -94,12 +122,12 @@ jobs:
               m_db = re.match(r"^source code/db_parts/\d+_([^/]+)/(?:\d+_\d+/)?([^/]+)\.xml$", norm)
               if m_db:
                   section, fname = m_db.group(1), m_db.group(2)
-                  return format_db_item_label(section, fname, full_xml)
+                  return format_db_item_label(section, fname, ref_name, norm)
 
               m_ev = re.match(r"^source code/map_parts/([^/]+)/\d+_events/event_0*(\d+)\.xml$", norm)
               if m_ev:
                   map_name, ev_num = m_ev.group(1), m_ev.group(2) or "0"
-                  xml_name = read_xml_name(full_xml)
+                  xml_name = read_xml_name_from_ref(ref_name, norm)
                   suffix = f" ({xml_name})" if xml_name else ""
                   return f"MAP(맵) > {map_name} > 이벤트 {ev_num.zfill(4)}{suffix}"
 
@@ -116,84 +144,31 @@ jobs:
 
               return norm
 
-          def fetch_pr_sha(pr_num):
+          def fetch_pr_ref(pr_num):
               ref_name = f"pr-{pr_num}-head"
               subprocess.run(["git", "branch", "-D", ref_name], capture_output=True)
               fetch = subprocess.run(
                   ["git", "fetch", "--depth=0", "origin", f"pull/{pr_num}/head:{ref_name}"],
                   capture_output=True, text=True
               )
-              if fetch.returncode != 0:
-                  print(f"PR #{pr_num}: git fetch failed: {fetch.stderr}")
-                  return ""
-              sha = subprocess.run(["git", "rev-parse", ref_name], capture_output=True, text=True).stdout.strip()
-              subprocess.run(["git", "branch", "-D", ref_name], capture_output=True)
-              return sha
+              return ref_name if fetch.returncode == 0 else ""
 
-          def get_changed_files(base_sha, target_sha):
-              if not (base_sha and target_sha):
+          def get_unmerged_files_with_main(base_ref, pr_ref):
+              if not pr_ref:
                   return []
-              res = subprocess.run(
-                  ["git", "diff", "--name-only", f"{base_sha}...{target_sha}"],
+              mt = subprocess.run(
+                  ["git", "merge-tree", "--write-tree", base_ref, pr_ref],
                   capture_output=True, text=True, encoding="utf-8", errors="replace"
               )
-              if res.returncode != 0:
-                  res = subprocess.run(
-                      ["git", "diff", "--name-only", base_sha, target_sha],
-                      capture_output=True, text=True, encoding="utf-8", errors="replace"
-                  )
-              return [l.strip().replace("\\", "/") for l in res.stdout.splitlines() if l.strip()]
-
-          def simulate_merge_paths(base_sha, first_sha, second_sha=None):
-              found_paths = []
-              tmp_dir = tempfile.mkdtemp(prefix="pr_sim_")
-              try:
-                  subprocess.run(["git", "clone", "--no-hardlinks", ".", tmp_dir], check=True, capture_output=True)
-                  subprocess.run(["git", "-C", tmp_dir, "config", "user.email", "bot@example.com"], check=True, capture_output=True)
-                  subprocess.run(["git", "-C", tmp_dir, "config", "user.name", "Bot"], check=True, capture_output=True)
-                  subprocess.run(["git", "-C", tmp_dir, "checkout", "--force", "--detach", base_sha], check=True, capture_output=True)
-
-                  if second_sha:
-                      m1 = subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", first_sha], capture_output=True, text=True)
-                      if m1.returncode == 0:
-                          subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", second_sha], capture_output=True, text=True)
-                  else:
-                      subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", first_sha], capture_output=True, text=True)
-
-                  unmerged = subprocess.run(
-                      ["git", "-C", tmp_dir, "diff", "--name-only", "--diff-filter=U"],
-                      capture_output=True, text=True, encoding="utf-8", errors="replace"
-                  ).stdout.splitlines()
-                  for raw_p in unmerged:
-                      p = raw_p.strip().replace("\\", "/")
-                      if p and p not in found_paths:
-                          found_paths.append(p)
-
-                  # 미병합 목록이 비어 있더라도 양쪽이 같은 파일을 수정했다면 겹침 후보로 추출
-                  target_compare = second_sha if second_sha else first_sha
-                  ref_compare = first_sha if second_sha else base_sha
-                  if not found_paths and ref_compare and target_compare:
-                      if second_sha:
-                          s1 = set(get_changed_files(base_sha, first_sha))
-                          s2 = set(get_changed_files(base_sha, second_sha))
-                          for p in sorted(s1 & s2):
-                              if p not in found_paths:
-                                  found_paths.append(p)
-                      else:
-                          for p in get_changed_files(base_sha, first_sha):
-                              if p not in found_paths:
-                                  found_paths.append(p)
-
-                  formatted_items = []
-                  for p in found_paths:
-                      if p.endswith("manifest.txt"):
-                          continue
-                      label = format_conflict_path(p, tmp_dir)
-                      if label not in formatted_items:
-                          formatted_items.append(label)
-                  return formatted_items
-              finally:
-                  shutil.rmtree(tmp_dir, ignore_errors=True)
+              out = (mt.stdout or "") + "\n" + (mt.stderr or "")
+              paths = []
+              for line in out.splitlines():
+                  m = re.search(r"Merge conflict in (.+)$", line.strip())
+                  if m:
+                      p = m.group(1).strip().replace("\\", "/")
+                      if p and p not in paths:
+                          paths.append(p)
+              return paths
 
           MARKER_START = "<!-- CONFLICT_LIST_START -->"
           MARKER_END = "<!-- CONFLICT_LIST_END -->"
@@ -237,13 +212,15 @@ jobs:
               check_pr_nums = list(pr_map.keys())
 
           base_ref = "origin/main" if subprocess.run(["git", "rev-parse", "--verify", "origin/main"], capture_output=True).returncode == 0 else "HEAD"
-          base_sha = subprocess.run(["git", "rev-parse", base_ref], capture_output=True, text=True).stdout.strip()
 
-          head_shas = {}
+          pr_files_cache = {}
+          pr_refs_cache = {}
           for p_num in set(check_pr_nums) | set(pr_map.keys()):
-              sha = fetch_pr_sha(p_num)
-              if sha:
-                  head_shas[p_num] = sha
+              pr_files_cache[p_num] = [
+                  f for f in fetch_pr_files(p_num)
+                  if not f.endswith("manifest.txt")
+              ]
+              pr_refs_cache[p_num] = fetch_pr_ref(p_num)
 
           alerts = []
           for pr_num in check_pr_nums:
@@ -262,27 +239,34 @@ jobs:
               mergeable = pr_info.get("mergeable")
               state = pr_info.get("mergeable_state")
               current_body = pr_info.get("body", "")
-              my_sha = head_shas.get(pr_num, "")
+              my_files = pr_files_cache.get(pr_num, [])
+              my_ref = pr_refs_cache.get(pr_num, "")
 
               items = []
-              if (mergeable is False or state == "dirty") and my_sha:
-                  for lbl in simulate_merge_paths(base_sha, my_sha):
+              if mergeable is False or state == "dirty":
+                  main_conflict_paths = [
+                      p for p in get_unmerged_files_with_main(base_ref, my_ref)
+                      if not p.endswith("manifest.txt")
+                  ]
+                  if not main_conflict_paths:
+                      main_conflict_paths = my_files
+                  for p in main_conflict_paths:
+                      lbl = format_conflict_path(p, my_ref or base_ref)
                       tagged = f"[main 충돌] {lbl}"
                       if tagged not in items:
                           items.append(tagged)
 
-              if my_sha:
-                  for other_num, other_pr in pr_map.items():
-                      if other_num == pr_num:
-                          continue
-                      other_sha = head_shas.get(other_num, "")
-                      if not other_sha:
-                          continue
-                      overlap_labels = simulate_merge_paths(base_sha, other_sha, my_sha)
-                      for lbl in overlap_labels:
-                          tagged = f"[PR #{other_num} 겹침] {lbl}"
-                          if tagged not in items:
-                              items.append(tagged)
+              my_file_set = set(my_files)
+              for other_num in pr_map.keys():
+                  if other_num == pr_num:
+                      continue
+                  other_set = set(pr_files_cache.get(other_num, []))
+                  overlap_paths = sorted(my_file_set & other_set)
+                  for p in overlap_paths:
+                      lbl = format_conflict_path(p, my_ref or pr_refs_cache.get(other_num, base_ref))
+                      tagged = f"[PR #{other_num} 겹침] {lbl}"
+                      if tagged not in items:
+                          items.append(tagged)
 
               sync_pr_body(pr_num, current_body, items)
 
@@ -294,6 +278,10 @@ jobs:
                       "branch": (pr_info.get("head") or {}).get("ref", ""),
                       "items": items,
                   })
+
+          for r_name in pr_refs_cache.values():
+              if r_name:
+                  subprocess.run(["git", "branch", "-D", r_name], capture_output=True)
 
           if alerts and webhook:
               lines = ["[Github] PR 충돌 또는 다른 PR과의 겹침이 감지되었습니다."]
