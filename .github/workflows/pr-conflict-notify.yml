@@ -130,35 +130,70 @@ jobs:
               subprocess.run(["git", "branch", "-D", ref_name], capture_output=True)
               return sha
 
-          def simulate_merge_conflicts(base_sha, target_shas_with_tags):
-              results = []
+          def get_changed_files(base_sha, target_sha):
+              if not (base_sha and target_sha):
+                  return []
+              res = subprocess.run(
+                  ["git", "diff", "--name-only", f"{base_sha}...{target_sha}"],
+                  capture_output=True, text=True, encoding="utf-8", errors="replace"
+              )
+              if res.returncode != 0:
+                  res = subprocess.run(
+                      ["git", "diff", "--name-only", base_sha, target_sha],
+                      capture_output=True, text=True, encoding="utf-8", errors="replace"
+                  )
+              return [l.strip().replace("\\", "/") for l in res.stdout.splitlines() if l.strip()]
+
+          def simulate_merge_paths(base_sha, first_sha, second_sha=None):
+              found_paths = []
               tmp_dir = tempfile.mkdtemp(prefix="pr_sim_")
               try:
                   subprocess.run(["git", "clone", "--no-hardlinks", ".", tmp_dir], check=True, capture_output=True)
                   subprocess.run(["git", "-C", tmp_dir, "config", "user.email", "bot@example.com"], check=True, capture_output=True)
                   subprocess.run(["git", "-C", tmp_dir, "config", "user.name", "Bot"], check=True, capture_output=True)
+                  subprocess.run(["git", "-C", tmp_dir, "checkout", "--force", "--detach", base_sha], check=True, capture_output=True)
 
-                  for sha, prefix in target_shas_with_tags:
-                      if not sha:
+                  if second_sha:
+                      m1 = subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", first_sha], capture_output=True, text=True)
+                      if m1.returncode == 0:
+                          subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", second_sha], capture_output=True, text=True)
+                  else:
+                      subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", first_sha], capture_output=True, text=True)
+
+                  unmerged = subprocess.run(
+                      ["git", "-C", tmp_dir, "diff", "--name-only", "--diff-filter=U"],
+                      capture_output=True, text=True, encoding="utf-8", errors="replace"
+                  ).stdout.splitlines()
+                  for raw_p in unmerged:
+                      p = raw_p.strip().replace("\\", "/")
+                      if p and p not in found_paths:
+                          found_paths.append(p)
+
+                  # 미병합 목록이 비어 있더라도 양쪽이 같은 파일을 수정했다면 겹침 후보로 추출
+                  target_compare = second_sha if second_sha else first_sha
+                  ref_compare = first_sha if second_sha else base_sha
+                  if not found_paths and ref_compare and target_compare:
+                      if second_sha:
+                          s1 = set(get_changed_files(base_sha, first_sha))
+                          s2 = set(get_changed_files(base_sha, second_sha))
+                          for p in sorted(s1 & s2):
+                              if p not in found_paths:
+                                  found_paths.append(p)
+                      else:
+                          for p in get_changed_files(base_sha, first_sha):
+                              if p not in found_paths:
+                                  found_paths.append(p)
+
+                  formatted_items = []
+                  for p in found_paths:
+                      if p.endswith("manifest.txt"):
                           continue
-                      subprocess.run(["git", "-C", tmp_dir, "checkout", "--force", "--detach", base_sha], check=True, capture_output=True)
-                      subprocess.run(["git", "-C", tmp_dir, "clean", "-fd"], check=True, capture_output=True)
-                      subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", sha], capture_output=True)
-                      unmerged = subprocess.run(
-                          ["git", "-C", tmp_dir, "diff", "--name-only", "--diff-filter=U"],
-                          capture_output=True, text=True, encoding="utf-8", errors="replace"
-                      ).stdout.splitlines()
-                      for raw_p in unmerged:
-                          p = raw_p.strip()
-                          if not p or p.endswith("manifest.txt"):
-                              continue
-                          label = format_conflict_path(p, tmp_dir)
-                          formatted = f"[{prefix}] {label}" if prefix else label
-                          if formatted not in results:
-                              results.append(formatted)
+                      label = format_conflict_path(p, tmp_dir)
+                      if label not in formatted_items:
+                          formatted_items.append(label)
+                  return formatted_items
               finally:
                   shutil.rmtree(tmp_dir, ignore_errors=True)
-              return results
 
           MARKER_START = "<!-- CONFLICT_LIST_START -->"
           MARKER_END = "<!-- CONFLICT_LIST_END -->"
@@ -231,7 +266,10 @@ jobs:
 
               items = []
               if (mergeable is False or state == "dirty") and my_sha:
-                  items.extend(simulate_merge_conflicts(base_sha, [(my_sha, "main 충돌")]))
+                  for lbl in simulate_merge_paths(base_sha, my_sha):
+                      tagged = f"[main 충돌] {lbl}"
+                      if tagged not in items:
+                          items.append(tagged)
 
               if my_sha:
                   for other_num, other_pr in pr_map.items():
@@ -240,29 +278,11 @@ jobs:
                       other_sha = head_shas.get(other_num, "")
                       if not other_sha:
                           continue
-                      tmp_dir = tempfile.mkdtemp(prefix=f"pr_cross_{pr_num}_{other_num}_")
-                      try:
-                          subprocess.run(["git", "clone", "--no-hardlinks", ".", tmp_dir], check=True, capture_output=True)
-                          subprocess.run(["git", "-C", tmp_dir, "config", "user.email", "bot@example.com"], check=True, capture_output=True)
-                          subprocess.run(["git", "-C", tmp_dir, "config", "user.name", "Bot"], check=True, capture_output=True)
-                          subprocess.run(["git", "-C", tmp_dir, "checkout", "--force", "--detach", base_sha], check=True, capture_output=True)
-                          m1 = subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", other_sha], capture_output=True)
-                          if m1.returncode == 0:
-                              subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", my_sha], capture_output=True)
-                              unmerged = subprocess.run(
-                                  ["git", "-C", tmp_dir, "diff", "--name-only", "--diff-filter=U"],
-                                  capture_output=True, text=True, encoding="utf-8", errors="replace"
-                              ).stdout.splitlines()
-                              for raw_p in unmerged:
-                                  p = raw_p.strip()
-                                  if not p or p.endswith("manifest.txt"):
-                                      continue
-                                  label = format_conflict_path(p, tmp_dir)
-                                  tagged = f"[PR #{other_num} 겹침] {label}"
-                                  if tagged not in items:
-                                      items.append(tagged)
-                      finally:
-                          shutil.rmtree(tmp_dir, ignore_errors=True)
+                      overlap_labels = simulate_merge_paths(base_sha, other_sha, my_sha)
+                      for lbl in overlap_labels:
+                          tagged = f"[PR #{other_num} 겹침] {lbl}"
+                          if tagged not in items:
+                              items.append(tagged)
 
               sync_pr_body(pr_num, current_body, items)
 
