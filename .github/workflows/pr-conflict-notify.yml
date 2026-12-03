@@ -27,7 +27,7 @@ jobs:
           if [ -n "$PR_PAT" ] && [ -n "$REPO" ]; then
             git remote set-url origin "https://x-access-token:${PR_PAT}@github.com/${REPO}.git"
           fi
-          git fetch origin main --depth=2 || true
+          git fetch origin main --depth=0 || true
           python3 - << 'EOF'
           import json, os, re, subprocess, time, urllib.request
           import xml.etree.ElementTree as ET
@@ -58,38 +58,59 @@ jobs:
                   return ""
               try:
                   root = ET.parse(path).getroot()
-                  name_el = root.find("name")
-                  if name_el is not None and name_el.text:
-                      return name_el.text.strip()
+                  for tag in ("name", "title", "label"):
+                      el = root.find(tag)
+                      if el is not None and el.text and el.text.strip():
+                          return el.text.strip()
               except Exception:
                   pass
               return ""
 
+          def format_db_item_label(section, fname, xml_path):
+              # 예: Actor_0001 -> Actor 0001, CommonEvent_0012 -> CommonEvent 0012
+              m_id = re.match(r"^([A-Za-z0-9]+)_(\d+)$", fname)
+              if m_id:
+                  kind, num = m_id.group(1), m_id.group(2)
+                  base_label = f"{kind} {num}"
+              else:
+                  base_label = fname.replace("_", " ")
+              xml_name = read_xml_name(xml_path)
+              return f"DB(데이터베이스) > {base_label} ({xml_name})" if xml_name else f"DB(데이터베이스) > {base_label}"
+
           def format_conflict_path(fp):
               norm = fp.replace("\\", "/").strip()
+              if norm.endswith(".ldb"):
+                  return "DB(데이터베이스) > RPG_RT.ldb (항목 세부 경로 미분리)"
+              if norm.endswith(".lmt"):
+                  return "MapTree(맵 트리) > RPG_RT.lmt"
+              if norm.endswith(".lmu"):
+                  return f"MAP(맵) > {os.path.basename(norm)}"
+
+              # 1. DB 항목: source code/db_parts/00_actors/0001_0050/Actor_0001.xml
               m_db = re.match(r"^source code/db_parts/\d+_([^/]+)/(?:\d+_\d+/)?([^/]+)\.xml$", norm)
               if m_db:
                   section, fname = m_db.group(1), m_db.group(2)
-                  item_label = fname.replace("_", " ")
-                  xml_name = read_xml_name(norm)
-                  suffix = f" ({xml_name})" if xml_name else ""
-                  return f"DB > {section} > {item_label}{suffix}"
+                  return format_db_item_label(section, fname, norm)
 
-              m_ev = re.match(r"^source code/map_parts/([^/]+)/\d+_events/event_(\d+)\.xml$", norm)
+              # 2. 맵 이벤트: source code/map_parts/Map0001/04_events/event_0022.xml
+              m_ev = re.match(r"^source code/map_parts/([^/]+)/\d+_events/event_0*(\d+)\.xml$", norm)
               if m_ev:
-                  map_name, ev_id = m_ev.group(1), m_ev.group(2)
+                  map_name, ev_num = m_ev.group(1), m_ev.group(2) or "0"
                   xml_name = read_xml_name(norm)
                   suffix = f" ({xml_name})" if xml_name else ""
-                  return f"MAP > {map_name} > event {ev_id}{suffix}"
+                  return f"MAP(맵) > {map_name} > 이벤트 {ev_num.zfill(4)}{suffix}"
 
+              # 3. 맵 속성 등 기타 맵 파일: source code/map_parts/Map0001/00_chipset_id.xml
               m_map = re.match(r"^source code/map_parts/([^/]+)/\d+_([^/]+)\.xml$", norm)
               if m_map:
-                  return f"MAP > {m_map.group(1)} > {m_map.group(2)}"
+                  return f"MAP(맵) > {m_map.group(1)} > {m_map.group(2)}"
 
+              # 4. 맵 트리: source code/lmt_parts/01_maps.xml
               m_lmt = re.match(r"^source code/lmt_parts/\d+_([^/]+)\.xml$", norm)
               if m_lmt:
-                  return f"MapTree > {m_lmt.group(1)}"
+                  return f"MapTree(맵 트리) > {m_lmt.group(1)}"
 
+              # 5. 게임 데이터: game data/...
               if norm.startswith("game data/"):
                   return f"GAME DATA > {norm[len('game data/'):]}"
 
@@ -99,12 +120,10 @@ jobs:
               paths = []
               for line in output_text.splitlines():
                   s = line.strip()
-                  # 예: CONFLICT (content): Merge conflict in source code/map_parts/Map0001/04_events/event_0004.xml
                   m = re.search(r"Merge conflict in (.+)$", s)
                   if m:
                       paths.append(m.group(1).strip())
                       continue
-                  # 예: CONFLICT (modify/delete): source code/... deleted in HEAD and modified in ...
                   m2 = re.search(r"CONFLICT \([^)]+\):\s+([^\s]+(?:\s+[^\s]+)*?)\s+(?:deleted|added|renamed)", s)
                   if m2:
                       paths.append(m2.group(1).strip())
@@ -116,7 +135,7 @@ jobs:
               subprocess.run(["git", "branch", "-D", ref_name], capture_output=True)
 
               fetch = subprocess.run(
-                  ["git", "fetch", "--depth=5", "origin", f"pull/{pr_num}/head:{ref_name}"],
+                  ["git", "fetch", "--depth=0", "origin", f"pull/{pr_num}/head:{ref_name}"],
                   capture_output=True, text=True
               )
               if fetch.returncode != 0:
