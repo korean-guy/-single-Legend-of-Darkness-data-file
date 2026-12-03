@@ -1,11 +1,11 @@
 name: PR Conflict Discord Alert
 
 on:
-  pull_request:
-    types: [opened, synchronize, reopened]
   push:
     branches:
       - main
+      - '*-update-*'
+      - 'update-*'
 
 permissions:
   contents: read
@@ -25,8 +25,7 @@ jobs:
           PR_PAT: ${{ secrets.PR_PAT }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           REPO: ${{ github.repository }}
-          EVENT_NAME: ${{ github.event_name }}
-          TRIGGER_PR_NUM: ${{ github.event.pull_request.number }}
+          PUSH_REF: ${{ github.ref_name }}
         run: |
           if [ -n "$PR_PAT" ] && [ -n "$REPO" ]; then
             git remote set-url origin "https://x-access-token:${PR_PAT}@github.com/${REPO}.git"
@@ -39,8 +38,7 @@ jobs:
           token = os.environ.get("GH_TOKEN", "")
           webhook = os.environ.get("DISCORD_WEBHOOK_URL", "")
           repo = os.environ.get("REPO", "")
-          event_name = os.environ.get("EVENT_NAME", "")
-          trigger_pr_raw = os.environ.get("TRIGGER_PR_NUM", "")
+          push_ref = os.environ.get("PUSH_REF", "")
 
           if not (token and repo):
               raise SystemExit(0)
@@ -133,7 +131,6 @@ jobs:
               return sha
 
           def simulate_merge_conflicts(base_sha, target_shas_with_tags):
-              # target_shas_with_tags: [(sha, tag_prefix)]
               results = []
               tmp_dir = tempfile.mkdtemp(prefix="pr_sim_")
               try:
@@ -145,7 +142,7 @@ jobs:
                       if not sha:
                           continue
                       subprocess.run(["git", "-C", tmp_dir, "checkout", "--force", "--detach", base_sha], check=True, capture_output=True)
-                      subprocess.run(["git", "-C", tmp_dir, "clean", "-fd"], capture_output=True)
+                      subprocess.run(["git", "-C", tmp_dir, "clean", "-fd"], check=True, capture_output=True)
                       subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", sha], capture_output=True)
                       unmerged = subprocess.run(
                           ["git", "-C", tmp_dir, "diff", "--name-only", "--diff-filter=U"],
@@ -195,15 +192,18 @@ jobs:
           open_prs = api_req("GET", f"https://api.github.com/repos/{repo}/pulls?state=open&per_page=100")
           pr_map = {p["number"]: p for p in open_prs if "number" in p}
 
-          if event_name == "pull_request" and trigger_pr_raw and trigger_pr_raw.isdigit():
-              check_pr_nums = [int(trigger_pr_raw)]
+          if push_ref and push_ref != "main":
+              matched = [
+                  num for num, pr in pr_map.items()
+                  if ((pr.get("head") or {}).get("ref") == push_ref)
+              ]
+              check_pr_nums = matched if matched else list(pr_map.keys())
           else:
               check_pr_nums = list(pr_map.keys())
 
           base_ref = "origin/main" if subprocess.run(["git", "rev-parse", "--verify", "origin/main"], capture_output=True).returncode == 0 else "HEAD"
           base_sha = subprocess.run(["git", "rev-parse", base_ref], capture_output=True, text=True).stdout.strip()
 
-          # 열린 PR들의 head SHA 캐싱
           head_shas = {}
           for p_num in set(check_pr_nums) | set(pr_map.keys()):
               sha = fetch_pr_sha(p_num)
@@ -230,11 +230,9 @@ jobs:
               my_sha = head_shas.get(pr_num, "")
 
               items = []
-              # 1) main 브랜치 직접 충돌 검사
               if (mergeable is False or state == "dirty") and my_sha:
                   items.extend(simulate_merge_conflicts(base_sha, [(my_sha, "main 충돌")]))
 
-              # 2) 다른 열려 있는 PR과의 겹침(충돌 예상) 검사
               if my_sha:
                   for other_num, other_pr in pr_map.items():
                       if other_num == pr_num:
@@ -242,7 +240,6 @@ jobs:
                       other_sha = head_shas.get(other_num, "")
                       if not other_sha:
                           continue
-                      # base_sha 위에 other_sha가 먼저 반영된 상태에서 my_sha를 합칠 때 충돌 나는 항목
                       tmp_dir = tempfile.mkdtemp(prefix=f"pr_cross_{pr_num}_{other_num}_")
                       try:
                           subprocess.run(["git", "clone", "--no-hardlinks", ".", tmp_dir], check=True, capture_output=True)
