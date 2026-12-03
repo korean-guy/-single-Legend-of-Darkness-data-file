@@ -69,6 +69,9 @@ jobs:
           import os, glob, re, shutil, subprocess, zipfile
           import xml.etree.ElementTree as ET
 
+          TMP_DIR = "/tmp/rpg_ci_state"
+          os.makedirs(TMP_DIR, exist_ok=True)
+
           os.makedirs("release_out", exist_ok=True)
           os.makedirs("release_assets", exist_ok=True)
           os.makedirs("release_maps", exist_ok=True)
@@ -86,7 +89,6 @@ jobs:
           type_tags = []
           DATA_EXTS = (".ldb", ".lmt", ".lmu")
 
-          # 사용자가 Commit changes에 입력한 제목/내용 추출
           raw_commit_msg = subprocess.run(
               ["git", "log", "-1", "--pretty=%B"],
               capture_output=True, text=True, encoding="utf-8"
@@ -110,7 +112,6 @@ jobs:
           custom_title = raw_subject if is_custom_subject else ""
 
           def slugify_branch_title(text):
-              # 비-ASCII(한글 등) 및 특수문자를 제거해 Git ref hidden characters 경고를 방지
               s = re.sub(r"[^A-Za-z0-9._-]+", "-", text.strip())
               s = re.sub(r"-{2,}", "-", s).strip("-.")
               return s[:32].rstrip("-.")
@@ -193,8 +194,6 @@ jobs:
           if extracted_count > 0:
               summary.append(f"* 게임 데이터 압축 해제 및 폴더 구조 반영: {extracted_count}개 파일 (game data/)")
 
-          # 업로드된 원본 데이터 파일(.ldb, .lmt, .lmu)은 변환이 끝날 때까지 원래 경로를 유지하고
-          # 변환 완료 후 _staged_data_files/를 거쳐 upload/<PR번호>/로 격리 이동합니다.
           raw_data_candidates = [
               p for p in base_files
               if os.path.exists(p)
@@ -327,21 +326,21 @@ jobs:
           shutil.rmtree("_unzip_tmp", ignore_errors=True)
 
           if uploaded_any:
-              open("has_upload.flag", "w").close()
+              open(os.path.join(TMP_DIR, "has_upload.flag"), "w").close()
               if has_gamedata_zip:
-                  open("skip_pr.flag", "w").close()
+                  open(os.path.join(TMP_DIR, "skip_pr.flag"), "w").close()
               base_prefix = "update-" + "-".join(type_tags) if type_tags else "update"
               full_prefix = f"{branch_slug}-{base_prefix}" if branch_slug else base_prefix
-              open("branch_prefix.txt", "w", encoding="utf-8").write(full_prefix)
+              open(os.path.join(TMP_DIR, "branch_prefix.txt"), "w", encoding="utf-8").write(full_prefix)
               if custom_title:
-                  open("custom_pr_title.txt", "w", encoding="utf-8").write(custom_title)
+                  open(os.path.join(TMP_DIR, "custom_pr_title.txt"), "w", encoding="utf-8").write(custom_title)
 
               msg_sections = ["Update RPG Maker data (UTF-8)"]
               if user_note:
                   msg_sections.append(user_note)
               if summary:
                   msg_sections.append("\n".join(summary))
-              open("commit_msg.txt", "w", encoding="utf-8").write("\n\n".join(msg_sections))
+              open(os.path.join(TMP_DIR, "commit_msg.txt"), "w", encoding="utf-8").write("\n\n".join(msg_sections))
 
           if os.path.exists("source code/db_parts/manifest.txt"):
               order = [l.strip() for l in open("source code/db_parts/manifest.txt", encoding="utf-8") if l.strip()]
@@ -452,7 +451,7 @@ jobs:
               gamedata_amr_paths = [p.strip().replace("\\", "/") for p in gd_amr if p.strip()]
 
           if len(gamedata_status_lines) > 0:
-              open("gamedata_changed.flag", "w").close()
+              open(os.path.join(TMP_DIR, "gamedata_changed.flag"), "w").close()
 
               diff_added = False
               for cp in gamedata_amr_paths:
@@ -512,6 +511,17 @@ jobs:
           if [ -n "$PR_PAT" ] && [ -n "$GITHUB_REPOSITORY" ]; then
             git remote set-url origin "https://x-access-token:${PR_PAT}@github.com/${GITHUB_REPOSITORY}.git"
           fi
+          TMP_DIR="/tmp/rpg_ci_state"
+          COMMIT_MSG_FILE="$TMP_DIR/commit_msg.txt"
+          HAS_UPLOAD_FILE="$TMP_DIR/has_upload.flag"
+          SKIP_PR_FILE="$TMP_DIR/skip_pr.flag"
+          BRANCH_PREFIX_FILE="$TMP_DIR/branch_prefix.txt"
+          CUSTOM_TITLE_FILE="$TMP_DIR/custom_pr_title.txt"
+          GAMEDATA_FLAG_FILE="$TMP_DIR/gamedata_changed.flag"
+
+          # 저장소 루트에 잘못 생성될 수 있는 임시 상태 파일 제거
+          rm -f commit_msg.txt has_upload.flag skip_pr.flag branch_prefix.txt custom_pr_title.txt gamedata_changed.flag
+
           send_discord() {
             if [ -n "$DISCORD_WEBHOOK_URL" ]; then
               MSG="$1" python3 - << 'PYEOF' || true
@@ -567,26 +577,26 @@ jobs:
             rm -rf _staged_data_files
           }
           SUMMARY_TEXT=""
-          if [ -f "commit_msg.txt" ]; then
-            SUMMARY_TEXT=$(tail -n +3 commit_msg.txt)
+          if [ -f "$COMMIT_MSG_FILE" ]; then
+            SUMMARY_TEXT=$(tail -n +3 "$COMMIT_MSG_FILE")
           fi
-          echo "=== Branch: $BR | has_upload.flag exists: $( [ -f has_upload.flag ] && echo yes || echo no ) ==="
-          if [ -f "has_upload.flag" ]; then
-            rm -f has_upload.flag
+          echo "=== Branch: $BR | has_upload.flag exists: $( [ -f "$HAS_UPLOAD_FILE" ] && echo yes || echo no ) ==="
+          if [ -f "$HAS_UPLOAD_FILE" ]; then
+            rm -f "$HAS_UPLOAD_FILE"
             SKIP_PR=0
-            if [ -f "skip_pr.flag" ]; then
+            if [ -f "$SKIP_PR_FILE" ]; then
               SKIP_PR=1
-              rm -f skip_pr.flag
+              rm -f "$SKIP_PR_FILE"
             fi
             BR_PREFIX="update"
-            if [ -f "branch_prefix.txt" ]; then
-              BR_PREFIX=$(cat branch_prefix.txt)
-              rm -f branch_prefix.txt
+            if [ -f "$BRANCH_PREFIX_FILE" ]; then
+              BR_PREFIX=$(cat "$BRANCH_PREFIX_FILE")
+              rm -f "$BRANCH_PREFIX_FILE"
             fi
             CUSTOM_PR_TITLE=""
-            if [ -f "custom_pr_title.txt" ]; then
-              CUSTOM_PR_TITLE=$(cat custom_pr_title.txt)
-              rm -f custom_pr_title.txt
+            if [ -f "$CUSTOM_TITLE_FILE" ]; then
+              CUSTOM_PR_TITLE=$(cat "$CUSTOM_TITLE_FILE")
+              rm -f "$CUSTOM_TITLE_FILE"
             fi
 
             TARGET_BR="$BR"
@@ -600,7 +610,7 @@ jobs:
               move_staged_to_upload_dir "pending"
               git add -A
               if ! git diff --quiet || ! git diff --staged --quiet; then
-                git commit -F commit_msg.txt
+                git commit -F "$COMMIT_MSG_FILE"
                 git push -u origin "$TARGET_BR"
                 if [ "$SKIP_PR" -eq 0 ]; then
                   if [ -n "$CUSTOM_PR_TITLE" ]; then
@@ -608,8 +618,8 @@ jobs:
                   else
                     PR_TITLE="RPG 데이터 수정 반영 ($TARGET_BR)"
                   fi
-                  PR_BODY=$(cat commit_msg.txt)
-                  PR_URL=$(gh pr create --base main --head "$TARGET_BR" --title "$PR_TITLE" --body-file commit_msg.txt || true)
+                  PR_BODY=$(cat "$COMMIT_MSG_FILE")
+                  PR_URL=$(gh pr create --base main --head "$TARGET_BR" --title "$PR_TITLE" --body-file "$COMMIT_MSG_FILE" || true)
                   PR_NUM=$(echo "$PR_URL" | grep -oE '[0-9]+$' || true)
                   if [ -n "$PR_NUM" ] && [ -d "upload/pending" ]; then
                     mkdir -p "upload/${PR_NUM}"
@@ -632,15 +642,15 @@ jobs:
               move_staged_to_upload_dir "${PR_NUM:-$BR}"
               git add -A
               if ! git diff --quiet || ! git diff --staged --quiet; then
-                git commit -F commit_msg.txt && git push
+                git commit -F "$COMMIT_MSG_FILE" && git push
                 if [ "$SKIP_PR" -eq 0 ]; then
                   if [ -n "$CUSTOM_PR_TITLE" ]; then
                     PR_TITLE="${CUSTOM_PR_TITLE} - RPG 데이터 수정 반영 (${BR})"
                   else
                     PR_TITLE="RPG 데이터 수정 반영 ($BR)"
                   fi
-                  PR_BODY=$(cat commit_msg.txt)
-                  PR_URL=$(gh pr create --base main --head "$BR" --title "$PR_TITLE" --body-file commit_msg.txt || true)
+                  PR_BODY=$(cat "$COMMIT_MSG_FILE")
+                  PR_URL=$(gh pr create --base main --head "$BR" --title "$PR_TITLE" --body-file "$COMMIT_MSG_FILE" || true)
                   if [ -z "$PR_NUM" ]; then
                     PR_NUM=$(echo "$PR_URL" | grep -oE '[0-9]+$' || true)
                   fi
@@ -716,7 +726,7 @@ jobs:
               echo "기존 latest Release가 없습니다. 새 Release를 생성합니다."
             fi
 
-            if [ -f "gamedata_changed.flag" ]; then
+            if [ -f "$GAMEDATA_FLAG_FILE" ]; then
               rm -rf _legend_pkg_tmp
               mkdir -p _legend_pkg_tmp
 
@@ -766,7 +776,7 @@ jobs:
           else:
               print("No files available for Legend of Darkness.zip; previous asset will be retained if present.")
           PYEOF
-              rm -rf _legend_pkg_tmp gamedata_changed.flag
+              rm -rf _legend_pkg_tmp "$GAMEDATA_FLAG_FILE"
             fi
 
             if [ -n "$(ls -A release_assets 2>/dev/null)" ]; then
@@ -783,4 +793,4 @@ jobs:
       - name: Cleanup temp files
         if: always()
         run: |
-          rm -rf release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _staged_data_files _prev_rel _archive_rel _legend_pkg_tmp commit_msg.txt branch_prefix.txt custom_pr_title.txt gamedata_changed.flag
+          rm -rf /tmp/rpg_ci_state release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _staged_data_files _prev_rel _archive_rel _legend_pkg_tmp commit_msg.txt has_upload.flag skip_pr.flag branch_prefix.txt custom_pr_title.txt gamedata_changed.flag
