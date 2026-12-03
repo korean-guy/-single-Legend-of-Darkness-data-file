@@ -1,8 +1,6 @@
 name: PR Conflict Discord Alert
 
 on:
-  pull_request:
-    types: [opened, synchronize, reopened]
   push:
     branches:
       - main
@@ -15,13 +13,11 @@ jobs:
   check_conflict:
     runs-on: ubuntu-latest
     steps:
-      - name: Check PR mergeable state and notify Discord
+      - name: Check open PRs for conflicts and notify Discord
         env:
           GH_TOKEN: ${{ secrets.PR_PAT || secrets.GITHUB_TOKEN }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           REPO: ${{ github.repository }}
-          EVENT_NAME: ${{ github.event_name }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
           python3 - << 'EOF'
           import json, os, time, urllib.request
@@ -29,8 +25,6 @@ jobs:
           token = os.environ.get("GH_TOKEN", "")
           webhook = os.environ.get("DISCORD_WEBHOOK_URL", "")
           repo = os.environ.get("REPO", "")
-          event_name = os.environ.get("EVENT_NAME", "")
-          single_pr = os.environ.get("PR_NUMBER", "")
 
           if not (token and repo):
               raise SystemExit(0)
@@ -46,12 +40,8 @@ jobs:
               with urllib.request.urlopen(req, timeout=15) as resp:
                   return json.loads(resp.read().decode("utf-8"))
 
-          target_prs = []
-          if event_name == "pull_request" and single_pr:
-              target_prs = [int(single_pr)]
-          elif event_name == "push":
-              open_prs = api_get(f"https://api.github.com/repos/{repo}/pulls?state=open&per_page=100")
-              target_prs = [p["number"] for p in open_prs if "number" in p]
+          open_prs = api_get(f"https://api.github.com/repos/{repo}/pulls?state=open&per_page=100")
+          target_prs = [p["number"] for p in open_prs if "number" in p]
 
           conflicts = []
           for pr_num in target_prs:
