@@ -65,7 +65,7 @@ jobs:
           GITHUB_SHA: ${{ github.sha }}
         run: |
           python3 - << 'EOF'
-          import os, glob, shutil, subprocess, zipfile
+          import os, glob, re, shutil, subprocess, zipfile
           import xml.etree.ElementTree as ET
 
           os.makedirs("release_out", exist_ok=True)
@@ -83,6 +83,43 @@ jobs:
           uploaded_any = False
           type_tags = []
           DATA_EXTS = (".ldb", ".lmt", ".lmu")
+
+          # 사용자가 Commit changes에 입력한 제목/내용 추출
+          raw_commit_msg = subprocess.run(
+              ["git", "log", "-1", "--pretty=%B"],
+              capture_output=True, text=True, encoding="utf-8"
+          ).stdout.strip()
+          msg_lines = [l.rstrip() for l in raw_commit_msg.splitlines()]
+          raw_subject = msg_lines[0].strip() if msg_lines else ""
+          raw_body = "\n".join(msg_lines[1:]).strip() if len(msg_lines) > 1 else ""
+
+          default_subject_patterns = (
+              r"^Add files via upload$",
+              r"^Upload files via upload$",
+              r"^Create .+$",
+              r"^Update .+$",
+              r"^Delete .+$",
+              r"^Rename .+$",
+              r"^Update RPG Maker data \(UTF-8\)$",
+          )
+          is_custom_subject = bool(raw_subject) and not any(
+              re.match(pat, raw_subject, flags=re.IGNORECASE) for pat in default_subject_patterns
+          )
+          custom_title = raw_subject if is_custom_subject else ""
+
+          def slugify_branch_title(text):
+              s = re.sub(r"[\s/\\:~^?*\[@\{\}\"\'<>|]+", "-", text.strip())
+              s = re.sub(r"-{2,}", "-", s).strip("-.")
+              return s[:40].rstrip("-.")
+
+          branch_slug = slugify_branch_title(custom_title) if custom_title else ""
+
+          user_note_parts = []
+          if custom_title:
+              user_note_parts.append(custom_title)
+          if raw_body:
+              user_note_parts.append(raw_body)
+          user_note = "\n".join(user_note_parts).strip()
 
           def save_xml(el, fp):
               os.makedirs(os.path.dirname(fp), exist_ok=True)
@@ -302,8 +339,18 @@ jobs:
               open("has_upload.flag", "w").close()
               if has_gamedata_zip:
                   open("skip_pr.flag", "w").close()
-              open("branch_prefix.txt", "w", encoding="utf-8").write("update-" + "-".join(type_tags) if type_tags else "update")
-              open("commit_msg.txt", "w", encoding="utf-8").write("Update RPG Maker data (UTF-8)\n\n" + "\n".join(summary))
+              base_prefix = "update-" + "-".join(type_tags) if type_tags else "update"
+              full_prefix = f"{branch_slug}-{base_prefix}" if branch_slug else base_prefix
+              open("branch_prefix.txt", "w", encoding="utf-8").write(full_prefix)
+              if custom_title:
+                  open("custom_pr_title.txt", "w", encoding="utf-8").write(custom_title)
+
+              msg_sections = ["Update RPG Maker data (UTF-8)"]
+              if user_note:
+                  msg_sections.append(user_note)
+              if summary:
+                  msg_sections.append("\n".join(summary))
+              open("commit_msg.txt", "w", encoding="utf-8").write("\n\n".join(msg_sections))
 
           if os.path.exists("source code/db_parts/manifest.txt"):
               order = [l.strip() for l in open("source code/db_parts/manifest.txt", encoding="utf-8") if l.strip()]
@@ -462,13 +509,18 @@ jobs:
 
       - name: Commit, PR & Release
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.PR_PAT || secrets.GITHUB_TOKEN }}
+          PR_PAT: ${{ secrets.PR_PAT }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           BR: ${{ github.ref_name }}
           REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
+          if [ -n "$PR_PAT" ] && [ -n "$GITHUB_REPOSITORY" ]; then
+            git remote set-url origin "https://x-access-token:${PR_PAT}@github.com/${GITHUB_REPOSITORY}.git"
+          fi
           send_discord() {
             if [ -n "$DISCORD_WEBHOOK_URL" ]; then
               MSG="$1" python3 - << 'PYEOF' || true
@@ -528,6 +580,11 @@ jobs:
               BR_PREFIX=$(cat branch_prefix.txt)
               rm -f branch_prefix.txt
             fi
+            CUSTOM_PR_TITLE=""
+            if [ -f "custom_pr_title.txt" ]; then
+              CUSTOM_PR_TITLE=$(cat custom_pr_title.txt)
+              rm -f custom_pr_title.txt
+            fi
             git add upload "game data" "source code" 2>/dev/null || true
             git add -u
             if ! git diff --quiet || ! git diff --staged --quiet; then
@@ -538,7 +595,11 @@ jobs:
                 git commit -F commit_msg.txt
                 git push -u origin "$NEW_BR"
                 if [ "$SKIP_PR" -eq 0 ]; then
-                  PR_TITLE="RPG 데이터 수정 반영 ($NEW_BR)"
+                  if [ -n "$CUSTOM_PR_TITLE" ]; then
+                    PR_TITLE="${CUSTOM_PR_TITLE} - RPG 데이터 수정 반영 (${NEW_BR})"
+                  else
+                    PR_TITLE="RPG 데이터 수정 반영 ($NEW_BR)"
+                  fi
                   PR_BODY=$(cat commit_msg.txt)
                   PR_URL=$(gh pr create --base main --head "$NEW_BR" --title "$PR_TITLE" --body-file commit_msg.txt || true)
                   PR_NUM=$(echo "$PR_URL" | grep -oE '[0-9]+$' || true)
@@ -550,7 +611,11 @@ jobs:
               else
                 git commit -F commit_msg.txt && git push
                 if [ "$SKIP_PR" -eq 0 ]; then
-                  PR_TITLE="RPG 데이터 수정 반영 ($BR)"
+                  if [ -n "$CUSTOM_PR_TITLE" ]; then
+                    PR_TITLE="${CUSTOM_PR_TITLE} - RPG 데이터 수정 반영 (${BR})"
+                  else
+                    PR_TITLE="RPG 데이터 수정 반영 ($BR)"
+                  fi
                   PR_BODY=$(cat commit_msg.txt)
                   PR_URL=$(gh pr create --base main --head "$BR" --title "$PR_TITLE" --body-file commit_msg.txt || true)
                   PR_NUM=$(echo "$PR_URL" | grep -oE '[0-9]+$' || true)
@@ -693,5 +758,5 @@ jobs:
       - name: Cleanup temp files
         if: always()
         run: |
-          rm -rf upload release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _prev_rel _archive_rel _legend_pkg_tmp commit_msg.txt gamedata_changed.flag
+          rm -rf upload release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _prev_rel _archive_rel _legend_pkg_tmp commit_msg.txt branch_prefix.txt custom_pr_title.txt gamedata_changed.flag
           mkdir -p upload "upload/game data"
