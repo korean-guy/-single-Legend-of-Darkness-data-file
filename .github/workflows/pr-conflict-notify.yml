@@ -29,7 +29,7 @@ jobs:
           fi
           git fetch origin main --depth=0 || true
           python3 - << 'EOF'
-          import json, os, re, subprocess, time, urllib.request
+          import json, os, re, shutil, subprocess, tempfile, time, urllib.request
           import xml.etree.ElementTree as ET
 
           token = os.environ.get("GH_TOKEN", "")
@@ -67,7 +67,6 @@ jobs:
               return ""
 
           def format_db_item_label(section, fname, xml_path):
-              # 예: Actor_0001 -> Actor 0001, CommonEvent_0012 -> CommonEvent 0012
               m_id = re.match(r"^([A-Za-z0-9]+)_(\d+)$", fname)
               if m_id:
                   kind, num = m_id.group(1), m_id.group(2)
@@ -77,57 +76,41 @@ jobs:
               xml_name = read_xml_name(xml_path)
               return f"DB(데이터베이스) > {base_label} ({xml_name})" if xml_name else f"DB(데이터베이스) > {base_label}"
 
-          def format_conflict_path(fp):
+          def format_conflict_path(fp, work_dir=""):
               norm = fp.replace("\\", "/").strip()
-              if norm.endswith(".ldb"):
-                  return "DB(데이터베이스) > RPG_RT.ldb (항목 세부 경로 미분리)"
-              if norm.endswith(".lmt"):
+              full_xml = os.path.join(work_dir, norm) if work_dir else norm
+
+              if norm.lower().endswith(".ldb"):
+                  return "DB(데이터베이스) > RPG_RT.ldb"
+              if norm.lower().endswith(".lmt"):
                   return "MapTree(맵 트리) > RPG_RT.lmt"
-              if norm.endswith(".lmu"):
+              if norm.lower().endswith(".lmu"):
                   return f"MAP(맵) > {os.path.basename(norm)}"
 
-              # 1. DB 항목: source code/db_parts/00_actors/0001_0050/Actor_0001.xml
               m_db = re.match(r"^source code/db_parts/\d+_([^/]+)/(?:\d+_\d+/)?([^/]+)\.xml$", norm)
               if m_db:
                   section, fname = m_db.group(1), m_db.group(2)
-                  return format_db_item_label(section, fname, norm)
+                  return format_db_item_label(section, fname, full_xml)
 
-              # 2. 맵 이벤트: source code/map_parts/Map0001/04_events/event_0022.xml
               m_ev = re.match(r"^source code/map_parts/([^/]+)/\d+_events/event_0*(\d+)\.xml$", norm)
               if m_ev:
                   map_name, ev_num = m_ev.group(1), m_ev.group(2) or "0"
-                  xml_name = read_xml_name(norm)
+                  xml_name = read_xml_name(full_xml)
                   suffix = f" ({xml_name})" if xml_name else ""
                   return f"MAP(맵) > {map_name} > 이벤트 {ev_num.zfill(4)}{suffix}"
 
-              # 3. 맵 속성 등 기타 맵 파일: source code/map_parts/Map0001/00_chipset_id.xml
               m_map = re.match(r"^source code/map_parts/([^/]+)/\d+_([^/]+)\.xml$", norm)
               if m_map:
                   return f"MAP(맵) > {m_map.group(1)} > {m_map.group(2)}"
 
-              # 4. 맵 트리: source code/lmt_parts/01_maps.xml
               m_lmt = re.match(r"^source code/lmt_parts/\d+_([^/]+)\.xml$", norm)
               if m_lmt:
                   return f"MapTree(맵 트리) > {m_lmt.group(1)}"
 
-              # 5. 게임 데이터: game data/...
               if norm.startswith("game data/"):
                   return f"GAME DATA > {norm[len('game data/'):]}"
 
               return norm
-
-          def parse_conflict_paths_from_merge_tree(output_text):
-              paths = []
-              for line in output_text.splitlines():
-                  s = line.strip()
-                  m = re.search(r"Merge conflict in (.+)$", s)
-                  if m:
-                      paths.append(m.group(1).strip())
-                      continue
-                  m2 = re.search(r"CONFLICT \([^)]+\):\s+([^\s]+(?:\s+[^\s]+)*?)\s+(?:deleted|added|renamed)", s)
-                  if m2:
-                      paths.append(m2.group(1).strip())
-              return paths
 
           def get_conflict_items(pr_num):
               base_ref = "origin/main" if subprocess.run(["git", "rev-parse", "--verify", "origin/main"], capture_output=True).returncode == 0 else "HEAD"
@@ -142,23 +125,34 @@ jobs:
                   print(f"PR #{pr_num}: git fetch failed: {fetch.stderr}")
                   return []
 
-              mt = subprocess.run(
-                  ["git", "merge-tree", "--write-tree", base_ref, ref_name],
-                  capture_output=True, text=True, encoding="utf-8", errors="replace"
-              )
+              base_sha = subprocess.run(["git", "rev-parse", base_ref], capture_output=True, text=True).stdout.strip()
+              head_sha = subprocess.run(["git", "rev-parse", ref_name], capture_output=True, text=True).stdout.strip()
               subprocess.run(["git", "branch", "-D", ref_name], capture_output=True)
 
-              combined_out = (mt.stdout or "") + "\n" + (mt.stderr or "")
-              raw_paths = parse_conflict_paths_from_merge_tree(combined_out)
+              tmp_dir = tempfile.mkdtemp(prefix=f"pr_{pr_num}_conflict_")
+              try:
+                  subprocess.run(["git", "clone", "--no-hardlinks", ".", tmp_dir], check=True, capture_output=True)
+                  subprocess.run(["git", "-C", tmp_dir, "checkout", "--detach", base_sha], check=True, capture_output=True)
+                  subprocess.run(["git", "-C", tmp_dir, "config", "user.email", "bot@example.com"], check=True, capture_output=True)
+                  subprocess.run(["git", "-C", tmp_dir, "config", "user.name", "Bot"], check=True, capture_output=True)
+                  subprocess.run(["git", "-C", tmp_dir, "merge", "--no-commit", "--no-ff", head_sha], capture_output=True)
 
-              seen = []
-              for path in raw_paths:
-                  if path.endswith("manifest.txt"):
-                      continue
-                  label = format_conflict_path(path)
-                  if label not in seen:
-                      seen.append(label)
-              return seen
+                  unmerged = subprocess.run(
+                      ["git", "-C", tmp_dir, "diff", "--name-only", "--diff-filter=U"],
+                      capture_output=True, text=True, encoding="utf-8", errors="replace"
+                  ).stdout.splitlines()
+
+                  seen = []
+                  for raw_p in unmerged:
+                      p = raw_p.strip()
+                      if not p or p.endswith("manifest.txt"):
+                          continue
+                      label = format_conflict_path(p, tmp_dir)
+                      if label not in seen:
+                          seen.append(label)
+                  return seen
+              finally:
+                  shutil.rmtree(tmp_dir, ignore_errors=True)
 
           MARKER_START = "<!-- CONFLICT_LIST_START -->"
           MARKER_END = "<!-- CONFLICT_LIST_END -->"
