@@ -16,14 +16,13 @@ jobs:
         with:
           fetch-depth: 1
 
-      - name: Remove isolated upload files and stray data files on PR close
+      - name: Remove isolated upload files and root data files on PR close
         env:
           GH_TOKEN: ${{ secrets.PR_PAT || secrets.GITHUB_TOKEN }}
           PR_PAT: ${{ secrets.PR_PAT }}
           REPO: ${{ github.repository }}
           HEAD_BRANCH: ${{ github.event.pull_request.head.ref }}
           BASE_BRANCH: ${{ github.event.pull_request.base.ref }}
-          WAS_MERGED: ${{ github.event.pull_request.merged }}
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
@@ -31,30 +30,30 @@ jobs:
             git remote set-url origin "https://x-access-token:${PR_PAT}@github.com/${REPO}.git"
           fi
 
-          cleanup_target_ref() {
+          clean_branch_ref() {
             TARGET_REF="$1"
-            SAFE_NAME=$(echo "$TARGET_REF" | tr '/\\' '__')
-            UPLOAD_DIR="upload/$SAFE_NAME"
+            PR_REF_FOR_DIR="$2"
+            if [ -z "$TARGET_REF" ]; then
+              return 0
+            fi
+            if ! git ls-remote --exit-code --heads origin "$TARGET_REF" >/dev/null 2>&1; then
+              return 0
+            fi
 
-            git rm -rf --ignore-unmatch "$UPLOAD_DIR" "upload/$TARGET_REF" 2>/dev/null || true
+            git fetch origin "$TARGET_REF" --depth=1
+            git checkout -B "$TARGET_REF" "origin/$TARGET_REF"
+
+            SAFE_PR=$(echo "$PR_REF_FOR_DIR" | tr '/\\' '__')
+            git rm -rf --ignore-unmatch "upload/$SAFE_PR" "upload/$PR_REF_FOR_DIR" 2>/dev/null || true
             git rm -f --ignore-unmatch "*.ldb" "*.LDB" "*.lmt" "*.LMT" "*.lmu" "*.LMU" 2>/dev/null || true
+            rm -rf "upload/$SAFE_PR" "upload/$PR_REF_FOR_DIR" 2>/dev/null || true
+            rmdir upload 2>/dev/null || true
 
             if ! git diff --quiet || ! git diff --staged --quiet; then
-              git commit -m "Clean up uploaded files for closed PR (${TARGET_REF})"
+              git commit -m "Clean up data files after PR closed (${PR_REF_FOR_DIR})"
               git push origin "HEAD:${TARGET_REF}" || true
             fi
           }
 
-          # 1) PR head 브랜치가 아직 남아 있으면 해당 브랜치의 격리 폴더/데이터 파일 정리
-          if [ -n "$HEAD_BRANCH" ] && git ls-remote --exit-code --heads origin "$HEAD_BRANCH" >/dev/null 2>&1; then
-            git fetch origin "$HEAD_BRANCH" --depth=1
-            git checkout -B "$HEAD_BRANCH" "origin/$HEAD_BRANCH"
-            cleanup_target_ref "$HEAD_BRANCH"
-          fi
-
-          # 2) 병합된 경우 base 브랜치(main)에 혹시 들어간 upload/<브랜치명>/ 폴더도 정리
-          if [ "$WAS_MERGED" = "true" ] && [ -n "$HEAD_BRANCH" ] && [ -n "$BASE_BRANCH" ]; then
-            git fetch origin "$BASE_BRANCH" --depth=1
-            git checkout -B "$BASE_BRANCH" "origin/$BASE_BRANCH"
-            cleanup_target_ref "$HEAD_BRANCH"
-          fi
+          clean_branch_ref "$HEAD_BRANCH" "$HEAD_BRANCH"
+          clean_branch_ref "$BASE_BRANCH" "$HEAD_BRANCH"
