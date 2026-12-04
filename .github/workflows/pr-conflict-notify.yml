@@ -1,11 +1,16 @@
 name: PR Conflict Discord Alert
 
 on:
+  workflow_run:
+    workflows: ["RPG Maker Data & Release"]
+    types: [completed]
   push:
     branches:
       - main
-      - '*-update-*'
-      - 'update-*'
+
+concurrency:
+  group: pr-conflict-check
+  cancel-in-progress: false
 
 permissions:
   contents: read
@@ -14,6 +19,7 @@ permissions:
 jobs:
   check_conflict:
     runs-on: ubuntu-latest
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,7 +31,8 @@ jobs:
           PR_PAT: ${{ secrets.PR_PAT }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           REPO: ${{ github.repository }}
-          PUSH_REF: ${{ github.ref_name }}
+          EVENT_NAME: ${{ github.event_name }}
+          RUN_BRANCH: ${{ github.event.workflow_run.head_branch || github.ref_name }}
         run: |
           if [ -n "$PR_PAT" ] && [ -n "$REPO" ]; then
             git remote set-url origin "https://x-access-token:${PR_PAT}@github.com/${REPO}.git"
@@ -38,7 +45,7 @@ jobs:
           token = os.environ.get("GH_TOKEN", "")
           webhook = os.environ.get("DISCORD_WEBHOOK_URL", "")
           repo = os.environ.get("REPO", "")
-          push_ref = os.environ.get("PUSH_REF", "")
+          run_branch = os.environ.get("RUN_BRANCH", "")
 
           if not (token and repo):
               raise SystemExit(0)
@@ -202,10 +209,10 @@ jobs:
           open_prs = api_req("GET", f"https://api.github.com/repos/{repo}/pulls?state=open&per_page=100")
           pr_map = {p["number"]: p for p in open_prs if "number" in p}
 
-          if push_ref and push_ref != "main":
+          if run_branch and run_branch != "main":
               matched = [
                   num for num, pr in pr_map.items()
-                  if ((pr.get("head") or {}).get("ref") == push_ref)
+                  if ((pr.get("head") or {}).get("ref") == run_branch)
               ]
               check_pr_nums = matched if matched else list(pr_map.keys())
           else:
