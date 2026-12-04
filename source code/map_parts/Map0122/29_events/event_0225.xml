@@ -2,7 +2,7 @@
 <Event id="0225">
   <name>EV0225</name>
   <x>2</x>
-  <y>25</y>
+  <y>29</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -29,18 +29,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>!A</character_name>
+      <character_name />
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
-      <translucent>T</translucent>
+      <translucent>F</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>1</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>1</animation_type>
-      <move_speed>1</move_speed>
+      <animation_type>0</animation_type>
+      <move_speed>3</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -50,16 +50,10 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>10220</code>
-          <indent>0</indent>
-          <string />
-          <parameters>0 505 0 0 0 4</parameters>
-        </EventCommand>
-        <EventCommand>
           <code>10810</code>
           <indent>0</indent>
           <string />
-          <parameters>122 165 23 0</parameters>
+          <parameters>122 165 19 0</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
