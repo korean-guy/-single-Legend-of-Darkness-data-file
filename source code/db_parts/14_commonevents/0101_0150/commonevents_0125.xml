@@ -1,260 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CommonEvent id="0125">
-  <name>일반 아이템</name>
-  <trigger>5</trigger>
+  <name>그룹원메테오홀드취득</name>
+  <trigger>4</trigger>
   <switch_flag>F</switch_flag>
   <switch_id>1</switch_id>
   <event_commands>
     <EventCommand>
-      <code>12210</code>
+      <code>12010</code>
       <indent>0</indent>
       <string />
-      <parameters>1 0 10 0 16463</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 16463 0 1 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>2055</code>
-      <indent>1</indent>
-      <string>/mob/\v[16454]/item_\v[16463]_id</string>
-      <parameters>0 0 1 182 0 1 0 16471 0 32 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>2055</code>
-      <indent>1</indent>
-      <string>/mob/\v[16454]/item_\v[16463]_Q'ty</string>
-      <parameters>0 0 1 182 0 1 0 16472 0 34 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>2055</code>
-      <indent>1</indent>
-      <string>/mob/\v[16454]/item_\v[16463]_rate</string>
-      <parameters>0 0 1 182 0 1 0 16473 0 34 1</parameters>
+      <parameters>4 102 0 0 0 1</parameters>
     </EventCommand>
     <EventCommand>
       <code>12010</code>
       <indent>1</indent>
       <string />
-      <parameters>1 16471 0 0 5 0</parameters>
+      <parameters>5 1 4 810 0 1</parameters>
     </EventCommand>
     <EventCommand>
-      <code>12410</code>
-      <indent>2</indent>
-      <string>===================================================</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>2</indent>
-      <string>획득 목록 체크</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>2</indent>
-      <string>===================================================</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>2</indent>
-      <string>드랍률 적용</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>12010</code>
+      <code>10440</code>
       <indent>2</indent>
       <string />
-      <parameters>16 0 0 0 0 0 33574460 1677787393 1079575048</parameters>
+      <parameters>1 1 1 0 544</parameters>
     </EventCommand>
     <EventCommand>
-      <code>2055</code>
-      <indent>3</indent>
-      <string>/normal_item_list</string>
-      <parameters>0 2 1 184 0 1 0 16491 0 17 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>3</indent>
-      <string>퀘스트 시작/종료 스위치 체크</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>12210</code>
-      <indent>3</indent>
+      <code>10210</code>
+      <indent>2</indent>
       <string />
-      <parameters>1 1 16491 0 16492</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>4</indent>
-      <string>해당 id가 목록에 등록되어 있는지 확인</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>2055</code>
-      <indent>4</indent>
-      <string>/normal_item_list/\v[16492]/id</string>
-      <parameters>0 0 1 184 0 1 0 16493 0 30 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12010</code>
-      <indent>4</indent>
-      <string />
-      <parameters>1 16493 1 16471 0 0</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>5</indent>
-      <string>목록에 있을경우 개수 추가</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>2055</code>
-      <indent>5</indent>
-      <string>/normal_item_list/\v[16492]/count</string>
-      <parameters>0 0 1 184 0 1 0 16494 0 33 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10220</code>
-      <indent>5</indent>
-      <string />
-      <parameters>0 16494 0 1 1 16472</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>2055</code>
-      <indent>5</indent>
-      <string>/normal_item_list/\v[16492]/count</string>
-      <parameters>0 1 1 184 0 1 0 16494 0 33 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12220</code>
-      <indent>5</indent>
-      <string />
-      <parameters>0 0</parameters>
+      <parameters>0 2711 0 0</parameters>
     </EventCommand>
     <EventCommand>
       <code>10</code>
-      <indent>5</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>22011</code>
-      <indent>4</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>4</indent>
-      <string>마지막 인덱스 까지 검사 후에도 없을 경우</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>12010</code>
-      <indent>4</indent>
-      <string />
-      <parameters>16 0 0 0 0 0 1812072506 34091328 16859243</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>5</indent>
-      <string>등록 처리</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>3020</code>
-      <indent>5</indent>
-      <string>{"id":\v[16471],"count":\v[16472]}</string>
-      <parameters>0 200 0 262144 34 0 0</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>2055</code>
-      <indent>5</indent>
-      <string>/normal_item_list</string>
-      <parameters>0 6 1 184 0 2 0 200 0 17 9</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10</code>
-      <indent>5</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>22011</code>
-      <indent>4</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>10</code>
-      <indent>4</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>22210</code>
-      <indent>3</indent>
-      <string />
-      <parameters>1 1 16491 0 16492</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12010</code>
-      <indent>3</indent>
-      <string />
-      <parameters>16 0 0 0 0 0 1795295290 320</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>12410</code>
-      <indent>4</indent>
-      <string>등록 처리</string>
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>3020</code>
-      <indent>4</indent>
-      <string>{"id":\v[16471],"count":\v[16472]}</string>
-      <parameters>0 200 0 262144 34 0 0</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>2055</code>
-      <indent>4</indent>
-      <string>/normal_item_list</string>
-      <parameters>0 6 1 184 0 2 0 200 0 17 9</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10</code>
-      <indent>4</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>22011</code>
-      <indent>3</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>10</code>
-      <indent>3</indent>
-      <string />
-      <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>22011</code>
       <indent>2</indent>
       <string />
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>12410</code>
-      <indent>2</indent>
-      <string>===================================================</string>
+      <code>22010</code>
+      <indent>1</indent>
+      <string />
       <parameters />
     </EventCommand>
     <EventCommand>
@@ -276,10 +60,544 @@
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>22210</code>
+      <code>22010</code>
       <indent>0</indent>
       <string />
-      <parameters>1 0 10 0 16463</parameters>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>0</indent>
+      <string />
+      <parameters>5 1 4 109 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 1 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10210</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 2710 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>0</indent>
+      <string />
+      <parameters>5 1 4 193 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 1 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10210</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 2712 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 13 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 88 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 92 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 110 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 116 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 122 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 128 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 134 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 139 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 145 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 150 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 156 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 156 1 0 544</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 162 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 162 1 0 544</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 168 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 168 1 0 544</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 174 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 174 1 0 544</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 180 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 180 1 0 544</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 201 1 0 109</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 201 1 0 544</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 7 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 14 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 86 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 93 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 111 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 117 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 123 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 129 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 135 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 140 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 146 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 151 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 157 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 163 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 169 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 175 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 181 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 202 1 0 193</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 13 0 0 1732</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 13 0 0 1732</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 88 0 0 1731</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 92 0 0 1730</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 110 0 0 1731</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 116 0 0 1731</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 122 0 0 1730</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 128 0 0 1731</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 134 0 0 1731</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 139 0 0 1732</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 145 0 0 1733</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 150 0 0 1733</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 156 0 0 1752</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 162 0 0 1754</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 168 0 0 1753</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 174 0 0 1755</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 180 0 0 1762</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 201 0 0 1763</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 14 0 0 1770</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 86 0 0 1769</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 93 0 0 1768</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 111 0 0 1769</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 129 0 0 1769</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 140 0 0 1770</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 157 0 0 1771</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10440</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 169 0 0 1772</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>0</indent>
+      <string />
+      <parameters>4 104 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10210</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 2710 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10210</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 2711 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10210</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 2712 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>0</indent>
+      <string />
+      <parameters />
     </EventCommand>
   </event_commands>
 </CommonEvent>
