@@ -211,13 +211,13 @@ jobs:
               and p.lower().endswith(DATA_EXTS)
           ] + extracted_data_targets
 
+          # 새로 업로드된 파일 중 데이터(.ldb/.lmt/.lmu)와 .zip을 제외한 파일만 game data 대상으로 취급합니다.
           raw_gamedata_candidates = [
-              p for p in glob.glob("game data/**", recursive=True)
-              if os.path.isfile(p.replace("\\", "/"))
-              and not p.replace("\\", "/").lower().endswith(".zip")
-              and not p.replace("\\", "/").lower().endswith(DATA_EXTS)
+              p for p in base_files
+              if os.path.exists(p)
+              and not p.lower().endswith(".zip")
+              and not p.lower().endswith(DATA_EXTS)
           ]
-          raw_gamedata_candidates = [p.replace("\\", "/") for p in raw_gamedata_candidates]
 
           ldb_files = [p for p in raw_data_candidates if p.lower().endswith(".ldb")]
           lmt_files = [p for p in raw_data_candidates if p.lower().endswith(".lmt")]
@@ -350,7 +350,7 @@ jobs:
               if custom_title:
                   open(os.path.join(TMP_DIR, "custom_pr_title.txt"), "w", encoding="utf-8").write(custom_title)
 
-              msg_sections = ["Update RPG Maker data (UTF-8)"]
+              msg_sections = ["데이터 수정 반영"]
               if user_note:
                   msg_sections.append(user_note)
               if summary:
@@ -510,10 +510,10 @@ jobs:
                   with open("release_assets/game data log.txt", "w", encoding="utf-8") as lf:
                       lf.write("\n".join(log_entries) + "\n")
 
-          # 릴리즈 에셋은 /tmp로 옮겨 작업 트리(루트)에 남지 않게 합니다.
+          # 이번에 빌드된 release_assets 파일을 /tmp로 보관한 뒤 루트의 임시 폴더는 모두 제거합니다.
           if os.path.isdir("release_assets"):
-              shutil.rmtree(os.path.join(TMP_DIR, "release_assets"), ignore_errors=True)
-              shutil.move("release_assets", os.path.join(TMP_DIR, "release_assets"))
+              shutil.rmtree(os.path.join(TMP_DIR, "built_release_assets"), ignore_errors=True)
+              shutil.move("release_assets", os.path.join(TMP_DIR, "built_release_assets"))
           for wd in WORK_DIRS:
               shutil.rmtree(wd, ignore_errors=True)
           EOF
@@ -533,6 +533,7 @@ jobs:
             git remote set-url origin "https://x-access-token:${PR_PAT}@github.com/${GITHUB_REPOSITORY}.git"
           fi
           TMP_DIR="/tmp/rpg_ci_state"
+          BUILT_ASSETS_TMP="$TMP_DIR/built_release_assets"
           REL_ASSETS_TMP="$TMP_DIR/release_assets"
           COMMIT_MSG_FILE="$TMP_DIR/commit_msg.txt"
           HAS_UPLOAD_FILE="$TMP_DIR/has_upload.flag"
@@ -639,11 +640,7 @@ jobs:
                 git commit -F "$COMMIT_MSG_FILE"
                 git push -u origin "$TARGET_BR"
                 if [ "$SKIP_PR" -eq 0 ]; then
-                  if [ -n "$CUSTOM_PR_TITLE" ]; then
-                    PR_TITLE="${CUSTOM_PR_TITLE} - RPG 데이터 수정 반영 (${TARGET_BR})"
-                  else
-                    PR_TITLE="RPG 데이터 수정 반영 ($TARGET_BR)"
-                  fi
+                  PR_TITLE="${CUSTOM_PR_TITLE:-데이터 수정 반영}"
                   PR_BODY=$(cat "$COMMIT_MSG_FILE")
                   PR_URL=$(gh pr create --base main --head "$TARGET_BR" --title "$PR_TITLE" --body-file "$COMMIT_MSG_FILE" || true)
                   PR_NUM=$(echo "$PR_URL" | grep -oE '[0-9]+$' || true)
@@ -672,11 +669,7 @@ jobs:
               if ! git diff --quiet || ! git diff --staged --quiet; then
                 git commit -F "$COMMIT_MSG_FILE" && git push
                 if [ "$SKIP_PR" -eq 0 ]; then
-                  if [ -n "$CUSTOM_PR_TITLE" ]; then
-                    PR_TITLE="${CUSTOM_PR_TITLE} - RPG 데이터 수정 반영 (${BR})"
-                  else
-                    PR_TITLE="RPG 데이터 수정 반영 ($BR)"
-                  fi
+                  PR_TITLE="${CUSTOM_PR_TITLE:-데이터 수정 반영}"
                   PR_BODY=$(cat "$COMMIT_MSG_FILE")
                   PR_URL=$(gh pr create --base main --head "$BR" --title "$PR_TITLE" --body-file "$COMMIT_MSG_FILE" || true)
                   if [ -z "$PR_NUM" ]; then
@@ -694,6 +687,10 @@ jobs:
             fi
           elif [ "$BR" = "main" ]; then
             mkdir -p "$TMP_DIR/_prev_rel" "$TMP_DIR/_archive_rel" "$REL_ASSETS_TMP"
+            if [ -d "$BUILT_ASSETS_TMP" ]; then
+              cp -p "$BUILT_ASSETS_TMP"/* "$REL_ASSETS_TMP/" 2>/dev/null || true
+            fi
+
             NEW_TS=$(TZ='Asia/Seoul' date +%y%m%d_%H%M%S)
             LATEST_TITLE="Latest Update(${NEW_TS})"
 
@@ -819,7 +816,6 @@ jobs:
             rm -rf "$TMP_DIR/_prev_rel" "$TMP_DIR/_archive_rel"
           fi
 
-          # 커밋 직전 루트에 잔존할 수 있는 임시/릴리즈 폴더 최종 정리
           rm -rf release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _staged_data_files _prev_rel _archive_rel _legend_pkg_tmp
 
       - name: Cleanup temp files
