@@ -1,0 +1,102 @@
+name: Issue Created Notify & Auto Label
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  handle_issue_opened:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Auto-label issue & notify Discord
+        env:
+          GH_TOKEN: ${{ secrets.PR_PAT || secrets.GITHUB_TOKEN }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          REPO: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, re, urllib.request
+
+          token = os.environ.get("GH_TOKEN", "")
+          webhook = os.environ.get("DISCORD_WEBHOOK_URL", "")
+          repo = os.environ.get("REPO", "")
+          issue_num = os.environ.get("ISSUE_NUMBER", "")
+          title = os.environ.get("ISSUE_TITLE", "")
+          body = os.environ.get("ISSUE_BODY", "")
+          url = os.environ.get("ISSUE_URL", "")
+          author = os.environ.get("ISSUE_AUTHOR", "")
+
+          combined_text = f"{title}\n{body}"
+
+          rules = [
+              (r"(?:^|[^a-zA-Z0-9])DB(?=$|[^a-zA-Z0-9])|데이터베이스", "Database"),
+              (r"(?:^|[^a-zA-Z0-9])MapTree(?=$|[^a-zA-Z0-9])|맵\s*트리", "MapTree"),
+              (r"(?:^|[^a-zA-Z0-9])MAP(?=$|[^a-zA-Z0-9])|맵", "MAP"),
+              (r"(?:^|[^a-zA-Z0-9])GAMEDATA(?=$|[^a-zA-Z0-9])|GAME\s*DATA|게임\s*(?:데이터|파일)", "GAME DATA"),
+              (r"재설계|재작성|완전히\s*새롭게", "재설계/재작성"),
+              (r"리펙토링|리팩토링|구조\s*개선", "리펙토링"),
+              (r"오류|버그|오동작|에러|예상치\s*못한\s*동작", "오류"),
+              (r"개선|새로운\s*기능|기능\s*추가", "개선"),
+          ]
+
+          matched_labels = []
+          for pat, lbl in rules:
+              if re.search(pat, combined_text, flags=re.IGNORECASE) and lbl not in matched_labels:
+                  matched_labels.append(lbl)
+
+          if token and repo and issue_num and matched_labels:
+              label_url = f"https://api.github.com/repos/{repo}/issues/{issue_num}/labels"
+              req = urllib.request.Request(
+                  label_url,
+                  data=json.dumps({"labels": matched_labels}).encode("utf-8"),
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Accept": "application/vnd.github+json",
+                      "Content-Type": "application/json",
+                      "User-Agent": "GitHub-Actions-Issue-Labeler",
+                  },
+                  method="POST",
+              )
+              try:
+                  urllib.request.urlopen(req, timeout=15)
+                  print(f"Applied labels to issue #{issue_num}: {matched_labels}")
+              except Exception as exc:
+                  print(f"Failed to apply labels: {exc}")
+
+          if webhook:
+              preview_body = (body or "").strip()
+              if len(preview_body) > 300:
+                  preview_body = preview_body[:300] + "..."
+              label_str = ", ".join(matched_labels) if matched_labels else "없음"
+
+              lines = [
+                  "[Github] 새 이슈가 등록되었습니다.",
+                  f"- 이슈: #{issue_num} {title}",
+                  f"- 작성자: {author}",
+                  f"- 자동 라벨: {label_str}",
+              ]
+              if preview_body:
+                  lines.append(f"- 내용:\n{preview_body}")
+              if url:
+                  lines.append(f"- 링크: {url}")
+
+              d_req = urllib.request.Request(
+                  webhook,
+                  data=json.dumps({"content": "\n".join(lines)}).encode("utf-8"),
+                  headers={"Content-Type": "application/json", "User-Agent": "GitHub-Actions"},
+                  method="POST",
+              )
+              try:
+                  urllib.request.urlopen(d_req, timeout=10)
+                  print("Discord notification sent for new issue.")
+              except Exception as exc:
+                  print(f"Failed to send Discord notification: {exc}")
+          EOF
