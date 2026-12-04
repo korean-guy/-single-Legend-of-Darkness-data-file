@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0004">
   <name>EV0004</name>
-  <x>38</x>
+  <x>39</x>
   <y>76</y>
   <pages>
     <EventPage id="0001">
@@ -50,16 +50,136 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>11330</code>
+          <code>12410</code>
+          <indent>0</indent>
+          <string>1차 이동</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>2003</code>
           <indent>0</indent>
           <string />
-          <parameters>10001 8 0 0 0 0 0 0 0 0 0 0 3 3 3 3 0 0 0 0 0</parameters>
+          <parameters>0 10001 0 34 0 70 0 500 0 -1 1 0 0 0 8</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>0</indent>
+          <string>이동 대기</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12210</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 0 0 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>1</indent>
+          <string />
+          <parameters>16 0 0 0 0 0 38681153 655426050 570491137 33705530 19337474 4587778</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12220</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
         </EventCommand>
         <EventCommand>
           <code>11410</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22210</code>
           <indent>0</indent>
           <string />
-          <parameters>20 0</parameters>
+          <parameters>0 0 0 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>0</indent>
+          <string>2차 이동</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>2003</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 10001 0 34 0 63 0 500 0 -1 1 0 0 0 8</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>0</indent>
+          <string>이동 대기</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12210</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 0 0 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>1</indent>
+          <string />
+          <parameters>16 0 0 0 0 0 38681153 655426050 570491137 33705530 19337474 4129026</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12220</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11410</code>
+          <indent>1</indent>
+          <string />
+          <parameters>1 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22210</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 0 0 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11210</code>
@@ -68,10 +188,16 @@
           <parameters>255 10001 1 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
+          <code>3020</code>
           <indent>0</indent>
-          <string>\c[4]- 온다.. 아퀴네이트..!! -</string>
-          <parameters />
+          <string>온다.. 아퀴네이트..!! </string>
+          <parameters>0 511 0 0 22 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 173 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>11210</code>
@@ -86,52 +212,68 @@
           <parameters>0 2581 2581 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
+          <code>10220</code>
           <indent>0</indent>
-          <string>\c[9][아퀴네이트]\c[0]</string>
-          <parameters />
+          <string />
+          <parameters>0 16069 0 0 0 6</parameters>
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
+          <code>10220</code>
           <indent>0</indent>
-          <string>하찮은 생물 주제에 감히</string>
-          <parameters />
+          <string />
+          <parameters>0 16070 0 0 0 -32</parameters>
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
+          <code>3020</code>
           <indent>0</indent>
-          <string>내 앞길을 막다니!!</string>
-          <parameters />
+          <string>\c[9][아퀴네이트]\c[0]
+하찮은 생물 주제에 감히
+내 앞길을 막다니!!</string>
+          <parameters>0 511 0 0 65 0 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
+          <code>12330</code>
           <indent>0</indent>
-          <string>\c[4][ 나 ]</string>
-          <parameters />
+          <string />
+          <parameters>0 172 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
+          <code>3020</code>
           <indent>0</indent>
           <string>별 수 없군..</string>
-          <parameters />
+          <parameters>0 511 0 0 12 0 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
+          <code>12330</code>
           <indent>0</indent>
-          <string>\c[9][아퀴네이트]\c[0]</string>
-          <parameters />
+          <string />
+          <parameters>0 173 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
+          <code>10220</code>
           <indent>0</indent>
-          <string>가증스러운 루딘의 후예들!!..</string>
-          <parameters />
+          <string />
+          <parameters>0 16069 0 0 0 6</parameters>
         </EventCommand>
         <EventCommand>
-          <code>20110</code>
+          <code>10220</code>
           <indent>0</indent>
-          <string>죽어라!!</string>
-          <parameters />
+          <string />
+          <parameters>0 16070 0 0 0 -32</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>3020</code>
+          <indent>0</indent>
+          <string>\c[9][아퀴네이트]\c[0]
+가증스러운 루딘의 후예들!!..
+죽어라!!</string>
+          <parameters>0 511 0 0 60 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 172 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
@@ -236,10 +378,16 @@
           <parameters>0 0 300000</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
+          <code>3020</code>
           <indent>3</indent>
-          <string>- 그룹이 해체 되었습니다. -</string>
-          <parameters />
+          <string>그룹이 해체 되었습니다. </string>
+          <parameters>0 145 0 0 24 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 154 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>
@@ -506,10 +654,16 @@
           <parameters>0 0 3069 0 1</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
+          <code>3020</code>
           <indent>3</indent>
-          <string>- 그룹이 해체 되었습니다. -</string>
-          <parameters />
+          <string>그룹이 해체 되었습니다. </string>
+          <parameters>0 145 0 0 24 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12330</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 154 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10330</code>

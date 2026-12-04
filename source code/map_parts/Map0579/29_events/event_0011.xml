@@ -50,352 +50,82 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>12410</code>
+          <code>12010</code>
           <indent>0</indent>
+          <string />
+          <parameters>4 14 1 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>12410</code>
+          <indent>1</indent>
           <string>아즈락 외 직업</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12410</code>
-          <indent>0</indent>
-          <string>액터 120~124가 파티에 있을 때 처리</string>
+          <indent>1</indent>
+          <string>파티원이 2명 이상일때</string>
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>12210</code>
-          <indent>0</indent>
+          <code>10220</code>
+          <indent>1</indent>
           <string />
-          <parameters>2 0 120 124 40</parameters>
+          <parameters>0 40 0 0 7 2</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
           <indent>1</indent>
           <string />
-          <parameters>5 40 0 0 1 0</parameters>
+          <parameters>1 40 0 2 1 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>2</indent>
+          <string />
+          <parameters>0 2221 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
           <indent>2</indent>
           <string />
-          <parameters>0 408 0 0 3 819 822 0</parameters>
+          <parameters>0 408 0 0 3 1 4 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10710</code>
+          <code>12010</code>
           <indent>2</indent>
           <string />
-          <parameters>1 408 2 2 1 0 0 1 22 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20710</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
+          <parameters>1 408 0 1 0 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
           <indent>3</indent>
           <string />
-          <parameters>0 456 0 0 5 1 0 0</parameters>
+          <parameters>0 2977 0 0 0 819</parameters>
         </EventCommand>
         <EventCommand>
-          <code>12010</code>
+          <code>10</code>
           <indent>3</indent>
-          <string />
-          <parameters>0 3173 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>4</indent>
-          <string />
-          <parameters>4 257 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>- \c[4]'경험치북(소형)'\c[0] 16개를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 0 2104 0 16</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>5</indent>
-          <string />
-          <parameters>4 27 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>- \c[4]'경험치북(소형)'\c[0] 16개를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>- AB 경험치\c[9]'452'\c[0]을(를) 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10410</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 0 0 0 452 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 0 2104 0 16</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>- \c[4]'경험치북(소형)'\c[0] 16개를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 0 2104 0 16</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22011</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>4</indent>
-          <string />
-          <parameters>4 257 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>- \c[4]'경험치북(소형)'\c[0] 8개를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 0 2104 0 8</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>5</indent>
-          <string />
-          <parameters>4 27 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>- \c[4]'경험치북(소형)'\c[0] 8개를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>6</indent>
-          <string>- AB 경험치\c[9]'226'\c[0]을(를) 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10410</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 0 0 0 226 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 0 2104 0 8</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>6</indent>
-          <string>- \c[4]'경험치북(소형)'\c[0] 8개를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>6</indent>
-          <string />
-          <parameters>0 0 2104 0 8</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>6</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12330</code>
-          <indent>3</indent>
-          <string />
-          <parameters>0 1676 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>3019</code>
-          <indent>3</indent>
-          <string />
-          <parameters>64 10210 0 0 0 38666241 655688194 67073 257</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>2057</code>
-          <indent>3</indent>
-          <string />
-          <parameters>0 10005</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12310</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20711</code>
           <indent>2</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>12220</code>
+          <code>12010</code>
+          <indent>2</indent>
+          <string />
+          <parameters>1 408 0 2 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
           <indent>3</indent>
           <string />
-          <parameters>0 0</parameters>
+          <parameters>0 2977 0 0 0 820</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -404,34 +134,64 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20712</code>
+          <code>22011</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>2</indent>
+          <string />
+          <parameters>1 408 0 3 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 2977 0 0 0 821</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>2</indent>
+          <string />
+          <parameters>1 408 0 4 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 2977 0 0 0 822</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>3</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
           <indent>2</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12330</code>
-          <indent>3</indent>
-          <string />
-          <parameters>0 1643 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>12310</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20713</code>
           <indent>2</indent>
           <string />
-          <parameters />
+          <parameters>0 141 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -452,298 +212,124 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>22210</code>
+          <code>22010</code>
           <indent>0</indent>
           <string />
-          <parameters>2 0 120 124 40</parameters>
+          <parameters />
         </EventCommand>
         <EventCommand>
           <code>12410</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string>아즈락</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12410</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string>액터 190(벨그락스)가 파티에 있을 때 처리</string>
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>0</indent>
+          <indent>1</indent>
           <string />
           <parameters>5 190 0 0 0 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10220</code>
-          <indent>1</indent>
+          <code>10210</code>
+          <indent>2</indent>
           <string />
-          <parameters>0 408 0 0 3 819 822 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10710</code>
-          <indent>1</indent>
-          <string />
-          <parameters>1 408 2 2 1 0 0 1 22 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>20710</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
+          <parameters>0 2221 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10220</code>
           <indent>2</indent>
           <string />
-          <parameters>0 456 0 0 5 1 0 0</parameters>
+          <parameters>0 408 0 0 3 1 4 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>12010</code>
           <indent>2</indent>
           <string />
-          <parameters>0 3173 0 0 0 1</parameters>
+          <parameters>1 408 0 1 0 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>12010</code>
+          <code>10220</code>
           <indent>3</indent>
           <string />
-          <parameters>4 257 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>4</indent>
-          <string>- \c[4]'경험치북(소형)'\c[0] 16개를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>4</indent>
-          <string />
-          <parameters>0 0 2104 0 16</parameters>
+          <parameters>0 2977 0 0 0 819</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
           <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12010</code>
-          <indent>4</indent>
-          <string />
-          <parameters>4 27 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>- \c[4]'경험치북(소형)'\c[0] 16개를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>- AB 경험치\c[9]'452'\c[0]을(를) 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10410</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 0 0 0 452 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 0 2104 0 16</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>- \c[4]'경험치북(소형)'\c[0] 16개를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 0 2104 0 16</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>22011</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>3</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
           <indent>2</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
+          <indent>2</indent>
+          <string />
+          <parameters>1 408 0 2 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
           <indent>3</indent>
           <string />
-          <parameters>4 257 0 0 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>4</indent>
-          <string>- \c[4]'경험치북(소형)'\c[0] 8개를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>4</indent>
-          <string />
-          <parameters>0 0 2104 0 8</parameters>
+          <parameters>0 2977 0 0 0 820</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>4</indent>
+          <indent>3</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>22010</code>
-          <indent>3</indent>
+          <code>22011</code>
+          <indent>2</indent>
           <string />
           <parameters />
         </EventCommand>
         <EventCommand>
           <code>12010</code>
-          <indent>4</indent>
+          <indent>2</indent>
           <string />
-          <parameters>4 27 0 0 0 1</parameters>
+          <parameters>1 408 0 3 0 0</parameters>
         </EventCommand>
         <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>- \c[4]'경험치북(소형)'\c[0] 8개를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
+          <code>10220</code>
+          <indent>3</indent>
           <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20110</code>
-          <indent>5</indent>
-          <string>- AB 경험치\c[9]'226'\c[0]을(를) 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10410</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 0 0 0 226 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 0 2104 0 8</parameters>
+          <parameters>0 2977 0 0 0 821</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22010</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10110</code>
-          <indent>5</indent>
-          <string>- \c[4]'경험치북(소형)'\c[0] 8개를 얻다. -</string>
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10320</code>
-          <indent>5</indent>
-          <string />
-          <parameters>0 0 2104 0 8</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>5</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>4</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>22011</code>
           <indent>3</indent>
           <string />
           <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>2</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>12010</code>
+          <indent>2</indent>
+          <string />
+          <parameters>1 408 0 4 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>3</indent>
+          <string />
+          <parameters>0 2977 0 0 0 822</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -761,19 +347,7 @@
           <code>12330</code>
           <indent>2</indent>
           <string />
-          <parameters>0 1676 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>3019</code>
-          <indent>2</indent>
-          <string />
-          <parameters>64 10210 0 0 0 38666241 655688194 67073 257</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>2057</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 10005</parameters>
+          <parameters>0 141 0</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -782,37 +356,7 @@
           <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20711</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20712</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>12330</code>
-          <indent>2</indent>
-          <string />
-          <parameters>0 1643 0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>2</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20713</code>
+          <code>22011</code>
           <indent>1</indent>
           <string />
           <parameters />
