@@ -76,13 +76,18 @@ jobs:
           TMP_DIR = "/tmp/rpg_ci_state"
           os.makedirs(TMP_DIR, exist_ok=True)
 
+          WORK_DIRS = (
+              "release_out", "release_assets", "release_maps",
+              "_unzip_tmp", "_pkg_tmp", "_diff_pkg_tmp", "_staged_data_files",
+              "_prev_rel", "_archive_rel", "_legend_pkg_tmp"
+          )
+
           os.makedirs("release_out", exist_ok=True)
           os.makedirs("release_assets", exist_ok=True)
           os.makedirs("release_maps", exist_ok=True)
           os.makedirs("source code", exist_ok=True)
           os.makedirs("game data", exist_ok=True)
           os.makedirs("upload", exist_ok=True)
-          os.makedirs("upload/game data", exist_ok=True)
           os.makedirs("_unzip_tmp", exist_ok=True)
           os.makedirs("_pkg_tmp", exist_ok=True)
           os.makedirs("_diff_pkg_tmp", exist_ok=True)
@@ -137,7 +142,7 @@ jobs:
 
           protected_prefixes = (
               "source code/", "data/", "game data/",
-              "upload/", "release_out/", "release_assets/", "release_maps/",
+              "release_out/", "release_assets/", "release_maps/",
               "_unzip_tmp/", "_pkg_tmp/", "_diff_pkg_tmp/", "_staged_data_files/",
               "_prev_rel/", "_archive_rel/", "_legend_pkg_tmp/",
               ".git/", ".github/"
@@ -164,6 +169,7 @@ jobs:
               if not os.path.exists(zp):
                   continue
               uploaded_any = True
+              is_upload_zip = zp.startswith("upload/")
               try:
                   with zipfile.ZipFile(zp, "r") as zf:
                       for info in zf.infolist():
@@ -182,7 +188,7 @@ jobs:
                               with zf.open(info) as src_f, open(out_path, "wb") as dst_f:
                                   shutil.copyfileobj(src_f, dst_f)
                               extracted_data_targets.append(out_path)
-                          else:
+                          elif not is_upload_zip:
                               dst_gd = os.path.join("game data", clean_rel)
                               os.makedirs(os.path.dirname(dst_gd), exist_ok=True)
                               with zf.open(info) as src_f, open(dst_gd, "wb") as dst_f:
@@ -205,7 +211,6 @@ jobs:
               and p.lower().endswith(DATA_EXTS)
           ] + extracted_data_targets
 
-          # game data/ 내부에서 추가/변경된 기타 파일만 릴리즈 갱신 대상으로 처리합니다.
           raw_gamedata_candidates = [
               p for p in glob.glob("game data/**", recursive=True)
               if os.path.isfile(p.replace("\\", "/"))
@@ -504,6 +509,13 @@ jobs:
               if log_entries:
                   with open("release_assets/game data log.txt", "w", encoding="utf-8") as lf:
                       lf.write("\n".join(log_entries) + "\n")
+
+          # 릴리즈 에셋은 /tmp로 옮겨 작업 트리(루트)에 남지 않게 합니다.
+          if os.path.isdir("release_assets"):
+              shutil.rmtree(os.path.join(TMP_DIR, "release_assets"), ignore_errors=True)
+              shutil.move("release_assets", os.path.join(TMP_DIR, "release_assets"))
+          for wd in WORK_DIRS:
+              shutil.rmtree(wd, ignore_errors=True)
           EOF
 
       - name: Commit, PR & Release
@@ -521,6 +533,7 @@ jobs:
             git remote set-url origin "https://x-access-token:${PR_PAT}@github.com/${GITHUB_REPOSITORY}.git"
           fi
           TMP_DIR="/tmp/rpg_ci_state"
+          REL_ASSETS_TMP="$TMP_DIR/release_assets"
           COMMIT_MSG_FILE="$TMP_DIR/commit_msg.txt"
           HAS_UPLOAD_FILE="$TMP_DIR/has_upload.flag"
           SKIP_PR_FILE="$TMP_DIR/skip_pr.flag"
@@ -528,7 +541,7 @@ jobs:
           CUSTOM_TITLE_FILE="$TMP_DIR/custom_pr_title.txt"
           GAMEDATA_FLAG_FILE="$TMP_DIR/gamedata_changed.flag"
 
-          rm -f commit_msg.txt has_upload.flag skip_pr.flag branch_prefix.txt custom_pr_title.txt gamedata_changed.flag
+          rm -rf release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _staged_data_files _prev_rel _archive_rel _legend_pkg_tmp commit_msg.txt has_upload.flag skip_pr.flag branch_prefix.txt custom_pr_title.txt gamedata_changed.flag
 
           send_discord() {
             if [ -n "$DISCORD_WEBHOOK_URL" ]; then
@@ -620,6 +633,7 @@ jobs:
             if [ "$BR" = "main" ]; then
               git checkout -b "$TARGET_BR"
               move_staged_to_upload_dir "pending"
+              rm -rf release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _prev_rel _archive_rel _legend_pkg_tmp
               git add -A
               if ! git diff --quiet || ! git diff --staged --quiet; then
                 git commit -F "$COMMIT_MSG_FILE"
@@ -637,6 +651,7 @@ jobs:
                     mkdir -p "upload/${PR_NUM}"
                     mv -f upload/pending/* "upload/${PR_NUM}/" 2>/dev/null || true
                     rmdir upload/pending 2>/dev/null || true
+                    rm -rf release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _staged_data_files _prev_rel _archive_rel _legend_pkg_tmp
                     git add -A
                     if ! git diff --quiet || ! git diff --staged --quiet; then
                       git commit -m "Isolate uploaded data into upload/${PR_NUM}/"
@@ -652,6 +667,7 @@ jobs:
             else
               PR_NUM=$(gh pr list --head "$BR" --state open --json number -q '.[0].number' 2>/dev/null || true)
               move_staged_to_upload_dir "${PR_NUM:-$BR}"
+              rm -rf release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _prev_rel _archive_rel _legend_pkg_tmp
               git add -A
               if ! git diff --quiet || ! git diff --staged --quiet; then
                 git commit -F "$COMMIT_MSG_FILE" && git push
@@ -677,12 +693,12 @@ jobs:
               fi
             fi
           elif [ "$BR" = "main" ]; then
-            mkdir -p _prev_rel _archive_rel release_assets
+            mkdir -p "$TMP_DIR/_prev_rel" "$TMP_DIR/_archive_rel" "$REL_ASSETS_TMP"
             NEW_TS=$(TZ='Asia/Seoul' date +%y%m%d_%H%M%S)
             LATEST_TITLE="Latest Update(${NEW_TS})"
 
             if gh release view latest >/dev/null 2>&1; then
-              if ! gh release download latest --dir _prev_rel; then
+              if ! gh release download latest --dir "$TMP_DIR/_prev_rel"; then
                 echo "ERROR: 기존 latest Release 파일을 다운로드하지 못했습니다. 기존 Release를 보존하기 위해 중단합니다." >&2
                 exit 1
               fi
@@ -712,26 +728,26 @@ jobs:
                 LATEST_TITLE="Latest Update(${NEW_TS})"
               fi
 
-              find _prev_rel -maxdepth 1 -type f -print0 | while IFS= read -r -d '' prev_path; do
+              find "$TMP_DIR/_prev_rel" -maxdepth 1 -type f -print0 | while IFS= read -r -d '' prev_path; do
                 prev_name=$(basename "$prev_path")
                 if [ "$prev_name" != "Legend.of.Darkness.zip" ] && [ "$prev_name" != "Legend of Darkness.zip" ]; then
-                  cp -p "$prev_path" "_archive_rel/$prev_name"
+                  cp -p "$prev_path" "$TMP_DIR/_archive_rel/$prev_name"
                 fi
               done
 
               ARCHIVE_TAG="update-${PREV_TS}"
               ARCHIVE_TITLE="Update(${PREV_TS})"
-              if [ -n "$(ls -A _archive_rel 2>/dev/null)" ]; then
+              if [ -n "$(ls -A "$TMP_DIR/_archive_rel" 2>/dev/null)" ]; then
                 if gh release view "$ARCHIVE_TAG" >/dev/null 2>&1; then
-                  gh release upload "$ARCHIVE_TAG" _archive_rel/* --clobber
+                  gh release upload "$ARCHIVE_TAG" "$TMP_DIR/_archive_rel"/* --clobber
                 else
-                  gh release create "$ARCHIVE_TAG" _archive_rel/* --title "$ARCHIVE_TITLE" --notes "Archived release (${ARCHIVE_TITLE})."
+                  gh release create "$ARCHIVE_TAG" "$TMP_DIR/_archive_rel"/* --title "$ARCHIVE_TITLE" --notes "Archived release (${ARCHIVE_TITLE})."
                 fi
               fi
 
               for keep_name in "Legend.of.Darkness.zip" "Legend of Darkness.zip" "maps.zip" "RPG_RT.ldb" "RPG_RT.lmt"; do
-                if [ ! -e "release_assets/$keep_name" ] && [ -f "_prev_rel/$keep_name" ]; then
-                  cp -p "_prev_rel/$keep_name" "release_assets/$keep_name"
+                if [ ! -e "$REL_ASSETS_TMP/$keep_name" ] && [ -f "$TMP_DIR/_prev_rel/$keep_name" ]; then
+                  cp -p "$TMP_DIR/_prev_rel/$keep_name" "$REL_ASSETS_TMP/$keep_name"
                 fi
               done
             else
@@ -739,14 +755,15 @@ jobs:
             fi
 
             if [ -f "$GAMEDATA_FLAG_FILE" ]; then
-              rm -rf _legend_pkg_tmp
-              mkdir -p _legend_pkg_tmp
+              rm -rf "$TMP_DIR/_legend_pkg_tmp"
+              mkdir -p "$TMP_DIR/_legend_pkg_tmp"
 
-              python3 - << 'PYEOF'
+              REL_ASSETS_TMP="$REL_ASSETS_TMP" LEGEND_TMP="$TMP_DIR/_legend_pkg_tmp" python3 - << 'PYEOF'
           import os, shutil, zipfile
 
           source_root = "game data"
-          package_root = "_legend_pkg_tmp"
+          package_root = os.environ["LEGEND_TMP"]
+          rel_assets = os.environ["REL_ASSETS_TMP"]
           os.makedirs(package_root, exist_ok=True)
 
           for root, dirs, files in os.walk(source_root):
@@ -761,11 +778,11 @@ jobs:
                   shutil.copy2(src, dst)
 
           for filename in ("RPG_RT.ldb", "RPG_RT.lmt"):
-              src = os.path.join("release_assets", filename)
+              src = os.path.join(rel_assets, filename)
               if os.path.isfile(src):
                   shutil.copy2(src, os.path.join(package_root, filename))
 
-          maps_zip = os.path.join("release_assets", "maps.zip")
+          maps_zip = os.path.join(rel_assets, "maps.zip")
           if os.path.isfile(maps_zip):
               with zipfile.ZipFile(maps_zip, "r") as zf:
                   for info in zf.infolist():
@@ -781,26 +798,29 @@ jobs:
                           shutil.copyfileobj(src_f, dst_f)
 
           if any(os.path.isfile(os.path.join(root, f)) for root, _, files in os.walk(package_root) for f in files):
-              if os.path.isfile("release_assets/Legend of Darkness.zip") and not os.path.isfile("release_assets/Legend.of.Darkness.zip"):
-                  os.remove("release_assets/Legend of Darkness.zip")
-              shutil.make_archive("release_assets/Legend.of.Darkness", "zip", package_root)
+              if os.path.isfile(os.path.join(rel_assets, "Legend of Darkness.zip")) and not os.path.isfile(os.path.join(rel_assets, "Legend.of.Darkness.zip")):
+                  os.remove(os.path.join(rel_assets, "Legend of Darkness.zip"))
+              shutil.make_archive(os.path.join(rel_assets, "Legend.of.Darkness"), "zip", package_root)
               print("Legend.of.Darkness.zip regenerated from current game data and release assets.")
           else:
               print("No files available for Legend of Darkness.zip; previous asset will be retained if present.")
           PYEOF
-              rm -rf _legend_pkg_tmp "$GAMEDATA_FLAG_FILE"
+              rm -rf "$TMP_DIR/_legend_pkg_tmp" "$GAMEDATA_FLAG_FILE"
             fi
 
-            if [ -n "$(ls -A release_assets 2>/dev/null)" ]; then
+            if [ -n "$(ls -A "$REL_ASSETS_TMP" 2>/dev/null)" ]; then
               gh release delete latest --yes --cleanup-tag || gh release delete latest --yes || true
-              gh release create latest release_assets/* --title "$LATEST_TITLE" --notes "Latest merged RPG Maker data (${LATEST_TITLE})."
+              gh release create latest "$REL_ASSETS_TMP"/* --title "$LATEST_TITLE" --notes "Latest merged RPG Maker data (${LATEST_TITLE})."
               printf -v MSG_REL '[Github] 메인(main) 병합 완료! 최신 릴리스(%s)가 갱신되었습니다.\n- 다운로드: %s/releases/tag/latest' "$LATEST_TITLE" "$REPO_URL"
               send_discord "$MSG_REL"
             else
               echo "release_assets is empty; skipping gh release create"
             fi
-            rm -rf _prev_rel _archive_rel
+            rm -rf "$TMP_DIR/_prev_rel" "$TMP_DIR/_archive_rel"
           fi
+
+          # 커밋 직전 루트에 잔존할 수 있는 임시/릴리즈 폴더 최종 정리
+          rm -rf release_out release_assets release_maps _unzip_tmp _pkg_tmp _diff_pkg_tmp _staged_data_files _prev_rel _archive_rel _legend_pkg_tmp
 
       - name: Cleanup temp files
         if: always()
