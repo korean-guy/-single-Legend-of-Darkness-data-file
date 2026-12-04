@@ -100,6 +100,18 @@ jobs:
           type_tags = []
           DATA_EXTS = (".ldb", ".lmt", ".lmu")
 
+          VOLATILE_ATTRS = {"active_node", "save_count", "save_count_2k3e"}
+          VOLATILE_TAGS = {"active_node", "save_count", "save_count_2k3e"}
+
+          def normalize_volatile_fields(elem):
+              for node in elem.iter():
+                  for attr in list(node.attrib.keys()):
+                      if attr in VOLATILE_ATTRS:
+                          node.attrib[attr] = "0"
+                  if node.tag in VOLATILE_TAGS and len(node) == 0:
+                      node.text = "0"
+              return elem
+
           raw_commit_msg = subprocess.run(
               ["git", "log", "-1", "--pretty=%B"],
               capture_output=True, text=True, encoding="utf-8"
@@ -115,6 +127,7 @@ jobs:
               r"^Update .+$",
               r"^Delete .+$",
               r"^Rename .+$",
+              r"^데이터 수정 반영$",
               r"^Update RPG Maker data \(UTF-8\)$",
           )
           is_custom_subject = bool(raw_subject) and not any(
@@ -170,7 +183,7 @@ jobs:
                   if norm:
                       newly_touched_paths.add(norm)
 
-          # 이미 열린 PR에서 다루고 있는 upload/ 경로는 중복 PR 생성을 막기 위해 조회합니다.
+          # 이미 열린 PR에서 다루고 있는 upload/ 경로는 새 PR에 섞이지 않도록 수집합니다.
           open_pr_upload_names = set()
           gh_token = os.environ.get("GH_TOKEN", "")
           gh_repo = os.environ.get("GITHUB_REPOSITORY", "")
@@ -222,7 +235,6 @@ jobs:
                   continue
               if norm.startswith(protected_prefixes) or norm in protected_exact:
                   continue
-              # upload/ 폴더는 이번 커밋에서 새로 추가/수정된 파일만 처리합니다.
               if norm.startswith("upload/"):
                   if newly_touched_paths and norm not in newly_touched_paths:
                       continue
@@ -312,7 +324,7 @@ jobs:
               d, name = os.path.dirname(target) or ".", os.path.basename(target)
               subprocess.run(["lcf2xml", "--encoding", "949", name], cwd=d, check=True)
               edb = os.path.join(d, os.path.splitext(name)[0] + ".edb")
-              root = ET.fromstring(open(edb, "r", encoding="utf-8").read())
+              root = normalize_volatile_fields(ET.fromstring(open(edb, "r", encoding="utf-8").read()))
               cont = root.find("Database") if root.find("Database") is not None else root
 
               shutil.rmtree("source code/db_parts", ignore_errors=True)
@@ -351,7 +363,7 @@ jobs:
               d, name = os.path.dirname(target) or ".", os.path.basename(target)
               subprocess.run(["lcf2xml", "--encoding", "949", name], cwd=d, check=True)
               emt = os.path.join(d, os.path.splitext(name)[0] + ".emt")
-              root = ET.fromstring(open(emt, "r", encoding="utf-8").read())
+              root = normalize_volatile_fields(ET.fromstring(open(emt, "r", encoding="utf-8").read()))
               cont = root.find("TreeMap") if root.find("TreeMap") is not None else root
 
               shutil.rmtree("source code/lmt_parts", ignore_errors=True)
@@ -375,7 +387,7 @@ jobs:
               map_key = os.path.splitext(name)[0]
               subprocess.run(["lcf2xml", "--encoding", "949", name], cwd=d, check=True)
               emu = os.path.join(d, map_key + ".emu")
-              root = ET.fromstring(open(emu, "r", encoding="utf-8").read())
+              root = normalize_volatile_fields(ET.fromstring(open(emu, "r", encoding="utf-8").read()))
               cont = root.find("Map") if root.find("Map") is not None else root
 
               m_dir = os.path.join("source code/map_parts", map_key)
@@ -855,7 +867,7 @@ jobs:
               shutil.make_archive(os.path.join(rel_assets, "Legend.of.Darkness"), "zip", package_root)
               print("Legend.of.Darkness.zip regenerated because game data changed.")
           else:
-              print("No files available for Legend of Darkness.zip.")
+              print("No files available for Legend.of.Darkness.zip.")
           PYEOF
               rm -rf "$TMP_DIR/_legend_pkg_tmp" "$GAMEDATA_FLAG_FILE"
             else
