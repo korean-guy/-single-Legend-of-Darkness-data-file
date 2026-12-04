@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0065">
   <name>EV0065</name>
-  <x>102</x>
-  <y>4</y>
+  <x>103</x>
+  <y>3</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -29,18 +29,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name />
+      <character_name>!A</character_name>
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
-      <translucent>F</translucent>
+      <translucent>T</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>1</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>1</animation_type>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -64,7 +64,7 @@
         <EventCommand>
           <code>10110</code>
           <indent>0</indent>
-          <string>- 라미아를 처치할 준비가 되셨습니까? -</string>
+          <string>- \c[2]라미아\c[0]를 처치할 준비가 되셨습니까? -</string>
           <parameters />
         </EventCommand>
         <EventCommand>
@@ -90,6 +90,12 @@
           <indent>1</indent>
           <string />
           <parameters>0 791 791 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10220</code>
+          <indent>1</indent>
+          <string />
+          <parameters>0 505 0 0 0 5</parameters>
         </EventCommand>
         <EventCommand>
           <code>10810</code>
@@ -137,7 +143,7 @@
           <code>11330</code>
           <indent>1</indent>
           <string />
-          <parameters>10001 8 0 0 2</parameters>
+          <parameters>10001 8 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
@@ -173,7 +179,7 @@
           <code>11330</code>
           <indent>1</indent>
           <string />
-          <parameters>10001 8 0 0 2</parameters>
+          <parameters>10001 8 0 0 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10</code>
