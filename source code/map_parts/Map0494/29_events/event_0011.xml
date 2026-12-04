@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0011">
   <name>EV0011</name>
-  <x>0</x>
-  <y>35</y>
+  <x>4</x>
+  <y>7</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -29,15 +29,15 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name />
-      <character_index>0</character_index>
+      <character_name>Men1</character_name>
+      <character_index>1</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
-      <trigger>4</trigger>
-      <layer>0</layer>
+      <trigger>0</trigger>
+      <layer>1</layer>
       <overlap_forbidden>F</overlap_forbidden>
       <animation_type>0</animation_type>
       <move_speed>3</move_speed>
@@ -50,10 +50,40 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>11110</code>
+          <code>10320</code>
           <indent>0</indent>
-          <string>UI\map name\테스트공간</string>
-          <parameters>277 0 160 10 0 100 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 0 97</parameters>
+          <string />
+          <parameters>0 0 2728 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 0 2295 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 0 1031 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 0 2703 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10320</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 0 635 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10210</code>
+          <indent>0</indent>
+          <string />
+          <parameters>0 1117 0 0</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>

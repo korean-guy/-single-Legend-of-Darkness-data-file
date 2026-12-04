@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0022">
-  <name>EV0022[item]</name>
-  <x>2</x>
+  <name>EV0022</name>
+  <x>1</x>
   <y>5</y>
   <pages>
     <EventPage id="0001">
@@ -29,8 +29,8 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name>Men1</character_name>
-      <character_index>1</character_index>
+      <character_name>edit1</character_name>
+      <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
       <translucent>F</translucent>
@@ -50,64 +50,28 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>10140</code>
+          <code>10110</code>
           <indent>0</indent>
-          <string />
-          <parameters>2</parameters>
+          <string>레벨 98업 + 소형, 소중형 완성형 5개씩 지급</string>
+          <parameters />
         </EventCommand>
         <EventCommand>
-          <code>20140</code>
+          <code>10420</code>
           <indent>0</indent>
-          <string>인장 삭제</string>
-          <parameters>0</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10440</code>
-          <indent>1</indent>
           <string />
-          <parameters>1 1 1 0 810</parameters>
+          <parameters>0 0 0 0 98 1</parameters>
         </EventCommand>
         <EventCommand>
           <code>10320</code>
-          <indent>1</indent>
+          <indent>0</indent>
           <string />
-          <parameters>0 0 413 0 1</parameters>
+          <parameters>0 0 2 0 5</parameters>
         </EventCommand>
         <EventCommand>
           <code>10320</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 0 414 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10210</code>
-          <indent>1</indent>
-          <string />
-          <parameters>0 1954 0 1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20140</code>
-          <indent>0</indent>
-          <string>인장 습득</string>
-          <parameters>1</parameters>
-        </EventCommand>
-        <EventCommand>
-          <code>10</code>
-          <indent>1</indent>
-          <string />
-          <parameters />
-        </EventCommand>
-        <EventCommand>
-          <code>20141</code>
           <indent>0</indent>
           <string />
-          <parameters />
+          <parameters>0 0 3 0 5</parameters>
         </EventCommand>
       </event_commands>
     </EventPage>
