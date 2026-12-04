@@ -68,9 +68,11 @@ jobs:
           GITHUB_EVENT_BEFORE: ${{ github.event.before }}
           GITHUB_SHA: ${{ github.sha }}
           GITHUB_REF_NAME: ${{ github.ref_name }}
+          GH_TOKEN: ${{ secrets.PR_PAT || secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           python3 - << 'EOF'
-          import os, glob, re, shutil, subprocess, zipfile
+          import os, glob, json, re, shutil, subprocess, urllib.request, zipfile
           import xml.etree.ElementTree as ET
 
           TMP_DIR = "/tmp/rpg_ci_state"
@@ -140,6 +142,70 @@ jobs:
               with open(fp, "w", encoding="utf-8") as o:
                   o.write('<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(el, encoding="unicode"))
 
+          before_sha = os.environ.get("GITHUB_EVENT_BEFORE", "")
+          after_sha = os.environ.get("GITHUB_SHA", "HEAD")
+          zero_sha = "0" * 40
+          has_event_base = (
+              before_sha and before_sha != zero_sha
+              and subprocess.run(
+                  ["git", "cat-file", "-e", f"{before_sha}^{{commit}}"],
+                  capture_output=True
+              ).returncode == 0
+          )
+          if has_event_base:
+              diff_base = [before_sha, after_sha]
+          else:
+              has_prev = subprocess.run(["git", "rev-parse", "--verify", "HEAD~1"], capture_output=True).returncode == 0
+              diff_base = ["HEAD~1", "HEAD"] if has_prev else []
+
+          # 직전 커밋에서 새로 추가/수정(A/M/R/C)된 경로만 신규 업로드 후보로 인정합니다.
+          newly_touched_paths = set()
+          if diff_base:
+              amr_out = subprocess.run(
+                  ["git", "diff", "--name-only", "--diff-filter=AMRC", *diff_base],
+                  capture_output=True, text=True, encoding="utf-8", errors="replace"
+              ).stdout.splitlines()
+              for p in amr_out:
+                  norm = p.strip().replace("\\", "/")
+                  if norm:
+                      newly_touched_paths.add(norm)
+
+          # 이미 열린 PR에서 다루고 있는 upload/ 경로는 중복 PR 생성을 막기 위해 조회합니다.
+          open_pr_upload_names = set()
+          gh_token = os.environ.get("GH_TOKEN", "")
+          gh_repo = os.environ.get("GITHUB_REPOSITORY", "")
+          if gh_token and gh_repo:
+              try:
+                  req = urllib.request.Request(
+                      f"https://api.github.com/repos/{gh_repo}/pulls?state=open&per_page=100",
+                      headers={
+                          "Authorization": f"Bearer {gh_token}",
+                          "Accept": "application/vnd.github+json",
+                          "User-Agent": "GitHub-Actions-Convert",
+                      },
+                  )
+                  with urllib.request.urlopen(req, timeout=15) as resp:
+                      prs = json.loads(resp.read().decode("utf-8"))
+                      for pr in prs:
+                          pr_num = pr.get("number")
+                          if not pr_num:
+                              continue
+                          f_req = urllib.request.Request(
+                              f"https://api.github.com/repos/{gh_repo}/pulls/{pr_num}/files?per_page=100",
+                              headers={
+                                  "Authorization": f"Bearer {gh_token}",
+                                  "Accept": "application/vnd.github+json",
+                                  "User-Agent": "GitHub-Actions-Convert",
+                              },
+                          )
+                          with urllib.request.urlopen(f_req, timeout=15) as f_resp:
+                              for fe in json.loads(f_resp.read().decode("utf-8")):
+                                  fn = (fe.get("filename") or "").replace("\\", "/").strip()
+                                  if fn.startswith("upload/"):
+                                      open_pr_upload_names.add(os.path.basename(fn).lower())
+              except Exception:
+                  pass
+
           protected_prefixes = (
               "source code/", "data/", "game data/",
               "release_out/", "release_assets/", "release_maps/",
@@ -149,12 +215,20 @@ jobs:
           )
           protected_exact = {"README.md", ".gitignore"}
 
-          base_files = [
-              p.replace("\\", "/") for p in glob.glob("**", recursive=True)
-              if os.path.isfile(p)
-              and not p.replace("\\", "/").startswith(protected_prefixes)
-              and p.replace("\\", "/") not in protected_exact
-          ]
+          base_files = []
+          for p in glob.glob("**", recursive=True):
+              norm = p.replace("\\", "/")
+              if not os.path.isfile(p):
+                  continue
+              if norm.startswith(protected_prefixes) or norm in protected_exact:
+                  continue
+              # upload/ 폴더는 이번 커밋에서 새로 추가/수정된 파일만 처리합니다.
+              if norm.startswith("upload/"):
+                  if newly_touched_paths and norm not in newly_touched_paths:
+                      continue
+                  if os.path.basename(norm).lower() in open_pr_upload_names:
+                      continue
+              base_files.append(norm)
 
           has_gamedata_zip = any(
               p.startswith("game data/") and p.lower().endswith(".zip")
@@ -211,7 +285,6 @@ jobs:
               and p.lower().endswith(DATA_EXTS)
           ] + extracted_data_targets
 
-          # 새로 업로드된 파일 중 데이터(.ldb/.lmt/.lmu)와 .zip을 제외한 파일만 game data 대상으로 취급합니다.
           raw_gamedata_candidates = [
               p for p in base_files
               if os.path.exists(p)
@@ -433,22 +506,6 @@ jobs:
               if has_maps:
                   shutil.make_archive("release_assets/maps", "zip", "release_maps")
 
-          before_sha = os.environ.get("GITHUB_EVENT_BEFORE", "")
-          after_sha = os.environ.get("GITHUB_SHA", "HEAD")
-          zero_sha = "0" * 40
-          has_event_base = (
-              before_sha and before_sha != zero_sha
-              and subprocess.run(
-                  ["git", "cat-file", "-e", f"{before_sha}^{{commit}}"],
-                  capture_output=True
-              ).returncode == 0
-          )
-          if has_event_base:
-              diff_base = [before_sha, after_sha]
-          else:
-              has_prev = subprocess.run(["git", "rev-parse", "--verify", "HEAD~1"], capture_output=True).returncode == 0
-              diff_base = ["HEAD~1", "HEAD"] if has_prev else []
-
           gamedata_status_lines = []
           gamedata_amr_paths = []
           if diff_base:
@@ -510,7 +567,6 @@ jobs:
                   with open("release_assets/game data log.txt", "w", encoding="utf-8") as lf:
                       lf.write("\n".join(log_entries) + "\n")
 
-          # 이번에 빌드된 release_assets 파일을 /tmp로 보관한 뒤 루트의 임시 폴더는 모두 제거합니다.
           if os.path.isdir("release_assets"):
               shutil.rmtree(os.path.join(TMP_DIR, "built_release_assets"), ignore_errors=True)
               shutil.move("release_assets", os.path.join(TMP_DIR, "built_release_assets"))
@@ -742,7 +798,7 @@ jobs:
                 fi
               fi
 
-              for keep_name in "Legend.of.Darkness.zip" "Legend of Darkness.zip" "maps.zip" "RPG_RT.ldb" "RPG_RT.lmt"; do
+              for keep_name in "maps.zip" "RPG_RT.ldb" "RPG_RT.lmt"; do
                 if [ ! -e "$REL_ASSETS_TMP/$keep_name" ] && [ -f "$TMP_DIR/_prev_rel/$keep_name" ]; then
                   cp -p "$TMP_DIR/_prev_rel/$keep_name" "$REL_ASSETS_TMP/$keep_name"
                 fi
@@ -751,6 +807,7 @@ jobs:
               echo "기존 latest Release가 없습니다. 새 Release를 생성합니다."
             fi
 
+            rm -f "$REL_ASSETS_TMP/Legend.of.Darkness.zip" "$REL_ASSETS_TMP/Legend of Darkness.zip"
             if [ -f "$GAMEDATA_FLAG_FILE" ]; then
               rm -rf "$TMP_DIR/_legend_pkg_tmp"
               mkdir -p "$TMP_DIR/_legend_pkg_tmp"
@@ -795,14 +852,20 @@ jobs:
                           shutil.copyfileobj(src_f, dst_f)
 
           if any(os.path.isfile(os.path.join(root, f)) for root, _, files in os.walk(package_root) for f in files):
-              if os.path.isfile(os.path.join(rel_assets, "Legend of Darkness.zip")) and not os.path.isfile(os.path.join(rel_assets, "Legend.of.Darkness.zip")):
-                  os.remove(os.path.join(rel_assets, "Legend of Darkness.zip"))
               shutil.make_archive(os.path.join(rel_assets, "Legend.of.Darkness"), "zip", package_root)
-              print("Legend.of.Darkness.zip regenerated from current game data and release assets.")
+              print("Legend.of.Darkness.zip regenerated because game data changed.")
           else:
-              print("No files available for Legend of Darkness.zip; previous asset will be retained if present.")
+              print("No files available for Legend of Darkness.zip.")
           PYEOF
               rm -rf "$TMP_DIR/_legend_pkg_tmp" "$GAMEDATA_FLAG_FILE"
+            else
+              for prev_legend in "$TMP_DIR/_prev_rel/Legend.of.Darkness.zip" "$TMP_DIR/_prev_rel/Legend of Darkness.zip"; do
+                if [ -f "$prev_legend" ]; then
+                  cp -p "$prev_legend" "$REL_ASSETS_TMP/Legend.of.Darkness.zip"
+                  echo "Reused previous Legend.of.Darkness.zip (no game data changes)."
+                  break
+                fi
+              done
             fi
 
             if [ -n "$(ls -A "$REL_ASSETS_TMP" 2>/dev/null)" ]; then
