@@ -346,7 +346,6 @@ jobs:
                   msg_sections.append("\n".join(summary))
               open(os.path.join(TMP_DIR, "commit_msg.txt"), "w", encoding="utf-8").write("\n\n".join(msg_sections))
 
-          # 변동이 있는 대상만 새로 빌드합니다.
           if db_changed and os.path.exists("source code/db_parts/manifest.txt"):
               order = [l.strip() for l in open("source code/db_parts/manifest.txt", encoding="utf-8") if l.strip()]
               n_root = ET.Element("LDB"); db_node = ET.SubElement(n_root, "Database"); merged = {}
@@ -549,10 +548,14 @@ jobs:
           import os, re
           text = os.environ.get("LABEL_TEXT", "")
           rules = [
-              (r"(?:^|[^a-zA-Z0-9])DB(?=$|[^a-zA-Z0-9])", "Database"),
-              (r"(?:^|[^a-zA-Z0-9])MapTree(?=$|[^a-zA-Z0-9])", "MapTree"),
-              (r"(?:^|[^a-zA-Z0-9])MAP(?=$|[^a-zA-Z0-9])", "MAP"),
-              (r"(?:^|[^a-zA-Z0-9])GAMEDATA(?=$|[^a-zA-Z0-9])", "GAME DATA"),
+              (r"(?:^|[^a-zA-Z0-9])DB(?=$|[^a-zA-Z0-9])|데이터베이스", "Database"),
+              (r"(?:^|[^a-zA-Z0-9])MapTree(?=$|[^a-zA-Z0-9])|맵\s*트리", "MapTree"),
+              (r"(?:^|[^a-zA-Z0-9])MAP(?=$|[^a-zA-Z0-9])|맵", "MAP"),
+              (r"(?:^|[^a-zA-Z0-9])GAMEDATA(?=$|[^a-zA-Z0-9])|GAME\s*DATA|게임\s*(?:데이터|파일)", "GAME DATA"),
+              (r"재설계|재작성|완전히\s*새롭게", "재설계/재작성"),
+              (r"리펙토링|리팩토링|구조\s*개선", "리펙토링"),
+              (r"오류|버그|오동작|에러|예상치\s*못한\s*동작", "오류"),
+              (r"개선|새로운\s*기능|기능\s*추가", "개선"),
           ]
           seen = []
           for pat, lbl in rules:
@@ -720,7 +723,6 @@ jobs:
                 fi
               fi
 
-              # 새로 빌드되지 않은 에셋은 이전 릴리즈 자산을 그대로 유지합니다.
               for keep_name in "Legend.of.Darkness.zip" "Legend of Darkness.zip" "maps.zip" "RPG_RT.ldb" "RPG_RT.lmt"; do
                 if [ ! -e "release_assets/$keep_name" ] && [ -f "_prev_rel/$keep_name" ]; then
                   cp -p "_prev_rel/$keep_name" "release_assets/$keep_name"
@@ -778,7 +780,7 @@ jobs:
               shutil.make_archive("release_assets/Legend.of.Darkness", "zip", package_root)
               print("Legend.of.Darkness.zip regenerated from current game data and release assets.")
           else:
-              print("No files available for Legend.of.Darkness.zip; previous asset will be retained if present.")
+              print("No files available for Legend of Darkness.zip; previous asset will be retained if present.")
           PYEOF
               rm -rf _legend_pkg_tmp "$GAMEDATA_FLAG_FILE"
             fi
