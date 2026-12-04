@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Event id="0123">
-  <name>EV0123</name>
-  <x>86</x>
-  <y>297</y>
+  <name>던전</name>
+  <x>249</x>
+  <y>59</y>
   <pages>
     <EventPage id="0001">
       <condition>
@@ -29,18 +29,18 @@
           <compare_operator>1</compare_operator>
         </EventPageCondition>
       </condition>
-      <character_name />
+      <character_name>!A</character_name>
       <character_index>0</character_index>
       <character_direction>2</character_direction>
       <character_pattern>1</character_pattern>
-      <translucent>F</translucent>
+      <translucent>T</translucent>
       <move_type>0</move_type>
       <move_frequency>3</move_frequency>
       <trigger>1</trigger>
       <layer>0</layer>
       <overlap_forbidden>F</overlap_forbidden>
-      <animation_type>0</animation_type>
-      <move_speed>3</move_speed>
+      <animation_type>1</animation_type>
+      <move_speed>1</move_speed>
       <move_route>
         <MoveRoute>
           <move_commands />
@@ -50,10 +50,52 @@
       </move_route>
       <event_commands>
         <EventCommand>
-          <code>10810</code>
+          <code>12010</code>
           <indent>0</indent>
           <string />
-          <parameters>131 37 3 0</parameters>
+          <parameters>4 21 0 0 0 1</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10810</code>
+          <indent>1</indent>
+          <string />
+          <parameters>143 123 10 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22010</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>10110</code>
+          <indent>1</indent>
+          <string>- 1써클만 입장 가능합니다. -</string>
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>11330</code>
+          <indent>1</indent>
+          <string />
+          <parameters>10001 8 0 0 0</parameters>
+        </EventCommand>
+        <EventCommand>
+          <code>10</code>
+          <indent>1</indent>
+          <string />
+          <parameters />
+        </EventCommand>
+        <EventCommand>
+          <code>22011</code>
+          <indent>0</indent>
+          <string />
+          <parameters />
         </EventCommand>
       </event_commands>
     </EventPage>
