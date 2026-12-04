@@ -1,15 +1,351 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CommonEvent id="0119">
-  <name>메투스성장이벤4차 리셋</name>
-  <trigger>4</trigger>
+  <name>메카던전 자푝</name>
+  <trigger>5</trigger>
   <switch_flag>F</switch_flag>
   <switch_id>1</switch_id>
   <event_commands>
     <EventCommand>
+      <code>12110</code>
+      <indent>0</indent>
+      <string />
+      <parameters>2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 16499 0 0 21 5 38678836 655688194 38667265 655491586 268502017</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 16500 0 0 21 6 38678836 655688194 38667521 655491586 268502273 0</parameters>
+    </EventCommand>
+    <EventCommand>
       <code>12010</code>
       <indent>0</indent>
       <string />
-      <parameters>0 3312 0 0 0 1</parameters>
+      <parameters>16 0 0 0 0 1 34093633 82035 1946290234 320</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>자폭 이펙트 및 효과음</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>11550</code>
+      <indent>1</indent>
+      <string>robot2</string>
+      <parameters>100 300 50 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16497 0 0 21 3 33686094 67184405 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16498 0 0 21 3 33705521 19338498 786693</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11110</code>
+      <indent>1</indent>
+      <string>UI\자폭</string>
+      <parameters>19994 1537 16497 16498 256 50 0 1 100 100 100 100 0 0 0 0 0 0 0 0 0 0 8 1 2 8 1 7 0 97</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>1</indent>
+      <string />
+      <parameters>11 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11210</code>
+      <indent>1</indent>
+      <string />
+      <parameters>128 10001 0 0 0 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>데미지 메세지</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string>전원 </string>
+      <parameters>0 150 0 0 5 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string />
+      <parameters>16 150 0 257 16488 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>1</indent>
+      <string>\c[0]의 데미지</string>
+      <parameters>0 150 0 1 14 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10460</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 0 1 1 16488 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1 256 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>랜덤 타겟 파티원 사망처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>타겟선정</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12110</code>
+      <indent>1</indent>
+      <string />
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>파티인원수</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16485 0 0 7 2</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>맴버 타겟팅</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16486 0 0 21 4 33574449 34078977 16859237 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>타겟의 ID 획득</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16487 0 0 9 16486 15 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>타겟 사망여부 확인</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>5 16487 6 1 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>이미 사망한 타겟이라면 타겟 재선정</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12120</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>랜덤 사망 처리 및 사망 메세지</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>1</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>1</indent>
+      <string />
+      <parameters>16 0 0 0 0 1 33574458 50397441 257</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>사망 회피</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10480</code>
+      <indent>2</indent>
+      <string />
+      <parameters>2 16487 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>2</indent>
+      <string />
+      <parameters>15 0 150 0 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>3</indent>
+      <string />
+      <parameters>1 256 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>2</indent>
+      <string>\c[5]</string>
+      <parameters>0 150 0 0 5 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>2</indent>
+      <string />
+      <parameters>256 150 0 769 0 16487 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>2</indent>
+      <string>\c[0]이(가) 쓰러졌다.</string>
+      <parameters>0 150 0 1 21 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>11410</code>
+      <indent>2</indent>
+      <string />
+      <parameters>1 256 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>2</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
     </EventCommand>
     <EventCommand>
       <code>10</code>
@@ -24,124 +360,10 @@
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>10210</code>
+      <code>12120</code>
       <indent>1</indent>
       <string />
-      <parameters>0 2801 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2989 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2802 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2990 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2803 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2991 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2804 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2992 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2805 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2993 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2806 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2994 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2807 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2995 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2808 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2996 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2809 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2997 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 2810 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10210</code>
-      <indent>1</indent>
-      <string />
-      <parameters>0 3312 0 0</parameters>
+      <parameters>2</parameters>
     </EventCommand>
     <EventCommand>
       <code>10</code>
@@ -154,12 +376,6 @@
       <indent>0</indent>
       <string />
       <parameters />
-    </EventCommand>
-    <EventCommand>
-      <code>12320</code>
-      <indent>0</indent>
-      <string />
-      <parameters>0 0 0</parameters>
     </EventCommand>
   </event_commands>
 </CommonEvent>

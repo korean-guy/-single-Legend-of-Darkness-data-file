@@ -1,9 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CommonEvent id="0172">
-  <name />
+  <name>이벤트 말풍선 처리[대상 지정]</name>
   <trigger>5</trigger>
   <switch_flag>F</switch_flag>
   <switch_id>1</switch_id>
-  <event_commands />
+  <event_commands>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>v[16070] = 말풍선 Y축 좌표 보정값(필요 시 입력)</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>v[16069] 출력 대상 이벤트 ID</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>t[511] 출력 메세지 입력 후 커먼 172 호출</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 177 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 179 0</parameters>
+    </EventCommand>
+  </event_commands>
 </CommonEvent>
    

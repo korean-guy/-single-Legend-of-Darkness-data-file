@@ -1,57 +1,105 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CommonEvent id="0127">
-  <name>고대로열가드관련수정</name>
-  <trigger>4</trigger>
+  <name>퀘스트 스위치 조작</name>
+  <trigger>5</trigger>
   <switch_flag>F</switch_flag>
   <switch_id>1</switch_id>
   <event_commands>
     <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>저징된 스위치가 on 일 때 특정 스위치 조작 처리</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>1 0 5 0 16463</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>1</indent>
+      <string />
+      <parameters>0 16463 0 1 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>1</indent>
+      <string>/mob/\v[16454]/quest_switch_\v[16463]_cond_sw</string>
+      <parameters>0 0 1 182 0 1 0 16482 0 45 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>2055</code>
+      <indent>1</indent>
+      <string>/mob/\v[16454]/quest_switch_\v[16463]_op_sw</string>
+      <parameters>0 0 1 182 0 1 0 16483 0 43 1</parameters>
+    </EventCommand>
+    <EventCommand>
       <code>12010</code>
-      <indent>0</indent>
-      <string />
-      <parameters>4 992 0 0 0 1</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10320</code>
       <indent>1</indent>
       <string />
-      <parameters>1 0 978 0 99</parameters>
+      <parameters>13 16482 0 0 0 0</parameters>
     </EventCommand>
     <EventCommand>
-      <code>10320</code>
-      <indent>1</indent>
-      <string />
-      <parameters>1 0 991 0 99</parameters>
-    </EventCommand>
-    <EventCommand>
-      <code>10</code>
-      <indent>1</indent>
-      <string />
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>22010</code>
-      <indent>0</indent>
-      <string />
+      <code>12410</code>
+      <indent>2</indent>
+      <string>조건 스위치가 ON일때 조작 스위치 처리</string>
       <parameters />
     </EventCommand>
     <EventCommand>
+      <code>12410</code>
+      <indent>2</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10210</code>
+      <indent>2</indent>
+      <string />
+      <parameters>2 16483 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
       <code>10</code>
-      <indent>1</indent>
+      <indent>2</indent>
       <string />
       <parameters />
     </EventCommand>
     <EventCommand>
       <code>22011</code>
-      <indent>0</indent>
+      <indent>1</indent>
       <string />
       <parameters />
     </EventCommand>
     <EventCommand>
-      <code>12320</code>
+      <code>10</code>
+      <indent>1</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22210</code>
       <indent>0</indent>
       <string />
-      <parameters>0 0 0</parameters>
+      <parameters>1 0 5 0 16463</parameters>
     </EventCommand>
   </event_commands>
 </CommonEvent>

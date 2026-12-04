@@ -86,7 +86,7 @@
     <EventCommand>
       <code>12410</code>
       <indent>3</indent>
-      <string>팝업 종료 입력만 분리: 창 상태 스위치로 취소 잠금을 연장하지 않음</string>
+      <string>팝업을 닫은 취소키가 떼어질 때까지 메뉴 호출 차단</string>
       <parameters />
     </EventCommand>
     <EventCommand>
@@ -102,10 +102,34 @@
       <parameters>0 19360 0 0 0 0</parameters>
     </EventCommand>
     <EventCommand>
+      <code>11610</code>
+      <indent>4</indent>
+      <string />
+      <parameters>19359 0 0 0 1 0 0 0 0 0 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
       <code>12010</code>
       <indent>4</indent>
       <string />
-      <parameters>1 19300 0 0 0 0</parameters>
+      <parameters>1 19359 0 6 0 1</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 19376 0 0 0 3</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22010</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
     </EventCommand>
     <EventCommand>
       <code>10220</code>
@@ -124,6 +148,60 @@
       <indent>4</indent>
       <string />
       <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1 19300 0 6 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 19300 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>3</indent>
+      <string>다른 UI가 열려 있으면 메인메뉴 취소 입력을 폐기</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 4061 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>4</indent>
+      <string />
+      <parameters>0 19360 0 0 0 0</parameters>
     </EventCommand>
     <EventCommand>
       <code>12010</code>
@@ -195,7 +273,163 @@
       <code>10220</code>
       <indent>5</indent>
       <string />
+      <parameters>0 19300 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 4072 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>4</indent>
+      <string />
       <parameters>0 19360 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1 19300 0 6 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 19376 0 0 0 3</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 19300 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 4003 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>4</indent>
+      <string />
+      <parameters>0 19360 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1 19300 0 6 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 19376 0 0 0 3</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 19300 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>5</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>4</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>3</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>3</indent>
+      <string />
+      <parameters>0 4017 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>4</indent>
+      <string />
+      <parameters>0 19360 0 0 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>4</indent>
+      <string />
+      <parameters>1 19300 0 6 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10220</code>
+      <indent>5</indent>
+      <string />
+      <parameters>0 19376 0 0 0 3</parameters>
     </EventCommand>
     <EventCommand>
       <code>10220</code>
@@ -614,7 +848,7 @@
     <EventCommand>
       <code>12410</code>
       <indent>3</indent>
-      <string>첫 취소 입력을 기억하고 정지 확인 후 메뉴 호출</string>
+      <string>대화창이 없는 상태에서 새로 누른 취소키만 메뉴 요청으로 등록</string>
       <parameters />
     </EventCommand>
     <EventCommand>
@@ -627,25 +861,43 @@
       <code>12010</code>
       <indent>4</indent>
       <string />
-      <parameters>1 19357 0 6 5 0</parameters>
+      <parameters>1 86 0 6 0 0</parameters>
     </EventCommand>
     <EventCommand>
       <code>12010</code>
       <indent>5</indent>
       <string />
-      <parameters>1 19359 0 0 4 0</parameters>
+      <parameters>1 19357 0 6 5 0</parameters>
     </EventCommand>
     <EventCommand>
       <code>12010</code>
       <indent>6</indent>
       <string />
+      <parameters>1 19359 0 0 4 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12010</code>
+      <indent>7</indent>
+      <string />
       <parameters>1 19360 0 0 0 0</parameters>
     </EventCommand>
     <EventCommand>
       <code>10220</code>
-      <indent>7</indent>
+      <indent>8</indent>
       <string />
       <parameters>0 19360 0 0 0 25</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>10</code>
+      <indent>8</indent>
+      <string />
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>22011</code>
+      <indent>7</indent>
+      <string />
+      <parameters />
     </EventCommand>
     <EventCommand>
       <code>10</code>
