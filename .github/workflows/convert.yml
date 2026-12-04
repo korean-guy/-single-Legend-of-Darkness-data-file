@@ -18,6 +18,10 @@ on:
       - 'source code/lmt_parts/**'
       - 'source code/map_parts/**'
 
+concurrency:
+  group: rpg-maker-convert-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: write
   pull-requests: write
@@ -201,12 +205,14 @@ jobs:
               and p.lower().endswith(DATA_EXTS)
           ] + extracted_data_targets
 
+          # game data/ 내부에서 추가/변경된 기타 파일만 릴리즈 갱신 대상으로 처리합니다.
           raw_gamedata_candidates = [
-              p for p in base_files
-              if os.path.exists(p)
-              and not p.lower().endswith(".zip")
-              and not p.lower().endswith(DATA_EXTS)
+              p for p in glob.glob("game data/**", recursive=True)
+              if os.path.isfile(p.replace("\\", "/"))
+              and not p.replace("\\", "/").lower().endswith(".zip")
+              and not p.replace("\\", "/").lower().endswith(DATA_EXTS)
           ]
+          raw_gamedata_candidates = [p.replace("\\", "/") for p in raw_gamedata_candidates]
 
           ldb_files = [p for p in raw_data_candidates if p.lower().endswith(".ldb")]
           lmt_files = [p for p in raw_data_candidates if p.lower().endswith(".lmt")]
