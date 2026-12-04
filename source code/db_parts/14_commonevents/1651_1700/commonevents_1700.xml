@@ -8,6 +8,18 @@
     <EventCommand>
       <code>12410</code>
       <indent>0</indent>
+      <string>핀 스위치</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>10210</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 4100 0 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
       <string>각종 json 로드</string>
       <parameters />
     </EventCommand>
@@ -92,14 +104,26 @@
     <EventCommand>
       <code>3020</code>
       <indent>0</indent>
+      <string>..\data\json\monster_info.json</string>
+      <parameters>0 181 0 3072 30 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>0</indent>
+      <string>..\data\json\drop_table.json</string>
+      <parameters>0 182 0 3072 28 1 0</parameters>
+    </EventCommand>
+    <EventCommand>
+      <code>3020</code>
+      <indent>0</indent>
       <string>..\data\json\shop_data.json</string>
       <parameters>0 151 0 3072 27 1 0</parameters>
     </EventCommand>
     <EventCommand>
-      <code>10210</code>
+      <code>3020</code>
       <indent>0</indent>
-      <string />
-      <parameters>0 4100 0 0</parameters>
+      <string>..\data\json\Special exp table.json</string>
+      <parameters>0 201 0 3072 35 1 0</parameters>
     </EventCommand>
     <EventCommand>
       <code>12410</code>
@@ -439,7 +463,7 @@
       <code>10450</code>
       <indent>2</indent>
       <string />
-      <parameters>1 1 1 5 0</parameters>
+      <parameters>0 0 1 5 0</parameters>
     </EventCommand>
     <EventCommand>
       <code>10210</code>
@@ -476,6 +500,30 @@
       <indent>0</indent>
       <string />
       <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>메세지 시스템 색상 로드</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12410</code>
+      <indent>0</indent>
+      <string>===================================================</string>
+      <parameters />
+    </EventCommand>
+    <EventCommand>
+      <code>12330</code>
+      <indent>0</indent>
+      <string />
+      <parameters>0 149 0</parameters>
     </EventCommand>
   </event_commands>
 </CommonEvent>
